@@ -1,0 +1,12 @@
+{
+  "theme": "crimson_alert",
+  "voice_id": "pNInz6obpgDQGcFmaJgB",
+  "title": "One Fake PDF Almost Wiped Out a 12-Year-Old Clinic",
+  "caption": "Growing businesses focus on sales and forget security — until one click freezes everything. Comment SECURE.",
+  "beats": [
+    {"tag": "CYBER SECURITY", "vo": "One employee clicked a fake courier invoice PDF. Within four minutes, twelve years of clinic records were locked.", "vis": "hero", "data": {"kicker": "SECURITY REALITY", "serif": "One Click.", "sans": "12 YEARS LOCKED.", "sub": "Small businesses are the #1 ransomware target."}},
+    {"tag": "THE BLIND SPOT", "vo": "Most founders invest in ads and design, while running zero endpoint protection, weak passwords, and no isolated backups.", "vis": "list", "data": {"title": "3 Silent Vulnerabilities", "items": ["Unverified email attachments", "No automated cloud backups", "Outdated server plugins"]}},
+    {"tag": "THE PROTECTION", "vo": "Hardened cloud infrastructure, daily encrypted backups, and clean custom code protect your revenue silently.", "vis": "stat", "data": {"kicker": "PEACE OF MIND", "value": "99.9% SAFE", "sub": "Security built before a breach happens."}},
+    {"tag": "PROTECT YOUR TEAM", "vo": "Don't wait for a ransom screen. Comment Secure for our 5-minute business security checklist.", "vis": "cta", "keyword": "SECURE", "data": {"kicker": "IT & SECURITY", "keyword": "SECURE", "sub": "Comment SECURE for the 5-minute checklist."}}
+  ]
+}

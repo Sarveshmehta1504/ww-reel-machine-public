@@ -1,0 +1,62 @@
+{
+  "theme": "rolex",
+  "voice_id": "IKne3meq5aSn9XLyUdCD",
+  "title": "Luxury Brands Don't Sell Products — They Sell a Standard",
+  "caption": "Every piece of content, design, and web experience should attract new eyes, build authority, or convert attention into action. DM BRAND to build yours.",
+  "beats": [
+    {
+      "tag": "BRAND PSYCHOLOGY",
+      "vo": "Watch how luxury brands never sell a product. They sell a standard.",
+      "vis": "ed_luxury",
+      "data": {
+        "title": "STANDARD",
+        "sub": "A great brand is never just about what it sells — it becomes a symbol of trust and authority."
+      }
+    },
+    {
+      "tag": "THE SECRET",
+      "vo": "Most businesses think a good logo or random posts are enough.",
+      "vis": "ed_hero",
+      "data": {
+        "kicker": "THE BRANDING SECRET",
+        "serif": "A logo is not",
+        "sans": "A BRAND.",
+        "sub": "Hope is never a growth plan."
+      }
+    },
+    {
+      "tag": "THE 3 RULES",
+      "vo": "Every piece of content should do one of three things: attract new eyes, build authority, or convert attention into action.",
+      "vis": "ed_list",
+      "data": {
+        "title": "3 Rules of Growth",
+        "items": [
+          "Attract new eyes",
+          "Build real authority",
+          "Convert into action"
+        ]
+      }
+    },
+    {
+      "tag": "YOUR DIGITAL PRESENCE",
+      "vo": "Your website, your reels, and your design either raise your price — or force you to compete on discounts.",
+      "vis": "ed_phone3d",
+      "data": {
+        "headline": "Raise Your Value",
+        "screen_title": "Web + Reels + Brand",
+        "screen_sub": "Command premium pricing instead of discounts."
+      }
+    },
+    {
+      "tag": "BUILD IT RIGHT",
+      "vo": "Posting randomly does none of the three. Follow for more branding secrets, or DM Brand to build yours.",
+      "vis": "ed_cta",
+      "keyword": "BRAND",
+      "data": {
+        "kicker": "COMMAND AUTHORITY",
+        "keyword": "BRAND",
+        "sub": "Follow for more secrets — or DM BRAND to build yours."
+      }
+    }
+  ]
+}

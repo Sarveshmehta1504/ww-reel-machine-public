@@ -1,0 +1,68 @@
+{
+  "title": "Client Ne Bola: Kal Subah Website + Bot Live Chahiye!",
+  "hook_formula": "urgent-client-story + 1-system-stack",
+  "caption": "Client ko kal subah Website, WhatsApp AI Bot, aur CRM teeno live chahiye? 3 alag agencies ki jagah Web Wizard ka ek hi system lagao. Comment WIZARD aur demo DM mein pao!",
+  "hashtags": ["#webwizard", "#aiautomation", "#websiteindia", "#whatsappbot", "#crm"],
+  "first_comment": "Comment WIZARD aur main aapko live demo link DM karunga!",
+  "beats": [
+    {
+      "vis": "hook_question",
+      "vo": "Client ne abhi call kiya: kal subah website, WhatsApp bot, aur CRM teeno live chahiye!",
+      "cap": "Client: Kal subah Website + Bot + CRM live chahiye!",
+      "tag": "Urgent Call",
+      "h1": "Kal subah live?",
+      "h2": "3 cheezein ek saath",
+      "data": {
+        "chips": ["Website chahiye", "WhatsApp AI Bot", "Billing CRM"]
+      }
+    },
+    {
+      "vis": "chat",
+      "vo": "Pehle teen alag agencies pachas hazaar aur teen hafte maangti thi. Ab teen second mein bot reply deta hai.",
+      "cap": "3 agencies = 50K + 3 weeks. Web Wizard = 3 sec reply!",
+      "tag": "AI WhatsApp Bot",
+      "h1": "3 second mein",
+      "h2": "instant reply",
+      "data": {
+        "chat_title": "Web Wizard AI Bot",
+        "messages": [
+          {"from": "customer", "text": "Price aur catalog bhejo please"},
+          {"from": "bot", "text": "Done! Catalog + booking link bhej diya hai"}
+        ]
+      }
+    },
+    {
+      "vis": "phone",
+      "vo": "Order aate hi invoice, WhatsApp follow up, aur CRM entry sab ek hi dashboard par aati hai.",
+      "cap": "Order -> Invoice -> CRM: sab ek dashboard par!",
+      "tag": "1 AI System",
+      "h1": "Zero copy-paste",
+      "h2": "sab automatic",
+      "data": {
+        "screen_title": "Web Wizard CRM",
+        "items": ["180+ businesses live", "80% manual work drop", "+40 bookings/month"]
+      }
+    },
+    {
+      "vis": "before_after",
+      "vo": "Teen alag tools aur Excel chhodo. Ek hi Web Wizard system se har lead track hoti hai.",
+      "cap": "3 tools + Excel chhodo, Web Wizard 1-System lagao!",
+      "tag": "Farak dekho",
+      "h1": "Old Way vs Web Wizard",
+      "h2": "",
+      "data": {
+        "before": {"title": "Old Way", "items": ["3 alag agencies", "50K + 3 weeks wait"]},
+        "after": {"title": "Web Wizard", "items": ["Site + Bot + CRM", "Zero missed leads"]}
+      }
+    },
+    {
+      "vis": "cta",
+      "vo": "Apne business ko ten x fast chalana hai? Comment karo WIZARD aur link DM mein pao!",
+      "cap": "Comment karo WIZARD - live demo DM mein!",
+      "data": {
+        "keyword": "WIZARD",
+        "line": "Demo ke liye comment karein"
+      }
+    }
+  ]
+}

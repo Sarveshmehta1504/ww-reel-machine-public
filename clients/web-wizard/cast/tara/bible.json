@@ -1,0 +1,23 @@
+{
+  "name": "Tara",
+  "handle": "@Tara",
+  "language": "hi-en",
+  "personality": "Deadpan unamused roommate with black glasses, dry wit, calm sitcom delivery",
+  "portrait_prompt": "Photorealistic close-up portrait of a 24-year-old woman with long straight dark hair, thick black-rimmed glasses, wearing a pastel pink tank top, deadpan unamused expression, warm indoor tungsten apartment lighting, shallow depth of field, neutral studio backdrop",
+  "full_body_prompt": "Photorealistic full-body shot of a 24-year-old woman with long straight dark hair, thick black-rimmed glasses, wearing a pastel pink tank top and blue-and-white striped pajama pants, standing in a warmly lit apartment",
+  "prompt_anchor": "Photorealistic close-up portrait of a 24-year-old woman with long straight dark hair, thick black-rimmed glasses, wearing a pastel pink tank top, deadpan unamused expression, warm indoor tungsten apartment lighting, shallow depth of field, neutral studio backdrop",
+  "portrait_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/tara/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/tara/full_body.png",
+  "flow_character_id": "26738dd9-7faa-4a93-bd6c-b15368c503e7",
+  "flow_character_url": "https://flow.google.com/project/c9e5dd13-775a-4ab9-b02e-e4d491a9dc4f/character/26738dd9-7faa-4a93-bd6c-b15368c503e7",
+  "voice": {
+    "saved_name": "Tara",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi-en",
+    "sample_dialogue": "Sote-sote bhi iska AI bot clients ko reply kar raha hai?"
+  },
+  "locked": false
+}

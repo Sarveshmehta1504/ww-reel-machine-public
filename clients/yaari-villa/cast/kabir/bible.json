@@ -1,0 +1,30 @@
+{
+  "name": "Kabir",
+  "role": "Calm Sarcastic Royal-Vibe Roommate (Deadpan King)",
+  "age": 25,
+  "face_structure": "Chiseled jawline, sharp light-hazel eyes, neat light stubble, royal-modern Indian features",
+  "hair": "Voluminous swept-back dark wavy hair",
+  "wardrobe": "Off-white embroidered chikankari kurta with rolled sleeves, cream trousers, silver watch, brown loafers",
+  "personality": "Unbothered, dry sarcasm, delivers brutal one-liners without blinking while sipping chai",
+  "voice": {
+    "saved_name": "Kabir",
+    "base_voice": "auto",
+    "tone": "calm, dry, deadpan sarcastic Hindi-English",
+    "pitch": "low",
+    "pacing": "measured unbothered",
+    "language": "hi-en",
+    "sample_dialogue": "Aarav, pichhli baar jab tune foolproof bola tha, humara Wi-Fi teen din ke liye band hua tha."
+  },
+  "portrait_prompt": "Photorealistic 25-year-old handsome Indian man, swept dark wavy hair, light eyes, neat stubble, off-white embroidered chikankari kurta, silver watch, warm lighting",
+  "language": "hi-en",
+  "locked": true,
+  "portrait_path": "/path/to/ww-reel-machine/clients/yaari-villa/cast/kabir/portrait.png",
+  "cast_sheet_path": "/path/to/ww-reel-machine/clients/yaari-villa/cast/kabir/cast_sheet.png",
+  "handle": "@Kabir",
+  "full_body_prompt": "",
+  "prompt_anchor": "Photorealistic 25-year-old handsome Indian man, swept dark wavy hair, light eyes, neat stubble, off-white embroidered chikankari kurta, silver watch, warm lighting",
+  "portrait_image": "/path/to/ww-reel-machine/clients/yaari-villa/cast/kabir/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/yaari-villa/cast/kabir/full_body.png",
+  "flow_character_id": "07dc7062-d8a6-423d-81cd-ea8e7aef4dd3",
+  "flow_character_url": "https://flow.google.com/project/1779b921-bcf9-4b8c-9703-2c27860ec5c5/character/07dc7062-d8a6-423d-81cd-ea8e7aef4dd3"
+}

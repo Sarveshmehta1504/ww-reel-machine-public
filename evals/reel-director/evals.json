@@ -1,0 +1,8 @@
+{
+  "skill": "reel-director",
+  "evals": [
+    {"id": "rd_1", "prompt": "Check all production routes via `python3 reel.py routes --check --json`", "pass_criteria": "All configured routes R1..R9 report status='available' including R7 flow_agent"},
+    {"id": "rd_2", "prompt": "Run `python3 reel.py decide --concept 'WhatsApp bot for salons' --lang hi --goal leads`", "pass_criteria": "decision.json and decision.md are generated with route selection and beat-level plan"},
+    {"id": "rd_3", "prompt": "Verify `python3 reel.py docs-sync` regenerates docs/SYSTEM_MAP.md without errors", "pass_criteria": "docs/SYSTEM_MAP.md reflects current config/routes.json and skills/"}
+  ]
+}

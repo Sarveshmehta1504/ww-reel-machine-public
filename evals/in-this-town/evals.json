@@ -1,0 +1,8 @@
+{
+  "skill": "in-this-town",
+  "evals": [
+    {"id": "itt_1", "prompt": "Run `python3 town.py doctor` to verify Three.js, Chrome, and FFmpeg dependencies", "pass_criteria": "town.py doctor exits 0"},
+    {"id": "itt_2", "prompt": "Check R3 route availability via `python3 reel.py routes --check --json`", "pass_criteria": "R3 town_3d reports status='available'"},
+    {"id": "itt_3", "prompt": "Verify `in_this_town_system/tools.py` routes voice through `eleven_web.py` priority chain", "pass_criteria": "Voice synthesis attempts eleven_web.py before edge/say fallback"}
+  ]
+}

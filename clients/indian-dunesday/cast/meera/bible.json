@@ -1,0 +1,23 @@
+{
+  "name": "Meera",
+  "handle": "@Meera",
+  "language": "hi",
+  "personality": "Deadpan unimpressed Indian roommate with black glasses, sharp dry sarcasm",
+  "portrait_prompt": "Photorealistic close-up portrait of a 24-year-old Indian woman with long straight dark hair, thick black-rimmed glasses, wearing a pastel pink tank top, unimpressed deadpan expression, warm Indian apartment living room lighting, neutral backdrop",
+  "full_body_prompt": "Photorealistic full-body shot of a 24-year-old Indian woman with long straight dark hair, thick black-rimmed glasses, wearing a pastel pink tank top and grey striped lounge pants, holding a smartphone, standing in a warm Indian apartment",
+  "prompt_anchor": "Photorealistic close-up portrait of a 24-year-old Indian woman with long straight dark hair, thick black-rimmed glasses, wearing a pastel pink tank top, unimpressed deadpan expression, warm Indian apartment living room lighting, neutral backdrop",
+  "portrait_image": "/path/to/ww-reel-machine/clients/indian-dunesday/cast/meera/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/indian-dunesday/cast/meera/full_body.png",
+  "flow_character_id": "2488d5bb-90e8-4c63-81e6-4167470be2d5",
+  "flow_character_url": "https://flow.google.com/project/1779b921-bcf9-4b8c-9703-2c27860ec5c5/character/2488d5bb-90e8-4c63-81e6-4167470be2d5",
+  "voice": {
+    "saved_name": "Meera",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi",
+    "sample_dialogue": "Kiraye mein late. Aur tu yeh pehen ke nahi jaayega!"
+  },
+  "locked": false
+}

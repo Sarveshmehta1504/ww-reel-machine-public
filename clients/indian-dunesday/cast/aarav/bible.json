@@ -1,0 +1,23 @@
+{
+  "name": "Aarav",
+  "handle": "@Aarav",
+  "language": "hi",
+  "personality": "Overly dramatic Indian roommate cosplaying as Doctor Doom, deadpan theatrical delivery",
+  "portrait_prompt": "Photorealistic close-up portrait of a 25-year-old Indian man with messy curly black hair, intense dramatic Bollywood villain eyes, wearing a heavy forest-green hooded Doctor Doom cloak with gold clasps over a dark tunic, warm apartment living room lighting, neutral backdrop",
+  "full_body_prompt": "Photorealistic full-body shot of a 25-year-old Indian man with messy curly black hair, wearing a dramatic forest-green hooded Doctor Doom cloak with gold clasps, dark metallic forearm gauntlets, brown leather belt, and dark jeans, standing in a warm Indian apartment",
+  "prompt_anchor": "Photorealistic close-up portrait of a 25-year-old Indian man with messy curly black hair, intense dramatic Bollywood villain eyes, wearing a heavy forest-green hooded Doctor Doom cloak with gold clasps over a dark tunic, warm apartment living room lighting, neutral backdrop",
+  "portrait_image": "/path/to/ww-reel-machine/clients/indian-dunesday/cast/aarav/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/indian-dunesday/cast/aarav/full_body.png",
+  "flow_character_id": "dbfbaad3-efd3-4bed-87ab-1aa2552dd50c",
+  "flow_character_url": "https://flow.google.com/project/1779b921-bcf9-4b8c-9703-2c27860ec5c5/character/dbfbaad3-efd3-4bed-87ab-1aa2552dd50c",
+  "voice": {
+    "saved_name": "Aarav",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi",
+    "sample_dialogue": "Main hoon... Doomsday! Thursday midnight, front row!"
+  },
+  "locked": false
+}

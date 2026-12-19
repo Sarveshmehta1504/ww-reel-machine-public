@@ -1,0 +1,8 @@
+{
+  "skill": "creative-director",
+  "evals": [
+    {"id": "cd_1", "prompt": "Build a WORKORDER_BRIEF.md for a restaurant POS reel grounded in research.db and ref_2", "pass_criteria": "WORKORDER_BRIEF.md cites >= 1 ReelDNA card and last 10 history items"},
+    {"id": "cd_2", "prompt": "Score a brief.json with 3 candidates and check rubric >= 4.0 avg without any 2s", "pass_criteria": "reel.py brief --score-brief returns ok=true"},
+    {"id": "cd_3", "prompt": "Run table-read script doctor and block any em dash or missing references_used", "pass_criteria": "reel.py table-read rejects em dashes and passes clean Hinglish script"}
+  ]
+}

@@ -1,0 +1,5 @@
+# Web Wizard Reel Machine - install with:  crontab crontab.txt
+# 04:00 daily: ensure Flow pool is running, then generate one reel per enabled client and send to Telegram for approval.
+0 4 * * * cd "/path/to/ww-reel-machine" && /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 reel.py flow-start >> logs/cron.log 2>&1 && /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 reel.py daily --all >> logs/cron.log 2>&1
+# Weekly research is done by the agent (Claude Code / Antigravity + Agent Reach, needs your logged-in Chrome) - see skills/web-wizard-reel-machine/SKILL.md.
+# 48h learning loop: export your post metrics to a JSON list and run:  python3 reel.py learn-perf --client web-wizard --file data/web-wizard/posts.json

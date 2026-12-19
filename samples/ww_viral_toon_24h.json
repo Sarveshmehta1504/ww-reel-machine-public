@@ -1,0 +1,111 @@
+{
+  "title": "Client Ne Bola: Kal Subah Website + Bot Live Chahiye!",
+  "hook_formula": "2-character dialogue banter + 1-system proof",
+  "caption": "Client ko kal subah Website, WhatsApp AI Bot, aur CRM teeno live chahiye? 3 alag agencies ki jagah Web Wizard ka ek hi system lagao. Comment A ya B!",
+  "hashtags": ["#webwizard", "#aiautomation", "#websiteindia", "#whatsappbot", "#crm"],
+  "first_comment": "Comment WIZARD aur main aapko live demo link DM karunga!",
+  "beats": [
+    {
+      "speaker": "AARAV",
+      "theme": "studio",
+      "vo": "Priya! Client ko kal subah website, WhatsApp bot, aur CRM teeno live chahiye!",
+      "cap": "Client: Kal subah Website + Bot + CRM live chahiye!",
+      "vis": "call_hook",
+      "cam": "wide",
+      "data": {
+        "studio": true,
+        "badgeTop": "URGENT CLIENT CALL",
+        "badgeMain": "KAL SUBAH LIVE!"
+      }
+    },
+    {
+      "speaker": "PRIYA",
+      "theme": "studio",
+      "vo": "Chill Aarav! Teen agencies pachas hazaar aur teen hafte maangti thi. Comments dekho.",
+      "cap": "3 agencies = 50K + 3 weeks. Comments dekho:",
+      "vis": "vote_bars",
+      "cam": "close",
+      "data": {
+        "studio": true,
+        "optA": "WEB WIZARD 1-STACK",
+        "optB": "3 ALAG AGENCIES",
+        "pctA": 91,
+        "pctB": 9,
+        "comments": [
+          "rohan_biz: Ek hi system mein sab mil jaaye toh best hai!",
+          "neha_store: 3 agencies manage karne mein mahina nikalta hai",
+          "amit_crm: Web Wizard ka AI bot 24x7 order leta hai"
+        ]
+      }
+    },
+    {
+      "speaker": "AARAV",
+      "theme": "studio",
+      "vo": "Par ek raat mein website, CRM, aur Meta ads ek saath connect kaise honge?",
+      "cap": "Website + CRM + Meta Ads ek saath kaise?",
+      "vis": "app_map_28",
+      "cam": "mid",
+      "data": {
+        "studio": true,
+        "pill": "4 ALAG TOOLS?",
+        "stamp": "NO CHAOS"
+      }
+    },
+    {
+      "speaker": "PRIYA",
+      "theme": "studio",
+      "vo": "Web Wizard mein sab ek hi system mein aata hai, bina kisi headache ke!",
+      "cap": "Web Wizard: 1 AI System, zero headache!",
+      "vis": "famous_celebration",
+      "cam": "two",
+      "data": {
+        "studio": true,
+        "headline": "180+ BUSINESSES LIVE!"
+      }
+    },
+    {
+      "speaker": "AARAV",
+      "theme": "studio",
+      "vo": "Order aate hi WhatsApp reply, invoice, aur CRM entry sab automatic chalega?",
+      "cap": "Order -> WhatsApp -> Invoice -> CRM: Auto!",
+      "vis": "plate_math",
+      "cam": "close",
+      "data": {
+        "studio": true,
+        "price": "3 SEC REPLY",
+        "fee": "AUTO CRM + SITE",
+        "net": "80% LESS WORK!"
+      }
+    },
+    {
+      "speaker": "PRIYA",
+      "theme": "studio",
+      "vo": "Haan! Aur result? Har mahine chalis extra confirmed bookings bina extra staff ke.",
+      "cap": "Result: +40 confirmed bookings/month!",
+      "vis": "receipt",
+      "cam": "mid",
+      "data": {
+        "studio": true,
+        "header": "WEB WIZARD 1-SYSTEM",
+        "formula": "SITE + AI BOT + CRM",
+        "net": "+40 BOOKINGS / MO"
+      }
+    },
+    {
+      "speaker": "VOTE",
+      "theme": "studio",
+      "vo": "Aap kya chunoge: A, teen alag agencies, ya B, Web Wizard ka ek AI system?",
+      "cap": "Comment A (3 Agencies) ya B (Web Wizard)!",
+      "vis": "split_vote",
+      "cam": "wide",
+      "data": {
+        "studio": true,
+        "leftTitle": "A: 3 AGENCIES",
+        "leftSub": "50K + 3 Weeks Wait",
+        "rightTitle": "B: WEB WIZARD",
+        "rightSub": "1 AI System Live Fast",
+        "nextPart": "3"
+      }
+    }
+  ]
+}

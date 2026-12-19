@@ -1,0 +1,7 @@
+numpy
+pillow
+# optional / by feature
+edge-tts          # free Hindi/Gujarati test voice
+faster-whisper    # reel teardown transcripts (research stage)
+soundfile         # only the legacy machine.py / client_reel.py need it
+playwright        # only the legacy ig_research.py needs it

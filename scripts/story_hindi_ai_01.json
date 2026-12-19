@@ -1,0 +1,102 @@
+{
+  "title": "एक रात के लिए पूरा बिज़नेस AI को दिया — सुबह 6 बजे जो हुआ!",
+  "caption": "रविवार रात 12 बजे पूरा सिस्टम Autopilot पर डाल दिया — सुबह 6 बजे 47 नए ऑर्डर। Comment AI अगर Part 2 देखना है!",
+  "beats": [
+    {
+      "tag": "SUNDAY 12:00 AM",
+      "vo": "रविवार रात बारह बजे मैंने अपने क्लाइंट का पूरा इंस्टाग्राम और वेबसाइट ऑटोपायलट पर डाल दिया, और फोन साइलेंट कर दिया।",
+      "lines": [
+        [
+          ["RAAT 12 BAJE", "md"],
+          ["BUSINESS ON AUTOPILOT", "hi"]
+        ]
+      ],
+      "vis": "char_phone",
+      "data": {
+        "clock": "12:00 AM",
+        "mood": "happy",
+        "notifs": ["AI Autopilot: ON", "Website Funnel: LIVE", "Phone: SILENT"]
+      }
+    },
+    {
+      "tag": "THE PANIC CALL",
+      "vo": "क्लाइंट बोला, भाई पागल हो गए हो क्या? कल सुबह मीटिंग है, अगर कुछ बिगड़ा तो सब ख़त्म!",
+      "lines": [
+        [
+          ["CLIENT PANICKED:", "md"],
+          ["“SAB KHATM HO JAYEGA!”", "hi"]
+        ]
+      ],
+      "vis": "char_shop",
+      "data": {
+        "mood": "shock",
+        "badge": "CLIENT: YE KYA KAR DIYA?!"
+      }
+    },
+    {
+      "tag": "NIGHT SHIFT",
+      "vo": "लेकिन रात भर हमारा सिस्टम सोया नहीं। उसने पचास वायरल ट्रेंड्स स्कैन किए, और तीन सेकंड वाले बोरिंग हुक्स हटा दिए।",
+      "lines": [
+        [
+          ["50 TRENDS SCANNED", "md"],
+          ["WEAK HOOKS KILLED", "hi"]
+        ]
+      ],
+      "vis": "char_math",
+      "data": {
+        "board_title": "AI NIGHT SHIFT",
+        "big_num": "50 TRENDS",
+        "sub1": "3-sec drop-offs removed",
+        "sub2": "High-retention hooks live"
+      }
+    },
+    {
+      "tag": "LIVE ON SITE",
+      "vo": "और वेबसाइट पर आने वाले हर विज़िटर को उसकी पसंद के हिसाब से लाइव ऑफ़र दिखाया, बिना एक भी इंसान के जागे।",
+      "lines": [
+        [
+          ["SMART WEBSITE", "md"],
+          ["CUSTOM OFFER LIVE", "hi"]
+        ]
+      ],
+      "vis": "char_split",
+      "data": {
+        "left_title": "OLD STATIC SITE",
+        "left_val": "0% Action",
+        "right_title": "SMART AI SITE",
+        "right_val": "Instant Match"
+      }
+    },
+    {
+      "tag": "6:00 AM RESULT",
+      "vo": "सुबह छह बजे जब क्लाइंट ने फोन अनलॉक किया, सैंतालीस नए ऑर्डर, एक लाख अस्सी हज़ार की सेल, और ज़ीरो ऐड स्पेंड।",
+      "lines": [
+        [
+          ["6:00 AM UNLOCK:", "md"],
+          ["47 ORDERS • Rs. 1.8L", "hi"]
+        ]
+      ],
+      "vis": "char_win",
+      "data": {
+        "big_num": "47 ORDERS • Rs. 1.8L",
+        "sub": "Subah 6 AM tak • ZERO extra ad spend"
+      }
+    },
+    {
+      "tag": "PART 2 TOMORROW",
+      "vo": "ये कोई जादू नहीं, सही सिस्टम का कमाल है। अगर देखना चाहते हो कि ये सेटअप कैसे काम करता है, कमेंट में ए आई लिखो।",
+      "lines": [
+        [
+          ["COMMENT", "md"],
+          ["“AI” FOR PART 2", "hi"]
+        ]
+      ],
+      "vis": "story_cta",
+      "keyword": "AI",
+      "data": {
+        "keyword": "AI",
+        "sub": "Part 2 kal aa raha hai!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Zoya",
+  "handle": "@Zoya",
+  "language": "hi",
+  "personality": "Gorgeous expressive laughing Indian roommate who fuels the banter",
+  "portrait_prompt": "Photorealistic close-up portrait of a gorgeous 24-year-old Indian woman with voluminous wavy honey-brown hair, glowing skin, wearing a sky-blue zip-up hoodie, warm playful laugh, warm apartment lighting, studio quality",
+  "full_body_prompt": "Photorealistic full-body shot of a gorgeous 24-year-old Indian woman with voluminous wavy honey-brown hair, wearing a sky-blue zip-up hoodie and navy joggers, holding a smartphone, warm Indian apartment",
+  "prompt_anchor": "Photorealistic close-up portrait of a gorgeous 24-year-old Indian woman with voluminous wavy honey-brown hair, glowing skin, wearing a sky-blue zip-up hoodie, warm playful laugh, warm apartment lighting, studio quality",
+  "portrait_image": "/path/to/ww-reel-machine/clients/dosti-series/cast/zoya/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/dosti-series/cast/zoya/full_body.png",
+  "flow_character_id": "73bd7a7a-6827-4711-8e81-6785e14c9453",
+  "flow_character_url": "https://flow.google.com/project/1779b921-bcf9-4b8c-9703-2c27860ec5c5/character/73bd7a7a-6827-4711-8e81-6785e14c9453",
+  "voice": {
+    "saved_name": "Zoya",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi",
+    "sample_dialogue": "Arre yaar, Dune toh housefull ho gaya!"
+  },
+  "locked": true
+}

@@ -1,0 +1,12 @@
+{
+  "theme": "silver_dot",
+  "voice_id": "onwK4e9ZLuTAKqWW03F9",
+  "title": "Customers Are Asking ChatGPT — Are You Even Listed?",
+  "caption": "Search has changed. People ask AI for the best local brand before they ever click a blue link. Comment AISEARCH.",
+  "beats": [
+    {"tag": "SEO + AI SEARCH", "vo": "Yesterday, a high-intent buyer asked ChatGPT: 'Who is the best agency in my city?' Your competitor showed up. You didn't.", "vis": "hero", "data": {"kicker": "THE 2026 SEARCH SHIFT", "serif": "AI Search", "sans": "REPLACED LINKS.", "sub": "If AI can't verify your authority, you're invisible."}},
+    {"tag": "WHY YOU MISS OUT", "vo": "Old keyword stuffing is dead. AI models rank structured schema, real case studies, and trusted digital citations.", "vis": "list", "data": {"title": "3 AI Ranking Signals", "items": ["Structured JSON-LD schema", "Verified portfolio proof", "Authority brand mentions"]}},
+    {"tag": "THE COMPOUNDING WIN", "vo": "Once your site is engineered for both Google and AI search, free high-intent leads arrive every single week.", "vis": "stat", "data": {"kicker": "ORGANIC LEADS", "value": "ZERO AD COST", "sub": "Compounding visibility month after month."}},
+    {"tag": "CHECK YOUR BRAND", "vo": "Want to know if AI recommends your business right now? Comment AI Search and we'll test it.", "vis": "cta", "keyword": "AISEARCH", "data": {"kicker": "FUTURE-PROOF SEO", "keyword": "AISEARCH", "sub": "Comment AISEARCH for a visibility check."}}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "skill": "sculta",
+  "evals": [
+    {"id": "sc_1", "prompt": "Generate a bespoke 3D prop via `reelmachine.assets.build_bespoke_sculta_prop()`", "pass_criteria": "Produces non-empty watertight .glb mesh and 4-view studio preview"},
+    {"id": "sc_2", "prompt": "Verify Sculta WASM engine loads inside `boris-3d/skills/boris-3d/tools/sculta-engine.mjs`", "pass_criteria": "sculta-3d renders without Blender dependency"},
+    {"id": "sc_3", "prompt": "Confirm R4 Sculta thriller reel passes `reel.py novelty` and `quality.run_gate()`", "pass_criteria": "runs/bespoke3/03_sculta_3d_thriller passes both novelty and QC"}
+  ]
+}

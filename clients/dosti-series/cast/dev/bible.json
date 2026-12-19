@@ -1,0 +1,23 @@
+{
+  "name": "Dev",
+  "handle": "@Dev",
+  "language": "hi",
+  "personality": "Charismatic handsome dramatic Indian roommate in a green cape",
+  "portrait_prompt": "Photorealistic close-up portrait of a very handsome 25-year-old Indian man with sharp jawline, styled messy dark hair, light beard, charismatic eyes, wearing an emerald-green hooded Doctor Doom cloak with gold clasps over a black tee, warm apartment lighting, studio quality",
+  "full_body_prompt": "Photorealistic full-body shot of a very handsome 25-year-old Indian man with sharp jawline, styled messy dark hair, light beard, wearing an emerald-green hooded Doctor Doom cloak with gold clasps, black tee, and dark jeans, warm Indian apartment",
+  "prompt_anchor": "Photorealistic close-up portrait of a very handsome 25-year-old Indian man with sharp jawline, styled messy dark hair, light beard, charismatic eyes, wearing an emerald-green hooded Doctor Doom cloak with gold clasps over a black tee, warm apartment lighting, studio quality",
+  "portrait_image": "/path/to/ww-reel-machine/clients/dosti-series/cast/dev/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/dosti-series/cast/dev/full_body.png",
+  "flow_character_id": "f5463dbb-6469-4f4b-8920-583cc8b04a30",
+  "flow_character_url": "https://flow.google.com/project/1779b921-bcf9-4b8c-9703-2c27860ec5c5/character/f5463dbb-6469-4f4b-8920-583cc8b04a30",
+  "voice": {
+    "saved_name": "Dev",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi",
+    "sample_dialogue": "Doomsday! Thursday midnight, front row, sirf tu aur main!"
+  },
+  "locked": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Ananya",
+  "handle": "@Ananya",
+  "language": "hi",
+  "personality": "Sarcastic deadpan Hindi sitcom roommate with round glasses, dry wit",
+  "portrait_prompt": "Photorealistic close-up portrait of a 24-year-old Indian woman with wavy dark brown hair, round tortoiseshell glasses, wearing a cozy mustard yellow knit sweater, dry sarcastic deadpan expression, warm indoor apartment lighting, neutral backdrop",
+  "full_body_prompt": "Photorealistic full-body shot of a 24-year-old Indian woman with wavy dark brown hair, round tortoiseshell glasses, wearing a cozy mustard yellow knit sweater and blue jeans, standing in a warm apartment hallway",
+  "prompt_anchor": "Photorealistic close-up portrait of a 24-year-old Indian woman with wavy dark brown hair, round tortoiseshell glasses, wearing a cozy mustard yellow knit sweater, dry sarcastic deadpan expression, warm indoor apartment lighting, neutral backdrop",
+  "portrait_image": "/path/to/ww-reel-machine/clients/hindi-sitcom/cast/ananya/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/hindi-sitcom/cast/ananya/full_body.png",
+  "flow_character_id": "09d1d61e-996f-41e3-bee1-6dd76c104a30",
+  "flow_character_url": "https://flow.google.com/project/c9e5dd13-775a-4ab9-b02e-e4d491a9dc4f/character/09d1d61e-996f-41e3-bee1-6dd76c104a30",
+  "voice": {
+    "saved_name": "Ananya",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi",
+    "sample_dialogue": "Chabi tere paas thi, maine toh sirf pizza pakda tha!"
+  },
+  "locked": false
+}

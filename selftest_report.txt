@@ -1,0 +1,9 @@
+[PASS] bin:ffmpeg: /opt/homebrew/bin/ffmpeg
+[PASS] bin:ffprobe: /opt/homebrew/bin/ffprobe
+[PASS] py:numpy: installed
+[PASS] py:PIL: installed
+[PASS] py:playwright: installed
+[PASS] py:edge_tts: installed
+[PASS] toon:index.html: present
+[PASS] toon:render_test: 318150 bytes in 5.2s
+ALL GOOD

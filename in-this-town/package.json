@@ -1,0 +1,5 @@
+{
+  "name":"in-this-town","version":"1.0.0","private":true,"type":"module",
+  "scripts":{"render":"node scripts/make.mjs"},
+  "dependencies":{"puppeteer-core":"24.25.0","three":"0.180.0"}
+}

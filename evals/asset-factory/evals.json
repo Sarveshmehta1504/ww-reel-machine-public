@@ -1,0 +1,8 @@
+{
+  "skill": "asset-factory",
+  "evals": [
+    {"id": "af_1", "prompt": "Create and lock a Cast Bible for Aarav under web-wizard", "pass_criteria": "cast_lock.json created and subsequent edit without --unlock raises RuntimeError"},
+    {"id": "af_2", "prompt": "Generate WORKORDER_ASSETS.json with 3-layer background, alt angle, and 3+ transparent props", "pass_criteria": "variety_check.new_props_count >= 3 and official_logo is assets/tm_logo.png"},
+    {"id": "af_3", "prompt": "Validate assets with --check and reject opaque props or duplicates", "pass_criteria": "check_asset_workorder returns ok=true on valid RGBA assets and ok=false on opaque prop"}
+  ]
+}

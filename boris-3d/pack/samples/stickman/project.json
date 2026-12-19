@@ -1,0 +1,7 @@
+{
+  "engine": "stickman",
+  "title": "Sample: the lighthouse that walked",
+  "scenes": ["s01_lighthouse"],
+  "end": 5.5,
+  "settings": { "format": "landscape", "detail": false, "web": { "on": false } }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "PRIYA",
+  "chip": [
+    94,
+    234,
+    212
+  ],
+  "skin": [
+    227,
+    164,
+    126
+  ],
+  "sleeve": [
+    13,
+    148,
+    136
+  ],
+  "long_sleeve": true,
+  "head_h": 330,
+  "head_dy": 10,
+  "torso_w": 250
+}

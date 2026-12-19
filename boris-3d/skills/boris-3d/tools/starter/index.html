@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>film</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; }
+  #film, #overlay { position: absolute; left: 0; top: 0; display: block; }
+</style>
+<!-- the tools serve three.js at /__three/, so these two names always resolve -->
+<script type="importmap">
+{ "imports": { "three": "/__three/build/three.module.js", "three/addons/": "/__three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="film"></canvas>     <!-- the picture (WebGL or 2D) -->
+  <canvas id="overlay"></canvas>  <!-- captions and titles (2D), captured with the picture -->
+</div>
+<script type="module" src="./shots.js"></script>
+</body>
+</html>

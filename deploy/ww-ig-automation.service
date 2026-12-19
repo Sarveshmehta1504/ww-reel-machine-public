@@ -1,0 +1,16 @@
+# 24/7 Instagram Auto-DM, Comment-Reply & Pro Dashboard on Oracle Cloud Ubuntu
+# sudo cp deploy/ww-ig-automation.service /etc/systemd/system/ && sudo systemctl enable --now ww-ig-automation
+[Unit]
+Description=Web Wizard IG Auto-DM & Comment Webhook Server
+After=network-online.target
+
+[Service]
+WorkingDirectory=/home/ubuntu/ww-reel-machine
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/ubuntu/ww-reel-machine/.venv/bin/python3 ig_webhook.py serve --host 127.0.0.1 --port 4202
+Restart=always
+RestartSec=5
+User=ubuntu
+
+[Install]
+WantedBy=multi-user.target

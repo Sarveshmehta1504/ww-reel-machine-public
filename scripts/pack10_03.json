@@ -1,0 +1,12 @@
+{
+  "theme": "cream_pin",
+  "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+  "title": "100,000 Views Overnight, Zero Sales",
+  "caption": "Views without buyer intent are just entertainment. Here is how to turn Reels into actual pipeline. Comment GROWTH.",
+  "beats": [
+    {"tag": "REELS STRATEGY", "vo": "A client's reel hit one hundred thousand views overnight. Total inquiries? Literally zero.", "vis": "hero", "data": {"kicker": "THE VIRAL MYTH", "serif": "100K Views.", "sans": "ZERO SALES.", "sub": "Entertainment is not a sales funnel."}},
+    {"tag": "WHY IT FAILED", "vo": "Without strategy, content only attracts random scrollers. No buyer intent, no trust, no revenue.", "vis": "pinned", "data": {"title": "Empty Reach", "items": ["Wrong audience", "No clear problem", "No next step"]}},
+    {"tag": "THE SHIFT", "vo": "Every reel should teach a real business lesson, show the cost of inaction, and invite the right buyer to DM.", "vis": "stat", "data": {"kicker": "INTENT > VIEWS", "value": "4,000 Views", "sub": "Can out-earn 400,000 random views."}},
+    {"tag": "LEARN THE SYSTEM", "vo": "Stop chasing empty numbers. Comment Growth and I'll share our 3-part hook framework.", "vis": "cta", "keyword": "GROWTH", "data": {"kicker": "CONTENT THAT CONVERTS", "keyword": "GROWTH", "sub": "Comment GROWTH for our hook framework."}}
+  ]
+}

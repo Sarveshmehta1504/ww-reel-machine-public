@@ -1,0 +1,14 @@
+{
+  "slug": "web-wizard",
+  "name": "Web Wizard",
+  "renderer": "ww_v3",
+  "language": "hi-en",
+  "site_url": "https://www.web-wizard.in",
+  "instagram": "@web_wizard.in",
+  "phone": "+91 00000 00000",
+  "reels_per_day": 1,
+  "cta_keywords": ["SCALE", "AUTO", "CRM", "WEBSITE"],
+  "services": ["websites", "restaurant CRM", "retail/jewellery CRM", "ERP/management software", "AI chatbots", "WhatsApp automation", "SEO", "Meta ads", "social media management", "logo/branding"],
+  "tts": {"backend": "elevenlabs_web", "web_voice": "Vikram", "voice_id": "", "model_id": "eleven_multilingual_v2", "edge_voice": "hi-IN-MadhurNeural",
+          "voice_settings": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.45, "use_speaker_boost": true, "speed": 1.1}}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Meera",
+  "role": "Sharp-Witted Reality Check (Queen of Deadpan Side-Eye)",
+  "age": 23,
+  "face_structure": "Soft oval face, expressive dark eyes, tiny black bindi, radiant natural Indian skin",
+  "hair": "Soft long wavy dark brown-black hair",
+  "wardrobe": "Deep wine-maroon sheer chiffon saree with patterned sleeveless blouse, oxidized silver jhumkas, thin gold chain, tiny bindi",
+  "personality": "Smartest person in the flat, spots every lie in 0.5 seconds, iconic deadpan camera stares",
+  "voice": {
+    "saved_name": "Meera",
+    "base_voice": "auto",
+    "tone": "sharp, witty, deadpan Hindi-English",
+    "pitch": "medium",
+    "pacing": "crisp comedic timing",
+    "language": "hi-en",
+    "sample_dialogue": "Aarav, agar tumne phir se Ananya ka naam liya na, toh main ghar ki chaabi chhupa doongi."
+  },
+  "portrait_prompt": "Photorealistic 23-year-old stunning Indian woman, voluminous dark wavy hair, tiny bindi, oxidized silver jhumkas, deep wine-maroon sheer chiffon saree with patterned sleeveless blouse, warm lighting",
+  "language": "hi-en",
+  "locked": true,
+  "portrait_path": "/path/to/ww-reel-machine/clients/yaari-villa/cast/meera/portrait.png",
+  "cast_sheet_path": "/path/to/ww-reel-machine/clients/yaari-villa/cast/meera/cast_sheet.png",
+  "handle": "@Meera",
+  "full_body_prompt": "",
+  "prompt_anchor": "Photorealistic 23-year-old stunning Indian woman, voluminous dark wavy hair, tiny bindi, oxidized silver jhumkas, deep wine-maroon sheer chiffon saree with patterned sleeveless blouse, warm lighting",
+  "portrait_image": "/path/to/ww-reel-machine/clients/yaari-villa/cast/meera/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/yaari-villa/cast/meera/full_body.png",
+  "flow_character_id": "4c664fbc-cbf4-4506-9659-d3949b6c3eed",
+  "flow_character_url": "https://flow.google.com/project/1779b921-bcf9-4b8c-9703-2c27860ec5c5/character/4c664fbc-cbf4-4506-9659-d3949b6c3eed"
+}

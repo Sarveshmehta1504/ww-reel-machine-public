@@ -1,0 +1,23 @@
+{
+  "name": "Vikram",
+  "handle": "@Vikram",
+  "language": "hi",
+  "personality": "Overconfident dramatic Hindi sitcom roommate, expressive comedy, natural Mumbai Hinglish",
+  "portrait_prompt": "Photorealistic close-up portrait of a 25-year-old Indian man with messy black hair, expressive eyebrows, wearing an oversized olive green hoodie, dramatic comedic expression, warm apartment hallway lighting, neutral backdrop",
+  "full_body_prompt": "Photorealistic full-body shot of a 25-year-old Indian man with messy black hair, wearing an oversized olive green hoodie, dark joggers, and white sneakers, standing in a warm apartment hallway",
+  "prompt_anchor": "Photorealistic close-up portrait of a 25-year-old Indian man with messy black hair, expressive eyebrows, wearing an oversized olive green hoodie, dramatic comedic expression, warm apartment hallway lighting, neutral backdrop",
+  "portrait_image": "/path/to/ww-reel-machine/clients/hindi-sitcom/cast/vikram/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/hindi-sitcom/cast/vikram/full_body.png",
+  "flow_character_id": "af330cc5-17a1-4cf5-9073-a9ab85138bf2",
+  "flow_character_url": "https://flow.google.com/project/c9e5dd13-775a-4ab9-b02e-e4d491a9dc4f/character/af330cc5-17a1-4cf5-9073-a9ab85138bf2",
+  "voice": {
+    "saved_name": "Vikram",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi",
+    "sample_dialogue": "Side hat, aaj darwaza meri takat se tootega!"
+  },
+  "locked": false
+}

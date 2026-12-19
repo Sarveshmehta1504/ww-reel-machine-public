@@ -1,0 +1,12 @@
+{
+  "theme": "noir_gold",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "title": "Why 4 Agencies Ruined One Brand's Revenue",
+  "caption": "Hiring 4 separate vendors creates 4 separate goals and zero accountability. Learn why 1 connected system wins. Comment SYSTEM.",
+  "beats": [
+    {"tag": "CASE STUDY 01", "vo": "One brand hired four separate agencies: Reels, Ads, Website, and CRM. Six months later, revenue dropped twenty percent.", "vis": "hero", "data": {"kicker": "THE SILO TRAP", "serif": "4 Agencies.", "sans": "-20% REVENUE.", "sub": "Everyone blamed someone else."}},
+    {"tag": "THE LESSON", "vo": "When your marketing team doesn't talk to your tech team, every ad click leaks through a broken funnel.", "vis": "list", "data": {"title": "Where It Broke", "items": ["Reels brought cold views", "Slow site lost 60% clicks", "Zero CRM follow-up"]}},
+    {"tag": "THE FIX", "vo": "We replaced all four silos with one connected system: hook-first content, sub-two-second web, and instant lead capture.", "vis": "stat", "data": {"kicker": "14 DAYS LATER", "value": "3.2x ROAS", "sub": "Same ad spend. One unified team."}},
+    {"tag": "COMMENT TO LEARN", "vo": "Stop managing four vendors. Comment System and I'll send you the exact architecture.", "vis": "cta", "keyword": "SYSTEM", "data": {"kicker": "CONNECTED GROWTH", "keyword": "SYSTEM", "sub": "Comment SYSTEM for the full breakdown."}}
+  ]
+}

@@ -1,0 +1,145 @@
+{
+ "title": "Competitor Better Nahi, Fast Hai",
+ "caption": "Tumhara competitor tumse achha nahi hai — bas tumse pehle reply karta hai. Web Wizard ka 24x7 WhatsApp AI + Fast Website + Custom CRM har lead ko 3 second mein convert karta hai. Comment AI!",
+ "beats": [
+  {
+   "vo": "आपका कॉम्पिटिटर आपसे बेहतर नहीं है, बस आपसे तेज़ रिप्लाई करता है।",
+   "lines": [
+    [
+     ["Competitor better nahi,", "ser"]
+    ],
+    [
+     ["BAS FAST", "hi"],
+     ["hai.", "md"]
+    ]
+   ],
+   "vis": "shock"
+  },
+  {
+   "vo": "रात ग्यारह बजे कस्टमर मैसेज करता है, और आपका रिप्लाई सुबह आता है।",
+   "lines": [
+    [
+     ["Raat 11 baje", "sm"],
+     ["DM,", "him"]
+    ],
+    [
+     ["reply subah?", "ser"]
+    ]
+   ],
+   "vis": "chat"
+  },
+  {
+   "vo": "तब तक वो कस्टमर आपके सामने वाले से ऑर्डर कर चुका होता है।",
+   "lines": [
+    [
+     ["Tab tak", "ser"]
+    ],
+    [
+     ["ORDER GAYA", "hi"]
+    ],
+    [
+     ["competitor ko.", "md"]
+    ]
+   ],
+   "vis": "comp"
+  },
+  {
+   "vo": "दिन के सिर्फ़ दो छूटे कस्टमर, मतलब महीने के साठ हज़ार का सीधा नुकसान।",
+   "lines": [
+    [
+     ["2 missed leads/day =", "sm"]
+    ],
+    [
+     ["₹60,000", "hi"],
+     ["LOSS.", "big"]
+    ]
+   ],
+   "vis": "calc"
+  },
+  {
+   "vo": "वेब विज़ार्ड बनाता है आपका चौबीस घंटे चलने वाला ए आई बिज़नेस सिस्टम।",
+   "lines": [
+    [
+     ["Web Wizard:", "ser"]
+    ],
+    [
+     ["24x7 AI", "hi"]
+    ],
+    [
+     ["business system.", "md"]
+    ]
+   ],
+   "vis": "grid"
+  },
+  {
+   "vo": "फास्ट वेबसाइट, व्हाट्सएप ए आई बॉट, कस्टम सी आर एम और ऑटो फॉलो-अप — सब कनेक्टेड।",
+   "lines": [
+    [
+     ["4 AI + Web Tools,", "sm"]
+    ],
+    [
+     ["1 CONNECTED", "hi"],
+     ["hub.", "md"]
+    ]
+   ],
+   "vis": "list",
+   "data": {
+    "items": [
+     "Fast Google-Ready Website",
+     "3-Sec WhatsApp AI Reply",
+     "Custom CRM & Billing",
+     "Auto Follow-Up & Quotes"
+    ]
+   }
+  },
+  {
+   "vo": "नया लीड आते ही तीन सेकंड में रिप्लाई, कोटेशन और फॉलो-अप अपने आप जाता है।",
+   "lines": [
+    [
+     ["New lead =", "ser"]
+    ],
+    [
+     ["3-SECOND", "hi"],
+     ["auto reply.", "md"]
+    ]
+   ],
+   "vis": "stack"
+  },
+  {
+   "vo": "सत्तर प्रतिशत ज़्यादा कन्वर्ज़न, और रोज़ के दो घंटे की सीधी बचत।",
+   "lines": [
+    [
+     ["Real impact,", "ser"],
+     ["ZERO", "hi"],
+     ["chaos.", "md"]
+    ]
+   ],
+   "vis": "stat",
+   "data": {
+    "label": "LEAD CONVERSION",
+    "value": "+70%",
+    "sub": "2 hours saved every single day"
+   }
+  },
+  {
+   "vo": "फ्री डेमो के लिए कमेंट में ए आई लिखें, या अभी हमें कॉल करें।",
+   "lines": [
+    [
+     ["Comment mein", "sm"]
+    ],
+    [
+     ["“AI”", "hi"],
+     ["likhein.", "sm"]
+    ],
+    [
+     ["Free demo DM mein.", "ser"]
+    ]
+   ],
+   "vis": "cta",
+   "keyword": "AI",
+   "data": {
+    "keyword": "AI"
+   }
+  }
+ ]
+}

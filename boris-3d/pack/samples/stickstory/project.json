@@ -1,0 +1,7 @@
+{
+  "engine": "stickstory",
+  "title": "Sample: every thought in the room",
+  "scenes": ["s01_kitchen"],
+  "end": 6,
+  "settings": { "format": "landscape", "look": "story" }
+}

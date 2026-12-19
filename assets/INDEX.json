@@ -1,0 +1,2863 @@
+{
+  "version": 1,
+  "total": 173,
+  "quarantined_count": 138,
+  "usable_count": 35,
+  "assets": [
+    {
+      "id": "e038b60040a8",
+      "path": "assets/INDEX.json",
+      "type": "doc_or_meta",
+      "tags": [],
+      "size_bytes": 83059,
+      "sha256": "af8bd757363bbf87",
+      "where_used": [],
+      "quality_score": 3,
+      "quality_reason": "metadata, rig, or context document",
+      "quarantined": false
+    },
+    {
+      "id": "0ca9db7fd3e8",
+      "path": "assets/krishna jewellers/CONTEXT/capsule-context(9).md",
+      "type": "legacy_excluded",
+      "tags": [
+        "CONTEXT",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 54111,
+      "sha256": "9e9fd98b0c24d577",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "814c02e070fc",
+      "path": "assets/krishna jewellers/Logo/Krishna Logo.png",
+      "type": "legacy_excluded",
+      "tags": [
+        "Logo",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 742708,
+      "sha256": "2ca7775d67a2ac89",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "f8e7712e8d71",
+      "path": "assets/krishna jewellers/Logo/WhatsApp Image 2026-10-22 at 11.42.53 PM (1).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "Logo",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 233224,
+      "sha256": "ed56c9e318672fb1",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "e91b79e7c571",
+      "path": "assets/krishna jewellers/Logo/WhatsApp Image 2026-10-22 at 11.42.53 PM.jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "Logo",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 198618,
+      "sha256": "2151821816bee633",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "47a7cdda68fd",
+      "path": "assets/krishna jewellers/Logo/hare krishna jewellers logo 2.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "Logo",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 459689,
+      "sha256": "1a7071669fddffe6",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "08cc3cf56e9f",
+      "path": "assets/krishna jewellers/Logo/hare krishna jewellers logo 2.png",
+      "type": "legacy_excluded",
+      "tags": [
+        "Logo",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 766230,
+      "sha256": "e34aa05c1749a3cd",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "6a584796ae63",
+      "path": "assets/krishna jewellers/Logo/krishna jewellers  logo 1.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "Logo",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 346662,
+      "sha256": "200597346bed9263",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "606c2a51fb7e",
+      "path": "assets/krishna jewellers/Logo/krishna jewellers  logo 1.png",
+      "type": "legacy_excluded",
+      "tags": [
+        "Logo",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 671847,
+      "sha256": "c6a5eeb2e6228fe8",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "1b72db30cd3a",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.29 PM (1).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 118101,
+      "sha256": "758dc31dc8af3a10",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "37e01473e86c",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.29 PM (2).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 67033,
+      "sha256": "e7605f4084a8e03c",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "aa2b220a8434",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.29 PM.jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 86165,
+      "sha256": "2b1e3f5f8872015f",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "5aae32e05593",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.30 PM (1).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 99433,
+      "sha256": "559301d5e59a76ce",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "c25522c10c97",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.30 PM (2).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 126627,
+      "sha256": "a837a67ff38f0f74",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "2fed7b889110",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.30 PM (3).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 113724,
+      "sha256": "888b8ecf3f8fefc0",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "b590827d4db1",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.30 PM (4).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 106843,
+      "sha256": "a801c8aa401bc166",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "6c803bec35c7",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.30 PM (5).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 160471,
+      "sha256": "805ad0073d525afd",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "58b7b655e69a",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.30 PM (6).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 109407,
+      "sha256": "371ff8309c5ca755",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "637568859398",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.30 PM (7).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 60737,
+      "sha256": "5d89c2dafdd751e8",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "65c4ca495298",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.30 PM (8).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 168887,
+      "sha256": "a981af6f089777cf",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "cfa324a6cf44",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.30 PM (9).jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 39198,
+      "sha256": "ba0fcc87fc19cd3b",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "4b7b3f1d3cc1",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/WhatsApp Image 2026-10-22 at 11.50.30 PM.jpeg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 92863,
+      "sha256": "8feb81926895dbac",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "163ce33b601b",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/uploaded_nov26/media_1795636400173_6d674743.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers",
+        "uploaded_nov26"
+      ],
+      "size_bytes": 147575,
+      "sha256": "068e8b33fd72ff98",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "d369e93624ab",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/uploaded_nov26/media_1795636400173_c756f4fe.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers",
+        "uploaded_nov26"
+      ],
+      "size_bytes": 89611,
+      "sha256": "2eb2c617fd0f170f",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "4dcd01ba2094",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/uploaded_nov26/media_1795636400174_295275ad.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers",
+        "uploaded_nov26"
+      ],
+      "size_bytes": 110411,
+      "sha256": "4a11635a1e2868d0",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "f2db08bbf969",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/uploaded_nov26/media_1795636400178_1223b8c1.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers",
+        "uploaded_nov26"
+      ],
+      "size_bytes": 130973,
+      "sha256": "79123ecf0c9f100f",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "f5f3859bd44f",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/uploaded_nov26/media_1795636400182_b5f709b9.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers",
+        "uploaded_nov26"
+      ],
+      "size_bytes": 157953,
+      "sha256": "44b20f7f43df755e",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "bfc3d0106fed",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/uploaded_nov26/media_1795636400189_e8890991.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers",
+        "uploaded_nov26"
+      ],
+      "size_bytes": 145637,
+      "sha256": "f087c7d4e7e98ad4",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "68f5cdd0ce45",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/uploaded_nov26/media_1795636400190_5e8960cc.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers",
+        "uploaded_nov26"
+      ],
+      "size_bytes": 135180,
+      "sha256": "cc133e6d98140140",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "3476699bd3c9",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/uploaded_nov26/media_1795636400191_48a12a58.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers",
+        "uploaded_nov26"
+      ],
+      "size_bytes": 193187,
+      "sha256": "8c5e6ca9f4903c6b",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "b3095bac1d58",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/uploaded_nov26/media_1795636400192_18d1a25f.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers",
+        "uploaded_nov26"
+      ],
+      "size_bytes": 80884,
+      "sha256": "67073d29786d203b",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "698208045e32",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/uploaded_nov26/media_1795636400192_b46b44d0.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers",
+        "uploaded_nov26"
+      ],
+      "size_bytes": 138697,
+      "sha256": "73e074f65ecd06df",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "55039c88b926",
+      "path": "assets/krishna jewellers/PRODUCTS IMAGES/uploaded_nov26/media_1795636400194_e847cfae.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "PRODUCTS_IMAGES",
+        "excluded",
+        "krishna_jewellers",
+        "uploaded_nov26"
+      ],
+      "size_bytes": 200610,
+      "sha256": "1154e38f3eec5a71",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "a73f797316f3",
+      "path": "assets/krishna jewellers/REFERANCE VIDEO/608758eee3ae876de0cd444577141423_720w.mp4",
+      "type": "legacy_excluded",
+      "tags": [
+        "REFERANCE_VIDEO",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 3658886,
+      "sha256": "c7c07c0e3cd9a1c9",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "d34f75bffa8e",
+      "path": "assets/krishna jewellers/REFERANCE VIDEO/ref_11.mp4",
+      "type": "legacy_excluded",
+      "tags": [
+        "REFERANCE_VIDEO",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 14817082,
+      "sha256": "e1c2df1af38afc68",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "5ef7302db8f0",
+      "path": "assets/krishna jewellers/REFERANCE VIDEO/ref_2.mp4",
+      "type": "legacy_excluded",
+      "tags": [
+        "REFERANCE_VIDEO",
+        "excluded",
+        "krishna_jewellers"
+      ],
+      "size_bytes": 2636384,
+      "sha256": "478d35190b76902c",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "8ee07709a51c",
+      "path": "assets/krishna jewellers/past videos/Krishna_Jewellers_Reel_FINAL_9x16.mp4",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "past_videos"
+      ],
+      "size_bytes": 3641721,
+      "sha256": "461840e42111dd3a",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "7c638ef30aee",
+      "path": "assets/krishna jewellers/photobooth_plates/plate_button.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "photobooth_plates"
+      ],
+      "size_bytes": 714885,
+      "sha256": "cd7199953135bc7d",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "7dc66bac98ca",
+      "path": "assets/krishna jewellers/photobooth_plates/plate_dispenser.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "photobooth_plates"
+      ],
+      "size_bytes": 793041,
+      "sha256": "0bc8c30ef87f3211",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "0cf7e8a1673f",
+      "path": "assets/krishna jewellers/photobooth_plates/plate_roller.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "photobooth_plates"
+      ],
+      "size_bytes": 718930,
+      "sha256": "754609b76d499a00",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "4467f2a3fd95",
+      "path": "assets/krishna jewellers/ref2_plates/endcard_lotus.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 534358,
+      "sha256": "b083ad45c22d6271",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "bacd8d35678f",
+      "path": "assets/krishna jewellers/ref2_plates/hero_pose_a.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 674790,
+      "sha256": "43ec5cffe8da0463",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "54f1eabd7012",
+      "path": "assets/krishna jewellers/ref2_plates/hero_pose_b.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 742199,
+      "sha256": "7eeded03b6f8a696",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "c1bef1f7e86c",
+      "path": "assets/krishna jewellers/ref2_plates/hero_pose_c.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 766752,
+      "sha256": "6a62cd0b53fb2fbf",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "6b55219f3c03",
+      "path": "assets/krishna jewellers/ref2_plates/model_hero_wearing.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 740696,
+      "sha256": "b083fe43c1cd427e",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "97c52e7f59d5",
+      "path": "assets/krishna jewellers/ref2_plates/model_swipe_base.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 685318,
+      "sha256": "cb9fffa8c0d7d88e",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "458405965223",
+      "path": "assets/krishna jewellers/ref2_plates/model_swipe_hand.jpg",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 665315,
+      "sha256": "973f96683204e814",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "3ccd8da68922",
+      "path": "assets/krishna jewellers/ref2_plates/nk_0.png",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 416927,
+      "sha256": "d27cbeb689cca789",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "9cdd3b944573",
+      "path": "assets/krishna jewellers/ref2_plates/nk_0_clean.png",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 404853,
+      "sha256": "b202806ff6bfb141",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "709b15556cdd",
+      "path": "assets/krishna jewellers/ref2_plates/nk_1.png",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 385440,
+      "sha256": "d8cfef9966fbe342",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "a213d1c3181e",
+      "path": "assets/krishna jewellers/ref2_plates/nk_1_clean.png",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 374882,
+      "sha256": "2a901d0c6ee5669a",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "a3c60951eef7",
+      "path": "assets/krishna jewellers/ref2_plates/nk_2.png",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 589974,
+      "sha256": "75700f7df977a797",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "b62d72e8a3db",
+      "path": "assets/krishna jewellers/ref2_plates/nk_295275ad_clean.png",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 476467,
+      "sha256": "6b7d93bf06cd58d2",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "e17fe7fdf40e",
+      "path": "assets/krishna jewellers/ref2_plates/nk_2_clean.png",
+      "type": "legacy_excluded",
+      "tags": [
+        "excluded",
+        "krishna_jewellers",
+        "ref2_plates"
+      ],
+      "size_bytes": 582310,
+      "sha256": "19a7c51b80acd594",
+      "where_used": [],
+      "quality_score": 1,
+      "quality_reason": "excluded legacy krishna-jewellers asset",
+      "quarantined": true
+    },
+    {
+      "id": "839c1800c436",
+      "path": "assets/royal roots/ROYAL_ROOTS_VIRAL_REEL_SYSTEM.md",
+      "type": "doc_or_meta",
+      "tags": [
+        "royal_roots"
+      ],
+      "size_bytes": 4356,
+      "sha256": "5bf2b02417082261",
+      "where_used": [],
+      "quality_score": 3,
+      "quality_reason": "metadata, rig, or context document",
+      "quarantined": false
+    },
+    {
+      "id": "a56692f9af9b",
+      "path": "assets/royal roots/context/capsule-context.md",
+      "type": "doc_or_meta",
+      "tags": [
+        "context",
+        "royal_roots"
+      ],
+      "size_bytes": 376088,
+      "sha256": "8af1447811cc1737",
+      "where_used": [],
+      "quality_score": 3,
+      "quality_reason": "metadata, rig, or context document",
+      "quarantined": false
+    },
+    {
+      "id": "e5a007f9223b",
+      "path": "assets/royal roots/laminates referance pdf/HOMIFY ROOTS LAMINATES CATALOUGE.pdf",
+      "type": "doc_or_meta",
+      "tags": [
+        "laminates_referance_pdf",
+        "royal_roots"
+      ],
+      "size_bytes": 239405766,
+      "sha256": "a15d91cafa791cf3",
+      "where_used": [],
+      "quality_score": 3,
+      "quality_reason": "metadata, rig, or context document",
+      "quarantined": false
+    },
+    {
+      "id": "9eb85bf8ebc8",
+      "path": "assets/royal roots/logo/homify roots logo.jpg",
+      "type": "image",
+      "tags": [
+        "logo",
+        "royal_roots"
+      ],
+      "size_bytes": 159536,
+      "sha256": "53c15dc7b05da8b6",
+      "where_used": [],
+      "quality_score": 3,
+      "quality_reason": "brand logo (non-transparent or legacy format)",
+      "quarantined": false,
+      "phash": "00cca828f8b03000"
+    },
+    {
+      "id": "8b15deef83ab",
+      "path": "assets/royal roots/logo/royal roots logo.jpg",
+      "type": "image",
+      "tags": [
+        "logo",
+        "royal_roots"
+      ],
+      "size_bytes": 191398,
+      "sha256": "ccf58d4c4c11ea29",
+      "where_used": [],
+      "quality_score": 3,
+      "quality_reason": "brand logo (non-transparent or legacy format)",
+      "quarantined": false,
+      "phash": "10e8a56868f03000"
+    },
+    {
+      "id": "80479360d0c6",
+      "path": "assets/royal roots/output/royal-roots_gujarati_vo.wav",
+      "type": "audio",
+      "tags": [
+        "output",
+        "royal_roots",
+        "voice_ref"
+      ],
+      "size_bytes": 3930366,
+      "sha256": "dfa7e9b526a31f32",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "audio reference or voice sample",
+      "quarantined": false
+    },
+    {
+      "id": "611796b8c445",
+      "path": "assets/royal roots/output/royal-roots_raat_247_collage_v2_9x16.mp4",
+      "type": "video",
+      "tags": [
+        "output",
+        "past_output",
+        "royal_roots"
+      ],
+      "size_bytes": 2268201,
+      "sha256": "ecf8dfff33ad9642",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy rendered video; quarantined from reuse",
+      "quarantined": true
+    },
+    {
+      "id": "4b485c6edecd",
+      "path": "assets/royal roots/output/royal-roots_raat_247_collage_v2_timed_script.json",
+      "type": "doc_or_meta",
+      "tags": [
+        "output",
+        "royal_roots"
+      ],
+      "size_bytes": 4358,
+      "sha256": "d444df4dfc18bbc3",
+      "where_used": [],
+      "quality_score": 3,
+      "quality_reason": "metadata, rig, or context document",
+      "quarantined": false
+    },
+    {
+      "id": "5ae056357922",
+      "path": "assets/royal roots/output/royal-roots_raat_247_collage_v2_vo.wav",
+      "type": "audio",
+      "tags": [
+        "output",
+        "royal_roots",
+        "voice_ref"
+      ],
+      "size_bytes": 2982288,
+      "sha256": "c0563725a4d62160",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "audio reference or voice sample",
+      "quarantined": false
+    },
+    {
+      "id": "f06e3616f6b6",
+      "path": "assets/royal roots/output/royal-roots_sasta_plywood_story_v1_9x16.mp4",
+      "type": "video",
+      "tags": [
+        "output",
+        "past_output",
+        "royal_roots"
+      ],
+      "size_bytes": 5564773,
+      "sha256": "a25eb66159b393f6",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy rendered video; quarantined from reuse",
+      "quarantined": true
+    },
+    {
+      "id": "ef8cba2413d6",
+      "path": "assets/royal roots/output/timed_script.json",
+      "type": "doc_or_meta",
+      "tags": [
+        "output",
+        "royal_roots"
+      ],
+      "size_bytes": 5957,
+      "sha256": "112de2146c637391",
+      "where_used": [],
+      "quality_score": 3,
+      "quality_reason": "metadata, rig, or context document",
+      "quarantined": false
+    },
+    {
+      "id": "f85a73b8f7e5",
+      "path": "assets/royal roots/products images/calibrated gold premium plywood.jpeg",
+      "type": "image",
+      "tags": [
+        "photo",
+        "products_images",
+        "royal_roots"
+      ],
+      "size_bytes": 190741,
+      "sha256": "6ccd40b7ebfe43bd",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "usable image asset (960x1280)",
+      "quarantined": false,
+      "phash": "e497151417136505"
+    },
+    {
+      "id": "90a7807b096c",
+      "path": "assets/royal roots/products images/calibrated hulk edition plywood.jpeg",
+      "type": "image",
+      "tags": [
+        "photo",
+        "products_images",
+        "royal_roots"
+      ],
+      "size_bytes": 186721,
+      "sha256": "b7bad323b18e3d68",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "usable image asset (960x1280)",
+      "quarantined": false,
+      "phash": "051313121b1b11c4"
+    },
+    {
+      "id": "a237592fe52d",
+      "path": "assets/royal roots/products images/calibrated oem special gold plywood.jpeg",
+      "type": "image",
+      "tags": [
+        "photo",
+        "products_images",
+        "royal_roots"
+      ],
+      "size_bytes": 166419,
+      "sha256": "5c5b8a5cb267dbd3",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "usable image asset (960x1280)",
+      "quarantined": false,
+      "phash": "1252565256565613"
+    },
+    {
+      "id": "b4f87402c9f5",
+      "path": "assets/royal roots/products images/calibrated platinum bwp plywood.jpeg",
+      "type": "image",
+      "tags": [
+        "photo",
+        "products_images",
+        "royal_roots"
+      ],
+      "size_bytes": 194447,
+      "sha256": "2b9b3a67154122d6",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "usable image asset (960x1280)",
+      "quarantined": false,
+      "phash": "9090855545d3444d"
+    },
+    {
+      "id": "bd7311a3b9ef",
+      "path": "assets/royal roots/products images/gold plywood 20 year warranty.jpeg",
+      "type": "image",
+      "tags": [
+        "photo",
+        "products_images",
+        "royal_roots"
+      ],
+      "size_bytes": 180456,
+      "sha256": "1bee2a67a140de12",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "usable image asset (960x1280)",
+      "quarantined": false,
+      "phash": "d6d387171694960a"
+    },
+    {
+      "id": "f86e1774bd85",
+      "path": "assets/royal roots/products images/rr85 plywood.jpeg",
+      "type": "image",
+      "tags": [
+        "photo",
+        "products_images",
+        "royal_roots"
+      ],
+      "size_bytes": 121532,
+      "sha256": "c37738b5afefcedd",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "usable image asset (960x1280)",
+      "quarantined": false,
+      "phash": "e4fe9fcfefaf7f7f"
+    },
+    {
+      "id": "c431af552199",
+      "path": "assets/royal roots/products images/shuttering plywood.jpeg",
+      "type": "image",
+      "tags": [
+        "photo",
+        "products_images",
+        "royal_roots"
+      ],
+      "size_bytes": 243440,
+      "sha256": "4d5985b35e0e0060",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "usable image asset (960x1280)",
+      "quarantined": false,
+      "phash": "534bcbce2ea8b59b"
+    },
+    {
+      "id": "f9e39e2d462a",
+      "path": "assets/royal roots/referance video/AQNRSXkbmp9UMzE2PuZ8HQbAYoiY0xsduAGiGgBvG2M_TGghvmxUSCZvJI3HyMR3qUsHZHEEPVr6CRl2Kb1B94bFNl0EPYooOnYaPnE.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance_video",
+        "reference",
+        "royal_roots"
+      ],
+      "size_bytes": 12657876,
+      "sha256": "8c04983f6c9f285d",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "c7f6323d6828",
+      "path": "assets/royal roots/referance video/AQOOF0hBztJYShUHoQKt7oMrIiJ8VQJkE2D9MrCrYzjgKWgN_hZigFi1uTL_3D8kCCwVqkCfoPSSccTxKpAcNN7vt917WT0NjzDdAx-3bUGs_g.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance_video",
+        "reference",
+        "royal_roots"
+      ],
+      "size_bytes": 1253863,
+      "sha256": "ce669fcd30c72a7e",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "e2cd47b4ee11",
+      "path": "assets/tm_logo_white.jpg",
+      "type": "image",
+      "tags": [
+        "logo",
+        "opaque"
+      ],
+      "size_bytes": 76746,
+      "sha256": "e9515668effc4a62",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "opaque JPG logo leaves rectangle edge; use transparent PNG",
+      "quarantined": true,
+      "phash": "0019866767880400"
+    },
+    {
+      "id": "86837a169163",
+      "path": "assets/toon/aarav/head_angry_m0.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 86000,
+      "sha256": "40f1e18052ecbc86",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e040400"
+    },
+    {
+      "id": "0dbef630ea7f",
+      "path": "assets/toon/aarav/head_angry_m0_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 80676,
+      "sha256": "02803e27c17e6f43",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e17860e0400"
+    },
+    {
+      "id": "d9751d21f958",
+      "path": "assets/toon/aarav/head_angry_m1.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 87926,
+      "sha256": "2e823444508320dc",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c06178e040400"
+    },
+    {
+      "id": "5d21e827a09d",
+      "path": "assets/toon/aarav/head_angry_m1_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 82579,
+      "sha256": "c926b3d144515ba9",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0617860e0400"
+    },
+    {
+      "id": "7e72024e2b34",
+      "path": "assets/toon/aarav/head_angry_m2.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 89176,
+      "sha256": "05706c75f8fb397c",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e040400"
+    },
+    {
+      "id": "f79c7018c540",
+      "path": "assets/toon/aarav/head_angry_m2_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 83888,
+      "sha256": "dbef77233353f8c3",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c161786060400"
+    },
+    {
+      "id": "22d55daae629",
+      "path": "assets/toon/aarav/head_angry_m3.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 90363,
+      "sha256": "fa52af15d5a24f66",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e040400"
+    },
+    {
+      "id": "5aeb8e842ff2",
+      "path": "assets/toon/aarav/head_angry_m3_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 85104,
+      "sha256": "111671c1b560bf8d",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060400"
+    },
+    {
+      "id": "bfc2e9af517c",
+      "path": "assets/toon/aarav/head_happy_m0.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 86465,
+      "sha256": "bef05dfee0ad82b0",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e0e0400"
+    },
+    {
+      "id": "fec0e4089a7d",
+      "path": "assets/toon/aarav/head_happy_m0_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 81382,
+      "sha256": "99dda6ab8a5469e0",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e17860e0c00"
+    },
+    {
+      "id": "c029c3e4af22",
+      "path": "assets/toon/aarav/head_happy_m1.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 87718,
+      "sha256": "a04f8057df306a13",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060400"
+    },
+    {
+      "id": "226507b78542",
+      "path": "assets/toon/aarav/head_happy_m1_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 82626,
+      "sha256": "2ab05518c59be7a1",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e0e0c00"
+    },
+    {
+      "id": "c3cfe83480f6",
+      "path": "assets/toon/aarav/head_happy_m2.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 89005,
+      "sha256": "ca4f0513a6038aad",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060400"
+    },
+    {
+      "id": "fa10925ba4f3",
+      "path": "assets/toon/aarav/head_happy_m2_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 83934,
+      "sha256": "4ee01ea42b263fb7",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e0e0c00"
+    },
+    {
+      "id": "6e6a431d6203",
+      "path": "assets/toon/aarav/head_happy_m3.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 90211,
+      "sha256": "07effc90afb1a405",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060400"
+    },
+    {
+      "id": "43d1247a4ff1",
+      "path": "assets/toon/aarav/head_happy_m3_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 85095,
+      "sha256": "cb98c5a0af2cf8b5",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e0e0c00"
+    },
+    {
+      "id": "ad5018c030e7",
+      "path": "assets/toon/aarav/head_neutral_m0.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 83903,
+      "sha256": "1fcea350b3c12823",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e0c0400"
+    },
+    {
+      "id": "9175188d8246",
+      "path": "assets/toon/aarav/head_neutral_m0_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 78856,
+      "sha256": "1214be1c7e5e631b",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e17860e0400"
+    },
+    {
+      "id": "ffb5cc549141",
+      "path": "assets/toon/aarav/head_neutral_m1.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 86069,
+      "sha256": "23ab5992013d8223",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c06178e0c0400"
+    },
+    {
+      "id": "426c334ff5e5",
+      "path": "assets/toon/aarav/head_neutral_m1_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 81020,
+      "sha256": "e5152865692e0667",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0617860e0400"
+    },
+    {
+      "id": "559b2a04d115",
+      "path": "assets/toon/aarav/head_neutral_m2.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 87381,
+      "sha256": "de2c6a4acaa5c47a",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e0c0400"
+    },
+    {
+      "id": "874ad69a7102",
+      "path": "assets/toon/aarav/head_neutral_m2_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 82350,
+      "sha256": "21ea6fb333a9b9fa",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060400"
+    },
+    {
+      "id": "4a92a6d7920c",
+      "path": "assets/toon/aarav/head_neutral_m3.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 88584,
+      "sha256": "6442edfcf7546006",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e040400"
+    },
+    {
+      "id": "c53e05cec436",
+      "path": "assets/toon/aarav/head_neutral_m3_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 83525,
+      "sha256": "7376c3e6cd8e60be",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060400"
+    },
+    {
+      "id": "e616e53b6835",
+      "path": "assets/toon/aarav/head_shocked_m0.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 85931,
+      "sha256": "c055fa72d8cb0369",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e0e0400"
+    },
+    {
+      "id": "b030877125d0",
+      "path": "assets/toon/aarav/head_shocked_m0_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 81204,
+      "sha256": "3b8c5f839d21bad1",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e0e0400"
+    },
+    {
+      "id": "cf85d6bef3e5",
+      "path": "assets/toon/aarav/head_shocked_m1.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 87316,
+      "sha256": "3107b71b9dde0ff9",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e0e0400"
+    },
+    {
+      "id": "04d200147c35",
+      "path": "assets/toon/aarav/head_shocked_m1_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 82591,
+      "sha256": "7f0d59e0604db2b6",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e0e0400"
+    },
+    {
+      "id": "a017583610fa",
+      "path": "assets/toon/aarav/head_shocked_m2.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 88597,
+      "sha256": "156a232368939d92",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e0e0400"
+    },
+    {
+      "id": "2195d3e2a59d",
+      "path": "assets/toon/aarav/head_shocked_m2_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 83921,
+      "sha256": "279948b52f6463cf",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e0e0400"
+    },
+    {
+      "id": "0bc831869597",
+      "path": "assets/toon/aarav/head_shocked_m3.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 89803,
+      "sha256": "ad7e75a432a19834",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e0e0400"
+    },
+    {
+      "id": "d47a0ea8fe61",
+      "path": "assets/toon/aarav/head_shocked_m3_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 85078,
+      "sha256": "cc660dd9db014af5",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e0e0400"
+    },
+    {
+      "id": "03436d532d6b",
+      "path": "assets/toon/aarav/head_worried_m0.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 85947,
+      "sha256": "2464730329190470",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e0c0400"
+    },
+    {
+      "id": "794707b5e855",
+      "path": "assets/toon/aarav/head_worried_m0_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 80780,
+      "sha256": "367eef6e5ca234ae",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e17860c0400"
+    },
+    {
+      "id": "a677d701b6ea",
+      "path": "assets/toon/aarav/head_worried_m1.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 87847,
+      "sha256": "53e5c1c95d919596",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c06178e0c0400"
+    },
+    {
+      "id": "04e95a0f68c2",
+      "path": "assets/toon/aarav/head_worried_m1_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 82721,
+      "sha256": "5dfc79d642b6129c",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0617860c0400"
+    },
+    {
+      "id": "0554d7c195b6",
+      "path": "assets/toon/aarav/head_worried_m2.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 89135,
+      "sha256": "0f94361bab01c186",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e0c0400"
+    },
+    {
+      "id": "e07676c32a2d",
+      "path": "assets/toon/aarav/head_worried_m2_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 83974,
+      "sha256": "162c5eabda1847b6",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e0c0400"
+    },
+    {
+      "id": "b88f6b6e42c8",
+      "path": "assets/toon/aarav/head_worried_m3.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 90303,
+      "sha256": "be71c29812223d7b",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e040400"
+    },
+    {
+      "id": "c38314a8ab79",
+      "path": "assets/toon/aarav/head_worried_m3_blink.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 85215,
+      "sha256": "329d927062ff6051",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e040400"
+    },
+    {
+      "id": "18ec325b60b8",
+      "path": "assets/toon/aarav/rig.json",
+      "type": "doc_or_meta",
+      "tags": [
+        "aarav",
+        "toon"
+      ],
+      "size_bytes": 226,
+      "sha256": "ebb8834b97b76257",
+      "where_used": [],
+      "quality_score": 3,
+      "quality_reason": "metadata, rig, or context document",
+      "quarantined": false
+    },
+    {
+      "id": "d56472411ff8",
+      "path": "assets/toon/aarav/torso.png",
+      "type": "image",
+      "tags": [
+        "aarav",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 33340,
+      "sha256": "cd80b0da5b3e31f0",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "070b0b0b0b0b0e4d"
+    },
+    {
+      "id": "8572a9540dee",
+      "path": "assets/toon/priya/head_angry_m0.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 98684,
+      "sha256": "f40287ab8c66ecbf",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "c8e79b59ff83",
+      "path": "assets/toon/priya/head_angry_m0_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 94791,
+      "sha256": "c42ea4c64253f219",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "b4b7703e5958",
+      "path": "assets/toon/priya/head_angry_m1.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 100233,
+      "sha256": "cc1e82f2389859c3",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "8ea56eaaec9d",
+      "path": "assets/toon/priya/head_angry_m1_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 96523,
+      "sha256": "fbe2f007bbd2b1d4",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "f6bda394df81",
+      "path": "assets/toon/priya/head_angry_m2.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 101273,
+      "sha256": "27f8b26974c8b59e",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "2c6a12913c2a",
+      "path": "assets/toon/priya/head_angry_m2_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 97580,
+      "sha256": "2fdf0b008047dd91",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "d1431d56be33",
+      "path": "assets/toon/priya/head_angry_m3.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 102338,
+      "sha256": "c204cd32c9d807b0",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "ef85f32c12a9",
+      "path": "assets/toon/priya/head_angry_m3_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 98649,
+      "sha256": "932c52ab139f5e49",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "09cbcc5a6876",
+      "path": "assets/toon/priya/head_happy_m0.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 99066,
+      "sha256": "57141713e22fe565",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "b7c102c2459f",
+      "path": "assets/toon/priya/head_happy_m0_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 95298,
+      "sha256": "103ca146b52a5b37",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "3dee8c4128d4",
+      "path": "assets/toon/priya/head_happy_m1.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 100088,
+      "sha256": "9ae0b08b2b2e93c4",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "250fdaa6527a",
+      "path": "assets/toon/priya/head_happy_m1_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 96444,
+      "sha256": "939c2c1b0384587d",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "1299f91c9491",
+      "path": "assets/toon/priya/head_happy_m2.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 101130,
+      "sha256": "cd69099dfb3279b7",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "f4e770edc4c9",
+      "path": "assets/toon/priya/head_happy_m2_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 97518,
+      "sha256": "deb6ddc2284d6a44",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "8e8d071f751a",
+      "path": "assets/toon/priya/head_happy_m3.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 102183,
+      "sha256": "d4673ca9f7b71125",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "8f220c4bcbaa",
+      "path": "assets/toon/priya/head_happy_m3_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 98571,
+      "sha256": "2efbe7d7b43217ab",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "ffe46d542b2a",
+      "path": "assets/toon/priya/head_neutral_m0.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 96776,
+      "sha256": "309827f72d93987a",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "f8351e1d9592",
+      "path": "assets/toon/priya/head_neutral_m0_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 92726,
+      "sha256": "87144e9a3138422f",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "562cf1f0afd2",
+      "path": "assets/toon/priya/head_neutral_m1.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 98542,
+      "sha256": "c600e3e39787b5f1",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "8a0e591130dc",
+      "path": "assets/toon/priya/head_neutral_m1_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 94746,
+      "sha256": "152b5a46618e5fb6",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "cfaeecdf0a47",
+      "path": "assets/toon/priya/head_neutral_m2.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 99602,
+      "sha256": "b0eb91e507379cfe",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "5d5468f09b46",
+      "path": "assets/toon/priya/head_neutral_m2_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 95902,
+      "sha256": "2c8057f5825a64c0",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "1a575f385b32",
+      "path": "assets/toon/priya/head_neutral_m3.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 100622,
+      "sha256": "96988c4f6c984e3e",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "9bdbee834f48",
+      "path": "assets/toon/priya/head_neutral_m3_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 96979,
+      "sha256": "bb0667ae2228a9f8",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "f26c1abad395",
+      "path": "assets/toon/priya/head_shocked_m0.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 96923,
+      "sha256": "20a890afd543f89e",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "082a6cbd78d3",
+      "path": "assets/toon/priya/head_shocked_m0_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 95117,
+      "sha256": "ab6a458eed93fb92",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c06178e060600"
+    },
+    {
+      "id": "d50bd7f0b690",
+      "path": "assets/toon/priya/head_shocked_m1.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 98067,
+      "sha256": "b7ec1f44e10688ee",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "cbb666d9ba80",
+      "path": "assets/toon/priya/head_shocked_m1_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 96386,
+      "sha256": "cf02f02c926026b8",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "354fbd0ece63",
+      "path": "assets/toon/priya/head_shocked_m2.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 99139,
+      "sha256": "bbf1e1a678729ce5",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "26e793452aa8",
+      "path": "assets/toon/priya/head_shocked_m2_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 97468,
+      "sha256": "ab12fb88c8f6525f",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "62f0b41ecc51",
+      "path": "assets/toon/priya/head_shocked_m3.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 100153,
+      "sha256": "0ea02416f1408b9a",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "8d666f54708e",
+      "path": "assets/toon/priya/head_shocked_m3_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 98480,
+      "sha256": "b06fbf2b0858c705",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "3589b46510ac",
+      "path": "assets/toon/priya/head_worried_m0.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 98401,
+      "sha256": "9c3b319dd2c9d1e2",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "886a8fae9c67",
+      "path": "assets/toon/priya/head_worried_m0_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 94499,
+      "sha256": "492a4e424ede0a47",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "e26df2cfc448",
+      "path": "assets/toon/priya/head_worried_m1.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 99962,
+      "sha256": "5ab59c439277f4e2",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "832e7d61bb71",
+      "path": "assets/toon/priya/head_worried_m1_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 96275,
+      "sha256": "6a45129e294aa504",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c0e178e060600"
+    },
+    {
+      "id": "62604a0c8ef5",
+      "path": "assets/toon/priya/head_worried_m2.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 101007,
+      "sha256": "272d095871857004",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "a6986fada9ae",
+      "path": "assets/toon/priya/head_worried_m2_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 97343,
+      "sha256": "1ab2ab59a1589e19",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "f21b2cff2a1a",
+      "path": "assets/toon/priya/head_worried_m3.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 102033,
+      "sha256": "6e9947fe898aaa51",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "dbe7cc703519",
+      "path": "assets/toon/priya/head_worried_m3_blink.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 98387,
+      "sha256": "a02bc07e028b2748",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "220c16178e060600"
+    },
+    {
+      "id": "b8157ab45c83",
+      "path": "assets/toon/priya/rig.json",
+      "type": "doc_or_meta",
+      "tags": [
+        "priya",
+        "toon"
+      ],
+      "size_bytes": 225,
+      "sha256": "e3fb914699881388",
+      "where_used": [],
+      "quality_score": 3,
+      "quality_reason": "metadata, rig, or context document",
+      "quarantined": false
+    },
+    {
+      "id": "6c82c669ae50",
+      "path": "assets/toon/priya/torso.png",
+      "type": "image",
+      "tags": [
+        "priya",
+        "toon",
+        "toon_sprite"
+      ],
+      "size_bytes": 32916,
+      "sha256": "f21f1fd7c937d6bd",
+      "where_used": [],
+      "quality_score": 2,
+      "quality_reason": "legacy fixed toon sprite; quarantined in favor of bespoke cast sheets",
+      "quarantined": true,
+      "phash": "070b0b0b0b0b0e4d"
+    },
+    {
+      "id": "b0bd71b2e66a",
+      "path": "assets/voice_refs/gu_female_ref.wav",
+      "type": "audio",
+      "tags": [
+        "voice_ref",
+        "voice_refs"
+      ],
+      "size_bytes": 268408,
+      "sha256": "2f3d05a3ae310207",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "audio reference or voice sample",
+      "quarantined": false
+    },
+    {
+      "id": "0845a03cc9c9",
+      "path": "assets/web wizard /referance/AQMe4ei5UZeeEXGQQPbGhvcdyPK5lbIjX82VDS2E0llY-FfkjuC9mDF7vGH79gG_CkIoQHoIstURHEwWDnAlW26OQu8tPxxpio7dnBE.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 11385711,
+      "sha256": "fbd66ef0b9d93dd3",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "93782001839c",
+      "path": "assets/web wizard /referance/AQMuR2ywsLc2wQJsRpqMd2q-xXQ2v0GIXzxJIaSz15IKmYojH8aHQrchtOCYRqAFhFMHfMidFvz7bzGxrw_5w_MczGXYGNW2AL-BCvM.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 1760246,
+      "sha256": "f2bc4c5ef45a92ad",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "b3f04db45b43",
+      "path": "assets/web wizard /referance/AQN-ETToatLFQ4IJ3oM6MOMNa1JSDb25BfpMMofaRX3egxfh6m67oTzemUICujKED1jrwR7fVEBB1QcAbzrLHK9ClugJX4U3PRmnEDI.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 8557392,
+      "sha256": "137bfa9bd4d87d12",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "8c13c80f2fd6",
+      "path": "assets/web wizard /referance/AQO5yC8bXEUgEf7tjzDaRPyxJgP_YNgeOzaq-KmUiNLF3O69yrmcmLdxdoaLpAgoeFf2sJy0eoOrd1UBADfi5MvRy0MBP6dxjCdkx8E.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 5950714,
+      "sha256": "ef4b7c0aa89fbf86",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "74dbeda4c086",
+      "path": "assets/web wizard /referance/AQOBdvx3XRsvHLA3G0ZOaiwdbbkq_mE3hcivT4f5L8kdRGkQdyOvksUCbaROxFyMYXH7AESPlEHpueUjq9gkv-qpK1uCGIj8eFY6ZtI.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 9781715,
+      "sha256": "e8400a349bce5e11",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "6e0281adec09",
+      "path": "assets/web wizard /referance/AQOMwXYisyWF5JJjXd2uGR6UaeOue2BQaqcr-bgIsIxuF_E86H2EdOvps8q8GH7Zh_i7bDXP3VLUt1Wmu1UgGApPSpliHBYQf4kk2sU.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 5054111,
+      "sha256": "bf9ba6ab89ac1290",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "9f8a89271d61",
+      "path": "assets/web wizard /referance/AQOpv8LqbT44ZDHmXLJF2GOuMueekPUEwcOtyfDUstPbwMKWzc9Ic2eA-1qbN231A3Fp9KIPtqAh62ijuJv8JRJRBTtTWqNGl6-ALps.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 10143727,
+      "sha256": "3227e5cab9125189",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "0d95c8e326a1",
+      "path": "assets/web wizard /referance/AQOr0Lfseb1bPNWSiGJytwGMYD2jwnyrUkIqZB7-tCClPEPngAFROhrNPVqoiU2jCG1r7Q4bROPQ5UyzX6hguOxGSoc8cu1xppF2H5U.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 8999884,
+      "sha256": "83797357b720a5a8",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "014d7b33228a",
+      "path": "assets/web wizard /referance/AQOyMOme6guNDBs3FO7imvw_AdYkhUf_9dx11Uivx7WXseFCGJ4pYxl58nRi6FQR4u-m_ohJxF3ojeYa0lhKv_sNcxHq2WHbX5JMKsQ.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 3994742,
+      "sha256": "e0d883ad53b383bd",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "35d89a030fc8",
+      "path": "assets/web wizard /referance/AQPFWcD_nFyoRbPwaiYhJ_9qWNfHOsH7De0qdiJau7-92E-Frdkys-T8oWVz7O--GhaXd-v91CLbiWqcPCujAXk8T91jyeMDHV_QsG5RzhRGaDTw1vXyKd008s03d6HhILYhQ_mPxWMqVzLndg5SdRdmEwCVYwwa5w.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 5498296,
+      "sha256": "36452215a5b68f46",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "2e9aee1deaed",
+      "path": "assets/web wizard /referance/AQPtmCV_bwV-tlgn1yTq7yeNQc4mQA2beFJU44l_Y9wezL3HFQjLlyPLB_X1djcmeXBc2mdCPWghJoEWH32aJWCrLe5-qmgr4YSI9L8.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 10601114,
+      "sha256": "8b74a624dc856603",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "2dab792a98d2",
+      "path": "assets/web wizard /referance/AQPtvcTZH8ct9t7cp56W2b5wWSgT2nnZfSjIiUIUUIHJ7DdQpl_3OkeDypE8v94KHzYAVXWgmLK7-XIAAsSJWMXGnPD_5iluK6JdIUI.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 10154744,
+      "sha256": "28951bc72bed94a5",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    },
+    {
+      "id": "751ad8cad608",
+      "path": "assets/web wizard /referance/AQPw45BOGvRBEoUf-RojmqoDqynw_blnjCDwerCj-DaqgagtegRq9yztsVxROaTZj0VDIJ5WbKpmf6Dll4ZoOaG2ygbXldmGdVHt6nM.mp4",
+      "type": "reference_video",
+      "tags": [
+        "referance",
+        "reference",
+        "web_wizard"
+      ],
+      "size_bytes": 6435646,
+      "sha256": "e6ab9a29953e0249",
+      "where_used": [],
+      "quality_score": 4,
+      "quality_reason": "reference video for ReelDNA study (never copy footage)",
+      "quarantined": false
+    }
+  ]
+}

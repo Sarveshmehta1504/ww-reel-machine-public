@@ -1,0 +1,23 @@
+{
+  "name": "Rohan",
+  "handle": "@Rohan",
+  "language": "en",
+  "personality": "Calm, protective, street-smart 16-year-old survivor",
+  "portrait_prompt": "Stylized 3D animated portrait of Rohan, 16-year-old boy, cropped auburn hair, small scar across left eyebrow, faded mustard-yellow utility jacket over dark hoodie, Arcane Spider-Verse 3D cel-shaded style",
+  "full_body_prompt": "Full-body 3D character sheet of Rohan, 16-year-old boy with cropped auburn hair and small eyebrow scar, wearing faded mustard-yellow utility jacket over dark hoodie, dark cargo pants and boots, standing head-to-toe on neutral dark floor, Arcane Spider-Verse 3D cel-shaded style",
+  "prompt_anchor": "Stylized 3D animated portrait of Rohan, 16-year-old boy, cropped auburn hair, small scar across left eyebrow, faded mustard-yellow utility jacket over dark hoodie, Arcane Spider-Verse 3D cel-shaded style",
+  "portrait_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/rohan/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/rohan/full_body.png",
+  "flow_character_id": "6c6996fa-da4d-44b2-9b05-7148fef5aba4",
+  "flow_character_url": "https://flow.google.com/project/1779b921-bcf9-4b8c-9703-2c27860ec5c5/character/6c6996fa-da4d-44b2-9b05-7148fef5aba4",
+  "voice": {
+    "saved_name": "Rohan",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "en",
+    "sample_dialogue": "Stay close to me. Do not tell anyone your real name."
+  },
+  "locked": false
+}

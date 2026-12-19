@@ -1,0 +1,12 @@
+[
+ {"text": "What if you could hear every thought?", "s": 0.2, "e": 1.9, "words": [
+  {"w": "What", "s": 0.20, "e": 0.38}, {"w": "if", "s": 0.38, "e": 0.50}, {"w": "you", "s": 0.50, "e": 0.65},
+  {"w": "could", "s": 0.65, "e": 0.85}, {"w": "hear", "s": 0.85, "e": 1.10}, {"w": "every", "s": 1.10, "e": 1.40},
+  {"w": "thought?", "s": 1.40, "e": 1.90}]},
+ {"text": "You walk into the kitchen.", "s": 2.2, "e": 3.4, "words": [
+  {"w": "You", "s": 2.20, "e": 2.38}, {"w": "walk", "s": 2.38, "e": 2.62}, {"w": "into", "s": 2.62, "e": 2.80},
+  {"w": "the", "s": 2.80, "e": 2.90}, {"w": "kitchen.", "s": 2.90, "e": 3.40}]},
+ {"text": "Your sister looks up, worried.", "s": 3.7, "e": 5.4, "words": [
+  {"w": "Your", "s": 3.70, "e": 3.85}, {"w": "sister", "s": 3.85, "e": 4.20}, {"w": "looks", "s": 4.20, "e": 4.45},
+  {"w": "up,", "s": 4.45, "e": 4.70}, {"w": "worried.", "s": 4.85, "e": 5.40}]}
+]

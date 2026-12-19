@@ -1,0 +1,133 @@
+{
+  "title": "रवि ने 50,000 के Ads चलाए — रात 2 बजे जो देखा, होश उड़ गए",
+  "caption": "रवि को लगा उसके Ads बेकार हैं — फिर रात 2 बजे WhatsApp खोला तो 47 buyers reply का इंतज़ार कर रहे थे। Comment FLOW अगर आप भी यही leak रोकना चाहते हो।",
+  "beats": [
+    {
+      "tag": "REAL STORY • PART 1",
+      "vo": "रवि ने अपने नए शोरूम के लिए पचास हज़ार के इंस्टाग्राम एड्स चलाए, और एक भी सेल नहीं हुई।",
+      "lines": [
+        [
+          ["50,000 KE ADS", "md"],
+          ["0 SALES?!", "hi"]
+        ]
+      ],
+      "vis": "char_shop",
+      "data": {
+        "mood": "shock",
+        "badge": "ADS: Rs. 50,000  •  SALES: 0"
+      }
+    },
+    {
+      "tag": "RAAT 2:14 AM",
+      "vo": "रवि को लगा एड्स बेकार हैं। लेकिन रात दो बजे जब मैंने उसका व्हाट्सएप खोला, तो मेरे होश उड़ गए।",
+      "lines": [
+        [
+          ["RAAT 2 BAJE", "md"],
+          ["WHATSAPP KHOLA", "hi"]
+        ]
+      ],
+      "vis": "char_phone",
+      "data": {
+        "clock": "2:14 AM",
+        "mood": "shock",
+        "notifs": ["47 Unread DMs", "\"Price kya hai?\"", "\"Reply karo bhai!\""]
+      }
+    },
+    {
+      "tag": "47 BUYERS WAITING",
+      "vo": "वहाँ सैंतालीस कस्टमर्स के मैसेज बिना पढ़े पड़े थे। हर किसी ने पूछा था, भैया प्राइस क्या है?",
+      "lines": [
+        [
+          ["47 UNREAD DMs", "hi"],
+          ["SITTING SINCE 9 PM", "md"]
+        ]
+      ],
+      "vis": "char_phone",
+      "data": {
+        "clock": "9:15 PM",
+        "mood": "sad",
+        "notifs": ["\"Bridal set price?\"", "\"Shop kab khulegi?\"", "\"Kal aana hai...\""]
+      }
+    },
+    {
+      "tag": "SUBAH 11 AM",
+      "vo": "सुबह ग्यारह बजे जब स्टाफ ने रिप्लाई किया, तब तक चालीस कस्टमर्स दूसरे शोरूम से ऑर्डर कर चुके थे।",
+      "lines": [
+        [
+          ["11 AM REPLY =", "md"],
+          ["40 BUYERS GONE", "hi"]
+        ]
+      ],
+      "vis": "char_split",
+      "data": {
+        "left_title": "11:00 AM REPLY",
+        "left_val": "40 Buyers Lost",
+        "right_title": "COMPETITOR (4s)",
+        "right_val": "Orders Closed"
+      }
+    },
+    {
+      "tag": "ASLI DHANDHA MATH",
+      "vo": "असली गणित समझो। दिन के सिर्फ तीन छूटे हुए मैसेज, मतलब महीने के दस लाख रुपये सीधा नुकसान।",
+      "lines": [
+        [
+          ["3 MISSED DMs =", "md"],
+          ["10 LAKH LOSS", "hi"]
+        ]
+      ],
+      "vis": "char_math",
+      "data": {
+        "board_title": "ASLI HISAB",
+        "big_num": "Rs. 10 LAKH",
+        "sub1": "3 missed DMs / day",
+        "sub2": "= Monthly Revenue Leak"
+      }
+    },
+    {
+      "tag": "SMART FIX",
+      "vo": "तो हमने एड्स नहीं बदले। बस चार सेकंड में रिप्लाई करने वाला स्मार्ट व्हाट्सएप सिस्टम लगा दिया।",
+      "lines": [
+        [
+          ["NO NEW ADS.", "md"],
+          ["4-SEC AI REPLY.", "hi"]
+        ]
+      ],
+      "vis": "char_win",
+      "data": {
+        "big_num": "4-SECOND REPLY",
+        "sub": "Photos + Price + Visit Booking 24x7"
+      }
+    },
+    {
+      "tag": "7 DAYS RESULT",
+      "vo": "अगले सात दिन में उन्नीस शोरूम विज़िट और चार लाख के ऑर्डर रात दस से दो के बीच आए।",
+      "lines": [
+        [
+          ["19 VISITS +", "md"],
+          ["Rs. 4.2L IN 7 DAYS", "hi"]
+        ]
+      ],
+      "vis": "char_win",
+      "data": {
+        "big_num": "19 VISITS • Rs. 4.2L",
+        "sub": "Mostly 10 PM se 2 AM ke beech!"
+      }
+    },
+    {
+      "tag": "YOUR TURN",
+      "vo": "तो एड्स को दोष देने से पहले आज रात अपना व्हाट्सएप चेक करो। कमेंट में फ्लो लिखो, पूरा सेटअप भेजता हूँ।",
+      "lines": [
+        [
+          ["COMMENT", "md"],
+          ["“FLOW”", "hi"]
+        ]
+      ],
+      "vis": "story_cta",
+      "keyword": "FLOW",
+      "data": {
+        "keyword": "FLOW",
+        "sub": "Aaj raat apna WhatsApp check karo!"
+      }
+    }
+  ]
+}

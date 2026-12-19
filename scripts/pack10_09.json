@@ -1,0 +1,12 @@
+{
+  "theme": "amber_math",
+  "voice_id": "iP95p4xoKVk53GoZ742B",
+  "title": "He Thought Product A Made Him Rich — POS Data Proved C Did",
+  "caption": "Running a retail shop or restaurant on guesswork hides your real profit. Learn how custom ERP+POS changes everything. Comment POS.",
+  "beats": [
+    {"tag": "ERP + POS ANALYTICS", "vo": "A retail owner stocked double of Product A because it sold fast. Then we installed real-time POS analytics.", "vis": "hero", "data": {"kicker": "RETAIL REALITY", "serif": "High Volume", "sans": "≠ HIGH PROFIT.", "sub": "Paper registers hide your real margins."}},
+    {"tag": "WHAT DATA SHOWED", "vo": "Product A had thin margins and high returns. Product C quietly generated sixty-two percent of his net profit.", "vis": "stat", "data": {"kicker": "HIDDEN WINNER", "value": "62% PROFIT", "sub": "Came from a category he almost discontinued."}},
+    {"tag": "ONE DASHBOARD", "vo": "Custom ERP and POS tracks live stock, staff billing, and repeat buyers in ten seconds from your phone.", "vis": "list", "data": {"title": "Smart Operations", "items": ["Live margin per SKU", "Zero billing errors", "Automated restock alerts"]}},
+    {"tag": "UPGRADE YOUR STORE", "vo": "Stop guessing your profit. Comment POS to see our retail and restaurant system.", "vis": "cta", "keyword": "POS", "data": {"kicker": "CUSTOM ERP + POS", "keyword": "POS", "sub": "Comment POS for a quick walkthrough."}}
+  ]
+}

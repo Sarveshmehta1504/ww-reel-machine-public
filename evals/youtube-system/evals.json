@@ -1,0 +1,8 @@
+{
+  "skill": "youtube-system",
+  "evals": [
+    {"id": "yt_1", "prompt": "Run `python3 yt.py doctor` and `tests/test_yt_system.py`", "pass_criteria": "yt.py doctor and test_yt_system.py pass without paid API keys"},
+    {"id": "yt_2", "prompt": "Check R9 route availability via `python3 reel.py routes --check --json`", "pass_criteria": "R9 screen_talk reports status='available'"},
+    {"id": "yt_3", "prompt": "Verify `yt.py shorts create --tts silent` produces a 1080x1920 vertical short", "pass_criteria": "Output MP4 is 1080x1920 with word-timed captions"}
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "3 AI Automations Jo Har Local Business Ko Chahiye",
+  "hook_formula": "curiosity_gap",
+  "caption": "Abhi bhi manual WhatsApp reply aur Excel? Ye 3 automations roz 2 ghante bachate hain. Comment AUTO for setup.",
+  "hashtags": ["#webwizard", "#aiautomation", "#businessgrowth", "#whatsappbot", "#smallbusinessindia"],
+  "first_comment": "Comment AUTO aur main aapko exact workflow DM karunga.",
+  "beats": [
+    {
+      "vis": "flow_video",
+      "vo": "Roz 50 WhatsApp leads aate hain, par aadhe reply na milne se chale jaate hain?",
+      "cap": "50 leads aate hain, aadhe reply ke bina chale jaate hain?",
+      "flow_prompt": "Vertical 9:16 close-up of a stressed cafe owner in a warmly lit modern Indian shop looking at a glowing smartphone screen with rapid notification bubbles, shallow depth of field, cinematic handheld push-in, moody warm amber lighting, no text or subtitles",
+      "technique": "handheld",
+      "max_credits": 15
+    },
+    {
+      "vis": "flow_video",
+      "vo": "Pehla automation: AI WhatsApp bot jo 3 second mein price aur booking link bhejta hai.",
+      "cap": "1. AI WhatsApp bot — 3 second mein instant reply",
+      "flow_prompt": "Vertical 9:16 sleek over-the-shoulder shot of a clean modern dark-mode tablet showing an automated chat flow lighting up smoothly on a wooden counter, crisp studio rim light, smooth orbit camera move, no text or subtitles",
+      "chain_previous": false,
+      "max_credits": 15
+    },
+    {
+      "vis": "flow_image",
+      "vo": "Doosra: har lead seedha aapke CRM dashboard mein save hoti hai bina ek bhi copy-paste ke.",
+      "cap": "2. Auto CRM sync — zero copy-paste",
+      "flow_prompt": "Vertical 9:16 minimalist 3D isometric glassmorphism CRM dashboard floating above a clean desk with glowing gold and cyan connection nodes, dramatic studio lighting, ultra sharp, no text",
+      "max_credits": 0
+    },
+    {
+      "vis": "flow_image",
+      "vo": "Teesra: automatic follow-up reminder jo lost customers ko wapas booking par le aata hai.",
+      "cap": "3. Smart follow-up — zero missed leads",
+      "flow_prompt": "Vertical 9:16 sleek smartphone on a warm minimalist desk showing glowing green notification checkmarks and upward growth curve hologram, soft cinematic studio lighting, no text",
+      "max_credits": 0
+    },
+    {
+      "vis": "cta",
+      "vo": "Apne business ke liye ye setup chahiye? Comment karo AUTO.",
+      "cap": "Comment karo AUTO — link DM mein milega",
+      "flow_prompt": "Vertical 9:16 confident Indian tech founder smiling in a modern dark neon-accented studio pointing toward the camera, clean cinematic portrait lighting, smooth slow zoom, no text",
+      "max_credits": 15
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Yaari Villa",
+  "slug": "yaari-villa",
+  "niche": "Indian Sitcom Comedy (Friends x JustMates.tv)",
+  "language": "hi-en",
+  "renderer": "flow",
+  "daily_enabled": false,
+  "reels_per_day": 1,
+  "instagram_handle": "@followkar.ai",
+  "series_bible": {
+    "title": "Yaari Villa",
+    "format": "30-42s vertical 90s-sitcom comedy (justmates.tv pacing, 24-28 cuts/min, deadpan reaction beats, cut-off punchlines)",
+    "setting": "Warm sunlit modern-desi luxury flat in Mumbai/Delhi (wooden doors, brass accents, terrazzo floor, terrace balcony, chai cups)",
+    "cast": ["Aarav", "Kabir", "Meera", "Ananya"]
+  }
+}

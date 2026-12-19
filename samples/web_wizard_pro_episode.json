@@ -1,0 +1,111 @@
+{
+  "title": "Web Wizard: Raat 2 Baje Lead Aayi Aur Aap So Rahe The!",
+  "hook_formula": "Relatable 2:14 AM missed-lead comedy hook + AI Bot + CRM solution",
+  "caption": "Ads chalana easy hai, par raat 2 baje reply kaun karega? 😅\n\nWeb Wizard lagata hai Website + CRM + WhatsApp AI Bot jo 10 second mein har lead book karta hai.\n\nComment A ya B! 👇\n#webwizard #businessautomation #whatsappbot #crm #indianbusiness",
+  "hashtags": ["#webwizard", "#businessautomation", "#whatsappbot", "#crm", "#indianbusiness"],
+  "first_comment": "A) Khud jagoge raat 2 baje 😅 ya B) Web Wizard AI Bot? Comment karo!",
+  "beats": [
+    {
+      "speaker": "AARAV",
+      "theme": "studio",
+      "vo": "रात के दो बजे क्लाइंट ने व्हाट्सएप पर प्राइस पूछा, और हम सो रहे थे!",
+      "cap": "Raat 2 baje 'Price?' aaya — aur hum so rahe the!",
+      "vis": "call_hook",
+      "cam": "wide",
+      "data": {
+        "studio": true,
+        "badgeTop": "CLIENT WHATSAPP • 2:14 AM",
+        "badgeMain": "14 LEADS MISSED!"
+      }
+    },
+    {
+      "speaker": "PRIYA",
+      "theme": "studio",
+      "vo": "सुबह उठे तो चौदह लीड्स ठंडी पड़ चुकी थीं! कमेंट्स देखो।",
+      "cap": "Subah uthe toh 14 leads thandi! Comments dekho:",
+      "vis": "vote_bars",
+      "cam": "close",
+      "data": {
+        "studio": true,
+        "optA": "AI BOT + CRM",
+        "optB": "KHUD JAGO 2 AM",
+        "pctA": 86,
+        "pctB": 14,
+        "comments": [
+          "● rohan_biz: Bhai 2 AM pe AI Bot hi reply karega!",
+          "● neha_studio: Web Wizard CRM lagao, zero lead miss!",
+          "● amit_ads: Ads waste ho rahe the bina auto-reply ke 🔥"
+        ]
+      }
+    },
+    {
+      "speaker": "ZAPPIFY",
+      "theme": "studio",
+      "vo": "पचास हज़ार के एड्स चलाए, पर रिप्लाई लेट होने से अड़सठ परसेंट लीड्स गायब!",
+      "cap": "₹50K ke Ads chalaye — 68% leads late reply se gayab!",
+      "vis": "app_map_28",
+      "cam": "mid",
+      "data": {
+        "studio": true,
+        "pill": "68% LEADS GAYAB!",
+        "stamp": "68% LOST"
+      }
+    },
+    {
+      "speaker": "AARAV",
+      "theme": "studio",
+      "vo": "फिर हमने वेब विज़ार्ड से वेबसाइट, सीआरएम और एआई बॉट लगवाया!",
+      "cap": "Phir lagaya Web Wizard: Website + CRM + AI Bot!",
+      "vis": "famous_celebration",
+      "cam": "two",
+      "data": {
+        "studio": true,
+        "headline": "24/7 AUTO-REPLY!"
+      }
+    },
+    {
+      "speaker": "PRIYA",
+      "theme": "studio",
+      "vo": "अब दस सेकंड में रिप्लाई जाता है, और हर लीड ऑटोमैटिक बुक होती है!",
+      "cap": "10 second mein reply — zero missed follow-ups!",
+      "vis": "plate_math",
+      "cam": "close",
+      "data": {
+        "studio": true,
+        "price": "10 SEC REPLY",
+        "fee": "WEBSITE + AI BOT",
+        "net": "ZERO MISSED LEADS!"
+      }
+    },
+    {
+      "speaker": "AARAV",
+      "theme": "studio",
+      "vo": "नतीजा? महीने की बयालीस एक्स्ट्रा बुकिंग्स, बिना रात जागे!",
+      "cap": "Natija? 42 extra bookings/mo — bina raat jaage!",
+      "vis": "receipt",
+      "cam": "mid",
+      "data": {
+        "studio": true,
+        "header": "WEB WIZARD CRM + ADS",
+        "formula": "42 BOOKINGS × AUTO FOLLOW-UP",
+        "net": "+42 CLIENTS / MO"
+      }
+    },
+    {
+      "speaker": "VOTE",
+      "theme": "studio",
+      "vo": "अब आप बताओ: ए, रात दो बजे खुद जागोगे, या बी, वेब विज़ार्ड का एआई बॉट लगाओगे?",
+      "cap": "Comment A (2 AM Jago) ya B (Web Wizard AI Bot)!",
+      "vis": "split_vote",
+      "cam": "wide",
+      "data": {
+        "studio": true,
+        "leftTitle": "A: WEB WIZARD",
+        "leftSub": "Website + CRM + AI Bot",
+        "rightTitle": "B: KHUD JAGO",
+        "rightSub": "Raat 2 AM Manual Reply",
+        "nextPart": "2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Ananya",
+  "role": "Sweet Zero-Filter Chaos Bestie",
+  "age": 23,
+  "face_structure": "Warm bright smile, expressive dark eyes, tiny black bindi, glowing skin",
+  "hair": "Long silky straight dark hair with soft face-framing strands",
+  "wardrobe": "Sage-green sheer floral embroidered saree with delicate strap blouse, oxidized silver jhumkas, green bangles, tiny bindi",
+  "personality": "Sweet, bubbly, accidentally exposes everyone secrets out loud and laughs at the worst moment",
+  "voice": {
+    "saved_name": "Ananya",
+    "base_voice": "auto",
+    "tone": "bright, bubbly, expressive Hindi-English",
+    "pitch": "medium-high",
+    "pacing": "fast playful",
+    "language": "hi-en",
+    "sample_dialogue": "Arre Meera, maine toh bas Aunty ko sach bata diya ki Aarav subah chaar baje soya tha!"
+  },
+  "portrait_prompt": "Photorealistic 23-year-old gorgeous Indian woman, long dark wavy hair with center part, tiny bindi, silver jhumkas, sage-green sheer floral embroidered saree, warm lighting",
+  "language": "hi-en",
+  "locked": true,
+  "portrait_path": "/path/to/ww-reel-machine/clients/yaari-villa/cast/ananya/portrait.png",
+  "cast_sheet_path": "/path/to/ww-reel-machine/clients/yaari-villa/cast/ananya/cast_sheet.png",
+  "handle": "@Ananya",
+  "full_body_prompt": "",
+  "prompt_anchor": "Photorealistic 23-year-old gorgeous Indian woman, long dark wavy hair with center part, tiny bindi, silver jhumkas, sage-green sheer floral embroidered saree, warm lighting",
+  "portrait_image": "/path/to/ww-reel-machine/clients/yaari-villa/cast/ananya/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/yaari-villa/cast/ananya/full_body.png",
+  "flow_character_id": "59849d27-ad97-4f5a-8191-23a86317398d",
+  "flow_character_url": "https://flow.google.com/project/1779b921-bcf9-4b8c-9703-2c27860ec5c5/character/59849d27-ad97-4f5a-8191-23a86317398d"
+}

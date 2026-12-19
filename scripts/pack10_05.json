@@ -1,0 +1,12 @@
+{
+  "theme": "studio_white",
+  "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+  "title": "Replacing 3 Lakh Studio Shoots With 48-Hour AI Video",
+  "caption": "Speed wins creative testing. Learn how brands launch studio-grade AI video ads in 48 hours. Comment VIDEO.",
+  "beats": [
+    {"tag": "AI VIDEO STUDIO", "vo": "Traditional commercial shoots cost three lakhs and take three weeks. By the time your ad launches, the trend is dead.", "vis": "hero", "data": {"kicker": "CREATIVE VELOCITY", "serif": "3 Weeks?", "sans": "TOO SLOW.", "sub": "Modern brands test 10 angles a week."}},
+    {"tag": "THE AI ADVANTAGE", "vo": "With hyper-realistic AI video production, we turn one product brief into five scroll-stopping ad hooks in forty-eight hours.", "vis": "stat", "data": {"kicker": "TURNAROUND", "value": "48 HOURS", "sub": "Studio lighting. Zero crew bottlenecks."}},
+    {"tag": "BUSINESS IMPACT", "vo": "Faster testing means you kill weak ads on day two and scale winning creatives with lower cost per lead.", "vis": "list", "data": {"title": "Why Brands Switch", "items": ["10x more creative tests", "Fraction of shoot cost", "3-second hook precision"]}},
+    {"tag": "SEE EXAMPLES", "vo": "Want to see an AI commercial built for your niche? Comment Video and I'll DM our reel.", "vis": "cta", "keyword": "VIDEO", "data": {"kicker": "AI PRODUCTION", "keyword": "VIDEO", "sub": "Comment VIDEO to see recent AI ads."}}
+  ]
+}

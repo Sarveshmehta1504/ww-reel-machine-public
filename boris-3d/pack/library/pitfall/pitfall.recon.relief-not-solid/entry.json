@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "pitfall.recon.relief-not-solid",
+  "uid": "f02ff730-458c-50ad-a4c8-9152caa0d827",
+  "origin": "seed",
+  "kind": "pitfall",
+  "title": "Relief faces are open surfaces: bodies can pass through the earth",
+  "summary": "A displaced earth face is an open plane, so S.collide lets bodies pass through it. Give every relief a closed backing volume and list that as the solid.",
+  "tags": [
+    "S.collide",
+    "relief",
+    "solid",
+    "earth",
+    "overlap",
+    "checker",
+    "backing",
+    "closed mesh"
+  ],
+  "engines": [
+    {
+      "base": "recon",
+      "min": 9,
+      "max": null
+    }
+  ],
+  "three": "r170",
+  "scope": "base:recon",
+  "status": "accepted",
+  "version": 1,
+  "versions": [
+    {
+      "v": 1,
+      "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "at": "2026-10-14",
+      "note": "seed harvest of the shot-match scenes (L3)"
+    }
+  ],
+  "delivery": "copy",
+  "files": [],
+  "entry": null,
+  "exports": [],
+  "usage": {
+    "import": "import { backing } from '../library/module.any.relief/index.js';",
+    "example": "const b = backing(w, h, 4, std(0x1a140f, 1)); b.position.copy(face.position); G.add(b); solids.push(b);"
+  },
+  "requires": [],
+  "doc": {
+    "when": "Figures near cut faces, tunnel walls, rough ground.",
+    "avoid": "Listing open planes as S.collide solids.",
+    "gotchas": [],
+    "params": {}
+  },
+  "problem": {
+    "symptom": "A limb inside the earth with OVERLAP never reported.",
+    "cause": "The relief isn't a closed solid and isn't in S.collide.",
+    "fix": "A closed backing box behind each relief, listed in S.collide.solids.",
+    "detect": "Crops of figures near faces; S.collide solids list has no earth.",
+    "scopeLetter": "R"
+  },
+  "preview": null,
+  "provenance": [
+    {
+      "project": "development notes",
+      "projectId": null,
+      "file": "method notes (tunnel)",
+      "lines": "#15",
+      "edit": null,
+      "session": null,
+      "at": "2026-10-14",
+      "by": "seed"
+    }
+  ],
+  "licence": {
+    "id": "own",
+    "author": "boris3d",
+    "source_url": null,
+    "credit_text": null
+  },
+  "metrics": {},
+  "related": [
+    "module.any.relief",
+    "pitfall.any.clamped-relief-coplanar-backing",
+    "pitfall.recon.collide-must-be-declared"
+  ],
+  "created": "2026-10-14",
+  "updated": "2026-10-14"
+}

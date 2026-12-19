@@ -1,0 +1,8 @@
+{
+  "skill": "dark-history-reel",
+  "evals": [
+    {"id": "dh_1", "prompt": "Verify `dark_history_system/voice.py` routes TTS through `eleven_web.py` first", "pass_criteria": "eleven_web.py is primary with edge/say fallback only on failure"},
+    {"id": "dh_2", "prompt": "Check that dark-history-reel scripts enforce true-history 2-source fact verification", "pass_criteria": "table_read_doctor checks public sources for true-story claims"},
+    {"id": "dh_3", "prompt": "Verify dark-history-reel visual output is 1080x1920 vertical with safe-zone captions", "pass_criteria": "Matches 9:16 vertical spec and -14 LUFS audio"}
+  ]
+}

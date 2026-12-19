@@ -1,0 +1,150 @@
+{
+ "title": "1 Brand, 4 Alag Teams?",
+ "caption": "4 alag vendors, 4 alag strategies — aur result ki zimmedari kisi ki nahi. Web Wizard deta hai 1 connected system: Instagram + Website + SEO/AI Search + Web Catalog/CRM. Comment SCALE!",
+ "beats": [
+  {
+   "vo": "एक ब्रांड, और चार अलग टीमें?",
+   "lines": [
+    [
+     ["1 BRAND?", "hi"]
+    ],
+    [
+     ["4 DIFFERENT", "big"],
+     ["teams?", "ser"]
+    ]
+   ],
+   "vis": "puzzle"
+  },
+  {
+   "vo": "चार अलग वेंडर, चार स्ट्रैटेजी, और रिज़ल्ट की ज़िम्मेदारी किसी की नहीं।",
+   "lines": [
+    [
+     ["4 alag vendors,", "sm"]
+    ],
+    [
+     ["NO RESULT", "hi"],
+     ["accountability.", "sm"]
+    ]
+   ],
+   "vis": "bars"
+  },
+  {
+   "vo": "इसीलिए वेब विज़ार्ड लाया है एक कनेक्टेड डिजिटल पैकेज।",
+   "lines": [
+    [
+     ["Web Wizard:", "ser"]
+    ],
+    [
+     ["ONE CONNECTED", "hi"]
+    ],
+    [
+     ["strategy.", "big"]
+    ]
+   ],
+   "vis": "grid"
+  },
+  {
+   "vo": "पहला, इंस्टाग्राम मैनेजमेंट — स्ट्रैटेजी, रील्स और डेली पोस्टिंग।",
+   "lines": [
+    [
+     ["01 /", "ser"],
+     ["INSTAGRAM", "him"]
+    ],
+    [
+     ["Reels, creatives & posting.", "sm"]
+    ]
+   ],
+   "vis": "profile"
+  },
+  {
+   "vo": "दूसरा, प्रीमियम वेबसाइट — तेज़, मोबाइल फ्रेंडली और फुली मैनेज्ड।",
+   "lines": [
+    [
+     ["02 /", "ser"],
+     ["WEBSITE", "him"]
+    ],
+    [
+     ["Turn scrolls into sales.", "sm"]
+    ]
+   ],
+   "vis": "comp"
+  },
+  {
+   "vo": "तीसरा, गूगल और ए आई सर्च के लिए कम्प्लीट एस ई ओ ऑप्टिमाइज़ेशन।",
+   "lines": [
+    [
+     ["03 /", "ser"],
+     ["SEO + AI SEARCH", "him"]
+    ],
+    [
+     ["Google par top visibility.", "sm"]
+    ]
+   ],
+   "vis": "search"
+  },
+  {
+   "vo": "चौथा, वेब कैटलॉग और सी आर एम — पूरी रेंज, प्राइस और ऑर्डर एक लिंक में।",
+   "lines": [
+    [
+     ["04 /", "ser"],
+     ["CATALOG & CRM", "him"]
+    ],
+    [
+     ["One link. All products.", "sm"]
+    ]
+   ],
+   "vis": "stack"
+  },
+  {
+   "vo": "पच्चीस से ज़्यादा ब्रांड्स के साथ, क्लाइंट्स की कॉस्ट पर लीड सत्तर प्रतिशत कम हुई।",
+   "lines": [
+    [
+     ["25+ brands,", "ser"],
+     ["REAL", "hi"],
+     ["growth.", "md"]
+    ]
+   ],
+   "vis": "stat",
+   "data": {
+    "label": "COST PER LEAD",
+    "value": "-70%",
+    "sub": "25+ brands • One connected team"
+   }
+  },
+  {
+   "vo": "चार सर्विस, एक टीम — प्लान से लेकर एग्ज़ीक्यूशन तक सब कवर्ड।",
+   "lines": [
+    [
+     ["4 Services,", "big"],
+     ["1 TEAM.", "hi"]
+    ]
+   ],
+   "vis": "list",
+   "data": {
+    "items": [
+     "01  Instagram Reels & Growth",
+     "02  Premium Fast Website",
+     "03  SEO & AI Search Ready",
+     "04  Web Catalog & Custom CRM"
+    ]
+   }
+  },
+  {
+   "vo": "नीचे बटन दबाएं और व्हाट्सएप पर स्केल भेजें।",
+   "lines": [
+    [
+     ["WhatsApp pe", "sm"]
+    ],
+    [
+     ["“SCALE”", "hi"],
+     ["bhejein.", "sm"]
+    ]
+   ],
+   "vis": "cta",
+   "keyword": "SCALE",
+   "data": {
+    "keyword": "SCALE"
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+==========================================================================
+Reel Machine: 35-Point Check Report
+==========================================================================
+RESULT: READY  (34/34 passed, 0 failed)
+Report date: 2026-12-05T02:54:57
+OS: Darwin 25.2.0 (arm64)
+--------------------------------------------------------------------------
+[PASS] SYSTEM      | Python 3 runs (3.14.3)
+[PASS] SYSTEM      | Free disk space (>= 10 GB) (445.6 GB)
+[PASS] TOOLS       | Node.js 22 or newer (v26.13.1)
+[PASS] TOOLS       | npx available
+[PASS] TOOLS       | FFmpeg and ffprobe
+[PASS] TOOLS       | FFmpeg H.264 + AAC encoders
+[PASS] TOOLS       | Git available
+[PASS] PYTHON      | Package faster_whisper
+[PASS] PYTHON      | Package av
+[PASS] PYTHON      | Package numpy
+[PASS] PYTHON      | Package PIL
+[PASS] PYTHON      | Package cv2
+[PASS] PYTHON      | Package onnxruntime
+[PASS] PYTHON      | Package yt_dlp
+[PASS] PYTHON      | Package playwright
+[PASS] PYTHON      | Package edge_tts
+[PASS] SKILLS      | Main reel machine SKILL.md
+[PASS] SKILLS      | Cloned vendor_skills (7 repos)
+[PASS] SKILLS      | ig_system module ready
+[PASS] WORKSPACE   | Workspace writable
+[PASS] STYLES      | Paper/3D Diorama style (huid_3d_reel)
+[PASS] STYLES      | Half-screen style
+[PASS] STYLES      | Talking-head style
+[PASS] OUTLIERS    | Outlier finder tool
+[PASS] TEST RENDER | FFmpeg 9:16 vertical test video
+[PASS] SELF-TEST   | probe.py (5.184s)
+[PASS] SELF-TEST   | captions.py (faster-whisper) (12 words)
+[PASS] SELF-TEST   | scriptcheck.py (sim=0.75)
+[PASS] SELF-TEST   | deadspace.py (4.57s)
+[PASS] SELF-TEST   | safezone_check.py
+[PASS] SELF-TEST   | make_cover.py
+[PASS] SELF-TEST   | breakdown.py
+[PASS] SELF-TEST   | bgm_mix.py (-14 LUFS) (-15.4 LUFS)
+[PASS] SELF-TEST   | Half-screen style render
+--------------------------------------------------------------------------
+KEYS (presence only):
+  [INFO] ANTHROPIC_API_KEY: SET
+  [INFO] ELEVEN_API_KEY: SET
+  [INFO] IG_ACCESS_TOKEN: NOT SET
+  [INFO] IG_USER_ID: NOT SET
+  [INFO] IG_PUBLIC_MEDIA_BASE_URL: NOT SET
+  [INFO] TELEGRAM_BOT_TOKEN: SET
+==========================================================================

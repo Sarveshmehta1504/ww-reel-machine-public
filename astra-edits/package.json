@@ -1,0 +1,10 @@
+{
+  "name":"astra-edits",
+  "version":"1.0.0",
+  "private":true,
+  "description":"A working, editable vertical 3D film with a beat clock, camera tracks and sound effects.",
+  "engines":{"node":">=20"},
+  "type":"module",
+  "scripts":{"preview":"node render.mjs --preview","render":"node render.mjs"},
+  "dependencies":{"draco3d":"1.5.7","esbuild":"0.28.2","playwright-core":"1.66.0","three":"0.180.0"}
+}

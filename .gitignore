@@ -1,0 +1,55 @@
+# Secrets and logged-in sessions - never commit, zip or share
+.env
+**/.env
+**/.env.*
+!**/.env.example
+!.env.example
+.ig_session.json
+.eleven_session.json
+.eleven_session_2.json
+.eleven_chrome_profile/
+.eleven_chrome_profile_2/
+.eleven_profile_hash
+.eleven_profile_hash_2
+cache/
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+insta-p8/.env.local
+data/telegram_state.json
+data/telegram_listen.pid
+data/telegram_listen.lock
+data/*.db
+data/*.sqlite
+config/flow_accounts.json
+
+# Dependencies and build artifacts
+**/node_modules/
+**/.venv/
+.venv-creative/
+**/venv/
+tools/creative_stack/
+**/.next/
+**/dist/
+**/__pycache__/
+**/_audio_tmp/
+sculta/target/
+*.pyc
+.DS_Store
+
+# Generated outputs, local zip archives, and large binaries (>100MB GitHub limit)
+runs/
+output/
+logs/
+references/
+research/*/raw/
+research/inbox/
+research/teardowns/
+research/dna/frames/
+zips/*.zip
+assets/royal roots/laminates referance pdf/HOMIFY ROOTS LAMINATES CATALOUGE.pdf
+.reanimate/
+vendor_skills/reanimate/
+postiz-app/
+zack-d-films-ai-video-generator/out/

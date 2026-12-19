@@ -1,0 +1,7 @@
+{
+  "engine": "toon",
+  "title": "Sample: the kitchen mess",
+  "scenes": ["s01_kitchen"],
+  "end": 5.6,
+  "settings": { "format": "vertical", "look": "cinema" }
+}

@@ -1,0 +1,160 @@
+{
+ "title": "Parchi System Band Karo",
+ "caption": "Abhi bhi parchi aur register par business chal raha hai? Web Wizard ka Custom CRM + WhatsApp AI Bot 24x7 orders aur billing sambhalta hai. Comment AUTO!",
+ "beats": [
+  {
+   "vo": "आज भी पर्ची और रजिस्टर पर दुकान चला रहे हो?",
+   "lines": [
+    [
+     ["Abhi bhi", "ser"]
+    ],
+    [
+     ["PARCHI", "hi"],
+     ["system?", "md"]
+    ]
+   ],
+   "vis": "tag"
+  },
+  {
+   "vo": "रश के टाइम ऑर्डर मिस होते हैं, और हिसाब गड़बड़ा जाता है।",
+   "lines": [
+    [
+     ["Rush mein", "sm"]
+    ],
+    [
+     ["ORDERS MISS,", "hi"]
+    ],
+    [
+     ["hisaab galat.", "md"]
+    ]
+   ],
+   "vis": "bars"
+  },
+  {
+   "vo": "कस्टमर व्हाट्सएप पर पूछता रहता है, और स्टाफ रिप्लाई नहीं कर पाता।",
+   "lines": [
+    [
+     ["WhatsApp par", "sm"],
+     ["DM,", "him"]
+    ],
+    [
+     ["staff busy.", "ser"]
+    ]
+   ],
+   "vis": "chat"
+  },
+  {
+   "vo": "हर महीने पचास हज़ार का नुकसान, सिर्फ़ गलत सिस्टम से।",
+   "lines": [
+    [
+     ["Har mahine", "ser"]
+    ],
+    [
+     ["₹50,000", "hi"],
+     ["loss.", "md"]
+    ]
+   ],
+   "vis": "calc"
+  },
+  {
+   "vo": "बड़े ब्रांड्स आज भी वही काम ऑटोमैटिक करते हैं।",
+   "lines": [
+    [
+     ["Smart stores", "sm"]
+    ],
+    [
+     ["AUTOMATIC", "hi"],
+     ["chalte hain.", "sm"]
+    ]
+   ],
+   "vis": "comp"
+  },
+  {
+   "vo": "वेब विज़ार्ड बनाता है आपके बिज़नेस का अपना सॉफ्टवेयर।",
+   "lines": [
+    [
+     ["Web Wizard:", "ser"]
+    ],
+    [
+     ["APNA CUSTOM", "hi"]
+    ],
+    [
+     ["system.", "big"]
+    ]
+   ],
+   "vis": "grid"
+  },
+  {
+   "vo": "बिलिंग, स्टॉक और किचन स्क्रीन — सब एक ऐप में।",
+   "lines": [
+    [
+     ["Billing, stock, CRM", "sm"]
+    ],
+    [
+     ["EK APP", "hi"],
+     ["mein.", "md"]
+    ]
+   ],
+   "vis": "stack"
+  },
+  {
+   "vo": "व्हाट्सएप ए आई बॉट जो रात दो बजे भी ऑर्डर लेता है।",
+   "lines": [
+    [
+     ["24x7", "hi"],
+     ["WhatsApp AI", "md"]
+    ],
+    [
+     ["khud order lega.", "ser"]
+    ]
+   ],
+   "vis": "list",
+   "data": {
+    "items": [
+     "10-Second Fast Billing",
+     "Live Stock & GST Report",
+     "24x7 WhatsApp AI Bot",
+     "Zero Missed Orders"
+    ]
+   }
+  },
+  {
+   "vo": "रोज़ के दो घंटे बचते हैं और सेल्स तीस प्रतिशत बढ़ती है।",
+   "lines": [
+    [
+     ["Roz 2 ghante", "sm"],
+     ["SAVE,", "him"]
+    ],
+    [
+     ["sales +30%.", "big"]
+    ]
+   ],
+   "vis": "stat",
+   "data": {
+    "label": "AVERAGE GROWTH",
+    "value": "+30%",
+    "sub": "2 hours saved every single day"
+   }
+  },
+  {
+   "vo": "नीचे कमेंट में ऑटो लिखें, डेमो हम भेजेंगे।",
+   "lines": [
+    [
+     ["Comment mein", "sm"]
+    ],
+    [
+     ["“AUTO”", "hi"],
+     ["likhein.", "sm"]
+    ],
+    [
+     ["Demo hum bhejenge.", "ser"]
+    ]
+   ],
+   "vis": "cta",
+   "keyword": "AUTO",
+   "data": {
+    "keyword": "AUTO"
+   }
+  }
+ ]
+}

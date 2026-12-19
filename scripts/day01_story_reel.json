@@ -1,0 +1,113 @@
+{
+  "title": "The 11:42 PM WhatsApp Leak — Why Speed Beats More Ads",
+  "caption": "Most brands think they need bigger ad budgets. In reality, they're leaking the buyers who already messaged them at 11 PM. Comment LEAK for our 5-point speed-to-lead audit.",
+  "beats": [
+    {
+      "vo": "At 11:42 PM, a buyer messaged a brand: 'Price for this?' Nobody replied until 11 AM.",
+      "lines": [
+        [
+          ["11:42 PM:", "ser"],
+          ["“PRICE FOR THIS?”", "hi"]
+        ]
+      ],
+      "vis": "hook_split"
+    },
+    {
+      "vo": "By 11:05 AM, she had already bought it from their competitor — who replied in four seconds.",
+      "lines": [
+        [
+          ["Competitor replied", "md"],
+          ["IN 4 SECONDS.", "hi"]
+        ]
+      ],
+      "vis": "pillar_crm"
+    },
+    {
+      "vo": "Think about the math. Just three missed DMs a day at a fifteen thousand rupee order...",
+      "lines": [
+        [
+          ["3 missed DMs / day", "md"],
+          ["= Rs. 13.5 LAKHS", "hi"]
+        ]
+      ],
+      "vis": "proof",
+      "data": {
+        "label": "MONTHLY REVENUE LEAK",
+        "value": "Rs. 13.5L",
+        "sub": "3 missed inquiries/day x Rs. 15k order"
+      }
+    },
+    {
+      "vo": "is thirteen point five lakhs walking straight out the door every single month.",
+      "lines": [
+        [
+          ["Walking out", "ser"],
+          ["EVERY MONTH.", "big"]
+        ]
+      ],
+      "vis": "pillar_ig"
+    },
+    {
+      "vo": "Most founders think they need more ads. They don't. They have a broken pipeline.",
+      "lines": [
+        [
+          ["Not an ad problem.", "md"],
+          ["A PIPELINE LEAK.", "hi"]
+        ]
+      ],
+      "vis": "pillar_web"
+    },
+    {
+      "vo": "Their website loads in eight seconds, AI search can't find them, and four vendors blame each other.",
+      "lines": [
+        [
+          ["Slow site. No SEO.", "md"],
+          ["4 VENDORS BLAMING.", "hi"]
+        ]
+      ],
+      "vis": "pillar_seo"
+    },
+    {
+      "vo": "When one connected system handles your Reels, fast website, AI search, and instant WhatsApp AI...",
+      "lines": [
+        [
+          ["ONE CONNECTED", "hi"],
+          ["system.", "big"]
+        ]
+      ],
+      "vis": "hub"
+    },
+    {
+      "vo": "you stop losing the customers you already paid to attract.",
+      "lines": [
+        [
+          ["Reels + Web + SEO", "md"],
+          ["+ 24x7 AI REPLY", "hi"]
+        ]
+      ],
+      "vis": "checklist",
+      "data": {
+        "items": [
+          "01  Hook-first Reels that bring buyers",
+          "02  Sub-2s Custom Website that converts",
+          "03  Google + AI Search visibility",
+          "04  3-Second WhatsApp AI + CRM"
+        ]
+      }
+    },
+    {
+      "vo": "Save this before your next ad campaign — and comment LEAK for our five-point audit.",
+      "lines": [
+        [
+          ["Comment", "md"],
+          ["“LEAK”", "hi"]
+        ]
+      ],
+      "vis": "cta_v2",
+      "keyword": "LEAK",
+      "data": {
+        "keyword": "LEAK"
+      }
+    }
+  ]
+}

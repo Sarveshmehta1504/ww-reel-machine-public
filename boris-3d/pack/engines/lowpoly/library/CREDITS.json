@@ -1,0 +1,1605 @@
+{
+ "about": "Credits for every library asset. required=true (CC-BY): the credit_text MUST appear in the description of any video that uses the asset. CC0: credit is optional but kind.",
+ "credits": [
+  {
+   "author": "J-Toastie",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/YihDCHsOPO",
+   "credit_text": "\"Brain\" by J-Toastie, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/YihDCHsOPO)",
+   "required": true,
+   "ids": [
+    "prop.pp.brain_yihd"
+   ]
+  },
+  {
+   "author": "J-Toastie",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/aLp0P2nXJ2",
+   "credit_text": "\"Cash Stack\" by J-Toastie, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/aLp0P2nXJ2)",
+   "required": true,
+   "ids": [
+    "prop.pp.cash_stack_alp0"
+   ]
+  },
+  {
+   "author": "J-Toastie",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/MURJ8NK4N9",
+   "credit_text": "\"Syringe\" by J-Toastie, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/MURJ8NK4N9)",
+   "required": true,
+   "ids": [
+    "prop.pp.syringe_murj"
+   ]
+  },
+  {
+   "author": "jeremy",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/aweIphqphRJ",
+   "credit_text": "\"Button\" by jeremy, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/aweIphqphRJ)",
+   "required": true,
+   "ids": [
+    "prop.pp.button_awei"
+   ]
+  },
+  {
+   "author": "jeremy",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/0N-0gZmlVOb",
+   "credit_text": "\"Doctor\" by jeremy, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/0N-0gZmlVOb)",
+   "required": true,
+   "ids": [
+    "prop.pp.doctor_0n0g"
+   ]
+  },
+  {
+   "author": "jeremy",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/eb7b31pjGtQ",
+   "credit_text": "\"Helicopter\" by jeremy, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/eb7b31pjGtQ)",
+   "required": true,
+   "ids": [
+    "vehicle.pp.helicopter_eb7b"
+   ]
+  },
+  {
+   "author": "Poly by Google",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/8Ph79kHbt9s",
+   "credit_text": "\"Bird\" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/8Ph79kHbt9s)",
+   "required": true,
+   "ids": [
+    "animal.pp.bird_8ph7"
+   ]
+  },
+  {
+   "author": "Poly by Google",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/fBXvsC6pe_V",
+   "credit_text": "\"Penguin\" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/fBXvsC6pe_V)",
+   "required": true,
+   "ids": [
+    "animal.pp.penguin_fbxv"
+   ]
+  },
+  {
+   "author": "Poly by Google",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/5mPRPZkI3qt",
+   "credit_text": "\"Brain\" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/5mPRPZkI3qt)",
+   "required": true,
+   "ids": [
+    "prop.pp.brain_5mpr"
+   ]
+  },
+  {
+   "author": "Poly by Google",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/cKZ9BZNK1JE",
+   "credit_text": "\"Briefcase\" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/cKZ9BZNK1JE)",
+   "required": true,
+   "ids": [
+    "prop.pp.briefcase_ckz9"
+   ]
+  },
+  {
+   "author": "Poly by Google",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/cT7awduBbgn",
+   "credit_text": "\"Cigar\" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/cT7awduBbgn)",
+   "required": true,
+   "ids": [
+    "prop.pp.cigar_ct7a"
+   ]
+  },
+  {
+   "author": "Poly by Google",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/6yKiq1_NH5K",
+   "credit_text": "\"Gavel\" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/6yKiq1_NH5K)",
+   "required": true,
+   "ids": [
+    "prop.pp.gavel_6yki"
+   ]
+  },
+  {
+   "author": "Poly by Google",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/aSeRYpWIbqV",
+   "credit_text": "\"Poker chip\" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/aSeRYpWIbqV)",
+   "required": true,
+   "ids": [
+    "prop.pp.poker_chip_aser"
+   ]
+  },
+  {
+   "author": "Poly by Google",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/8ciDd9k8wha",
+   "credit_text": "\"Airplane\" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/8ciDd9k8wha)",
+   "required": true,
+   "ids": [
+    "vehicle.pp.airplane_8cid"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/Hssa6NPc6W",
+   "credit_text": "\"German Shepard\" by Quaternius, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/Hssa6NPc6W)",
+   "required": true,
+   "ids": [
+    "animal.q.german_shepard_hssa"
+   ]
+  },
+  {
+   "author": "Tomáš Bayer",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/8GqQAqxi3qk",
+   "credit_text": "\"Calendar\" by Tomáš Bayer, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/8GqQAqxi3qk)",
+   "required": true,
+   "ids": [
+    "prop.pp.calendar_8gqq"
+   ]
+  },
+  {
+   "author": "William Murphy",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/8H5SDxwMnEA",
+   "credit_text": "\"clipboard\" by William Murphy, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/8H5SDxwMnEA)",
+   "required": true,
+   "ids": [
+    "prop.pp.clipboard_8h5s"
+   ]
+  },
+  {
+   "author": "Zoe XR",
+   "licence": "CC-BY-3.0",
+   "source_url": "https://poly.pizza/m/0e5xgkdcuEW",
+   "credit_text": "\"DNA\" by Zoe XR, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/0e5xgkdcuEW)",
+   "required": true,
+   "ids": [
+    "prop.pp.dna_0e5x"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=Asphalt033",
+   "credit_text": "Asphalt033 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.asphalt"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=Bricks097",
+   "credit_text": "Bricks097 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.brickwall"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=Carpet016",
+   "credit_text": "Carpet016 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.carpet_a"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=Carpet012",
+   "credit_text": "Carpet012 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.carpet_b"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=Concrete034",
+   "credit_text": "Concrete034 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.concrete"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=Ground037",
+   "credit_text": "Ground037 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.dirt"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=Fabric034",
+   "credit_text": "Fabric034 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.felt"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=Grass005",
+   "credit_text": "Grass005 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.grass"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=Marble012",
+   "credit_text": "Marble012 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.marble"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=PavingStones138",
+   "credit_text": "PavingStones138 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.paving"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=Tiles141",
+   "credit_text": "Tiles141 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.tiles"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=Wood049",
+   "credit_text": "Wood049 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.wood"
+   ]
+  },
+  {
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "source_url": "https://ambientcg.com/view?id=WoodFloor051",
+   "credit_text": "WoodFloor051 texture from ambientCG.com, CC0",
+   "required": false,
+   "ids": [
+    "tex.wood_floor"
+   ]
+  },
+  {
+   "author": "CreativeTrio",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/PvSjEbz11k",
+   "credit_text": "Monitor by CreativeTrio (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "prop.pp.monitor_pvsj"
+   ]
+  },
+  {
+   "author": "CreativeTrio",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/N4egHD2Vms",
+   "credit_text": "Safe by CreativeTrio (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "prop.pp.safe_n4eg"
+   ]
+  },
+  {
+   "author": "CreativeTrio",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/fLy8KmmD1t",
+   "credit_text": "Trophy by CreativeTrio (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "prop.pp.trophy_fly8"
+   ]
+  },
+  {
+   "author": "Boris 3D (built on Quaternius UAL mocap)",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/universal-animation-library",
+   "credit_text": "Gestures built on the Universal Animation Library by Quaternius, CC0",
+   "required": false,
+   "ids": [
+    "anim.gestures"
+   ]
+  },
+  {
+   "author": "Greg Zaal (Poly Haven)",
+   "licence": "CC0-1.0",
+   "source_url": "https://polyhaven.com/a/moonless_golf",
+   "credit_text": "moonless_golf by Greg Zaal, Poly Haven, CC0",
+   "required": false,
+   "ids": [
+    "tex.sky_night"
+   ]
+  },
+  {
+   "author": "Greg Zaal, Jarod Guest (Poly Haven)",
+   "licence": "CC0-1.0",
+   "source_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+   "credit_text": "kloofendal_48d_partly_cloudy_puresky by Greg Zaal, Jarod Guest, Poly Haven, CC0",
+   "required": false,
+   "ids": [
+    "tex.sky_day"
+   ]
+  },
+  {
+   "author": "Greg Zaal, Jarod Guest (Poly Haven)",
+   "licence": "CC0-1.0",
+   "source_url": "https://polyhaven.com/a/qwantani_sunset_puresky",
+   "credit_text": "qwantani_sunset_puresky by Greg Zaal, Jarod Guest, Poly Haven, CC0",
+   "required": false,
+   "ids": [
+    "tex.sky_sunset"
+   ]
+  },
+  {
+   "author": "iPoly3D",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/yqbacXdPsg",
+   "credit_text": "Mic by iPoly3D (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "prop.pp.mic_yqba"
+   ]
+  },
+  {
+   "author": "Jarod Guest, Sergej Majboroda (Poly Haven)",
+   "licence": "CC0-1.0",
+   "source_url": "https://polyhaven.com/a/overcast_soil_puresky",
+   "credit_text": "overcast_soil_puresky by Jarod Guest, Sergej Majboroda, Poly Haven, CC0",
+   "required": false,
+   "ids": [
+    "tex.sky_overcast"
+   ]
+  },
+  {
+   "author": "Kay Lousberg (KayKit)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kaylousberg.itch.io/board-game-bits",
+   "credit_text": "KayKit Board Game Bits by Kay Lousberg (kaylousberg.com), CC0",
+   "required": false,
+   "ids": [
+    "prop.board.coin_10_gold",
+    "prop.board.coin_gold",
+    "prop.board.coin_silver",
+    "prop.board.cube_gold",
+    "prop.board.d20_red",
+    "prop.board.d6_a",
+    "prop.board.d6_a_red",
+    "prop.board.d6_b",
+    "prop.board.domino_tile_6_6",
+    "prop.board.hourglass",
+    "prop.board.meeple_red",
+    "prop.board.pawn_a_red",
+    "prop.board.token_blue",
+    "prop.board.token_green",
+    "prop.board.token_red",
+    "prop.board.token_yellow",
+    "remote.kboard"
+   ]
+  },
+  {
+   "author": "Kay Lousberg (KayKit)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kaylousberg.itch.io/city-builder-bits",
+   "credit_text": "KayKit City Builder Bits by Kay Lousberg (kaylousberg.com), CC0",
+   "required": false,
+   "ids": [
+    "prop.kkcity.bench",
+    "prop.kkcity.bush",
+    "prop.kkcity.car_hatchback",
+    "prop.kkcity.car_police",
+    "prop.kkcity.car_sedan",
+    "prop.kkcity.car_stationwagon",
+    "prop.kkcity.car_taxi",
+    "prop.kkcity.dumpster",
+    "prop.kkcity.firehydrant",
+    "prop.kkcity.streetlight",
+    "prop.kkcity.trafficlight_a",
+    "prop.kkcity.trash_a",
+    "prop.kkcity.watertower",
+    "remote.kcity",
+    "set.kkcity.building_a",
+    "set.kkcity.building_b",
+    "set.kkcity.building_c",
+    "set.kkcity.building_d",
+    "set.kkcity.building_e",
+    "set.kkcity.building_f",
+    "set.kkcity.building_g",
+    "set.kkcity.building_h"
+   ]
+  },
+  {
+   "author": "Kay Lousberg (KayKit)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kaylousberg.itch.io/furniture-bits",
+   "credit_text": "KayKit Furniture Bits by Kay Lousberg (kaylousberg.com), CC0",
+   "required": false,
+   "ids": [
+    "prop.kkf.armchair",
+    "prop.kkf.armchair_pillows",
+    "prop.kkf.bed_double_a",
+    "prop.kkf.bed_double_b",
+    "prop.kkf.bed_single_a",
+    "prop.kkf.bed_single_b",
+    "prop.kkf.book_set",
+    "prop.kkf.book_single",
+    "prop.kkf.cabinet_medium",
+    "prop.kkf.cabinet_medium_decorated",
+    "prop.kkf.cabinet_small",
+    "prop.kkf.cabinet_small_decorated",
+    "prop.kkf.cactus_medium_a",
+    "prop.kkf.cactus_medium_b",
+    "prop.kkf.cactus_small_a",
+    "prop.kkf.cactus_small_b",
+    "prop.kkf.chair_a",
+    "prop.kkf.chair_a_wood",
+    "prop.kkf.chair_b",
+    "prop.kkf.chair_b_wood",
+    "prop.kkf.chair_c",
+    "prop.kkf.chair_stool",
+    "prop.kkf.chair_stool_wood",
+    "prop.kkf.couch",
+    "prop.kkf.couch_pillows",
+    "prop.kkf.lamp_standing",
+    "prop.kkf.lamp_table",
+    "prop.kkf.pictureframe_large_a",
+    "prop.kkf.pictureframe_large_b",
+    "prop.kkf.pictureframe_medium",
+    "prop.kkf.pictureframe_small_a",
+    "prop.kkf.pictureframe_small_b",
+    "prop.kkf.pictureframe_small_c",
+    "prop.kkf.pictureframe_standing_a",
+    "prop.kkf.pictureframe_standing_b",
+    "prop.kkf.pillow_a",
+    "prop.kkf.pillow_b",
+    "prop.kkf.rug_oval_a",
+    "prop.kkf.rug_oval_b",
+    "prop.kkf.rug_rectangle_a",
+    "prop.kkf.rug_rectangle_b",
+    "prop.kkf.rug_rectangle_stripes_a",
+    "prop.kkf.rug_rectangle_stripes_b",
+    "prop.kkf.shelf_a_big",
+    "prop.kkf.shelf_a_small",
+    "prop.kkf.shelf_b_large",
+    "prop.kkf.shelf_b_large_decorated",
+    "prop.kkf.shelf_b_small",
+    "prop.kkf.shelf_b_small_decorated",
+    "prop.kkf.table_low",
+    "prop.kkf.table_medium",
+    "prop.kkf.table_medium_long",
+    "prop.kkf.table_small",
+    "remote.kfurn"
+   ]
+  },
+  {
+   "author": "Kay Lousberg (KayKit)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kaylousberg.itch.io/restaurant-bits",
+   "credit_text": "KayKit Restaurant Bits by Kay Lousberg (kaylousberg.com), CC0",
+   "required": false,
+   "ids": [
+    "prop.kkr.bowl",
+    "prop.kkr.bowl_dirty",
+    "prop.kkr.bowl_small",
+    "prop.kkr.chair_a",
+    "prop.kkr.chair_b",
+    "prop.kkr.chair_stool",
+    "prop.kkr.crate",
+    "prop.kkr.cuttingboard",
+    "prop.kkr.dishrack",
+    "prop.kkr.dishrack_plates",
+    "prop.kkr.door_a",
+    "prop.kkr.door_b",
+    "prop.kkr.extractorhood",
+    "prop.kkr.food_burger",
+    "prop.kkr.food_dinner",
+    "prop.kkr.food_stew",
+    "prop.kkr.food_vegetableburger",
+    "prop.kkr.fridge_a",
+    "prop.kkr.fridge_b",
+    "prop.kkr.ketchup",
+    "prop.kkr.kitchencabinet",
+    "prop.kkr.kitchencabinet_corner",
+    "prop.kkr.kitchencounter_innercorner",
+    "prop.kkr.kitchencounter_innercorner_backsplash",
+    "prop.kkr.kitchencounter_outercorner",
+    "prop.kkr.kitchencounter_outercorner_backsplash",
+    "prop.kkr.kitchencounter_sink",
+    "prop.kkr.kitchencounter_sink_backsplash",
+    "prop.kkr.kitchencounter_straight_a",
+    "prop.kkr.kitchencounter_straight_a_backsplash",
+    "prop.kkr.kitchencounter_straight_b",
+    "prop.kkr.kitchencounter_straight_b_backsplash",
+    "prop.kkr.kitchentable_a",
+    "prop.kkr.kitchentable_a_large",
+    "prop.kkr.kitchentable_b",
+    "prop.kkr.kitchentable_b_large",
+    "prop.kkr.kitchentable_sink",
+    "prop.kkr.kitchentable_sink_large",
+    "prop.kkr.knife",
+    "prop.kkr.lid_a",
+    "prop.kkr.lid_b",
+    "prop.kkr.lid_large",
+    "prop.kkr.menu",
+    "prop.kkr.mustard",
+    "prop.kkr.oven",
+    "prop.kkr.pan_006",
+    "prop.kkr.pan_a",
+    "prop.kkr.pan_b",
+    "prop.kkr.papertowel",
+    "prop.kkr.pillar_a",
+    "prop.kkr.pillar_b",
+    "prop.kkr.plate",
+    "prop.kkr.plate_dirty",
+    "prop.kkr.plate_small",
+    "prop.kkr.pot_a",
+    "prop.kkr.pot_a_stew",
+    "prop.kkr.pot_b",
+    "prop.kkr.pot_b_stew",
+    "prop.kkr.pot_large",
+    "prop.kkr.shelf_papertowel",
+    "prop.kkr.stew_bowl",
+    "prop.kkr.stew_pot",
+    "prop.kkr.stove_multi",
+    "prop.kkr.stove_multi_countertop",
+    "prop.kkr.stove_single",
+    "prop.kkr.stove_single_countertop",
+    "prop.kkr.table_round_a",
+    "prop.kkr.table_round_a_small",
+    "prop.kkr.table_round_b",
+    "prop.kkr.towelrail",
+    "remote.krest"
+   ]
+  },
+  {
+   "author": "Kay Lousberg (KayKit)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kaylousberg.itch.io/kaykit-character-animations",
+   "credit_text": "KayKit Character Animations 1.1 by Kay Lousberg (kaylousberg.com), CC0",
+   "required": false,
+   "ids": [
+    "remote.kanim"
+   ]
+  },
+  {
+   "author": "Kay Lousberg (KayKit)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kaylousberg.itch.io/prototype-bits",
+   "credit_text": "KayKit Prototype Bits by Kay Lousberg (kaylousberg.com), CC0",
+   "required": false,
+   "ids": [
+    "remote.kproto"
+   ]
+  },
+  {
+   "author": "Kay Lousberg (KayKit)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kaylousberg.itch.io/space-base-bits",
+   "credit_text": "KayKit Space Base Bits by Kay Lousberg (kaylousberg.com), CC0",
+   "required": false,
+   "ids": [
+    "remote.kspace"
+   ]
+  },
+  {
+   "author": "Kay Lousberg (KayKit); retargeted by Boris 3D",
+   "licence": "CC0-1.0",
+   "source_url": "https://kaylousberg.itch.io/kaykit-character-animations",
+   "credit_text": "KayKit Character Animations by Kay Lousberg (kaylousberg.com), CC0",
+   "required": false,
+   "ids": [
+    "anim.kaykit_ue"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/mini-arcade",
+   "credit_text": "Kenney mini-arcade (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "prop.arcade.air_hockey",
+    "prop.arcade.arcade_machine",
+    "prop.arcade.basketball_game",
+    "prop.arcade.cash_register",
+    "prop.arcade.claw_machine",
+    "prop.arcade.dance_machine",
+    "prop.arcade.gambling_machine",
+    "prop.arcade.pinball",
+    "prop.arcade.prize_wheel",
+    "prop.arcade.prizes",
+    "prop.arcade.ticket_machine",
+    "prop.arcade.vending_machine",
+    "remote.kenney_mini_arcade"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/food-kit",
+   "credit_text": "Kenney food-kit (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "prop.food.apple",
+    "prop.food.banana",
+    "prop.food.bottle_ketchup",
+    "prop.food.bowl_soup",
+    "prop.food.bread",
+    "prop.food.burger",
+    "prop.food.burger_cheese",
+    "prop.food.burger_double",
+    "prop.food.cake_birthday",
+    "prop.food.can",
+    "prop.food.candy_bar",
+    "prop.food.carrot",
+    "prop.food.cheese",
+    "prop.food.chinese",
+    "prop.food.chocolate",
+    "prop.food.cocktail",
+    "prop.food.corn_dog",
+    "prop.food.croissant",
+    "prop.food.cup_coffee",
+    "prop.food.cupcake",
+    "prop.food.donut_sprinkles",
+    "prop.food.egg",
+    "prop.food.fish",
+    "prop.food.fries",
+    "prop.food.frying_pan",
+    "prop.food.hot_dog",
+    "prop.food.ice_cream",
+    "prop.food.lollypop",
+    "prop.food.meat_cooked",
+    "prop.food.meat_raw",
+    "prop.food.meat_ribs",
+    "prop.food.muffin",
+    "prop.food.mug",
+    "prop.food.pancakes",
+    "prop.food.pie",
+    "prop.food.pineapple",
+    "prop.food.pizza",
+    "prop.food.pizza_box",
+    "prop.food.plate",
+    "prop.food.popsicle",
+    "prop.food.sandwich",
+    "prop.food.soda",
+    "prop.food.soda_can",
+    "prop.food.sushi_salmon",
+    "prop.food.taco",
+    "prop.food.turkey",
+    "prop.food.watermelon",
+    "prop.food.whole_ham",
+    "remote.kenney_food_kit"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/graveyard-kit",
+   "credit_text": "Kenney graveyard-kit (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "prop.grave.candle_multiple",
+    "prop.grave.character_ghost",
+    "prop.grave.character_skeleton",
+    "prop.grave.character_zombie",
+    "prop.grave.coffin",
+    "prop.grave.coffin_old",
+    "prop.grave.cross",
+    "prop.grave.crypt",
+    "prop.grave.grave",
+    "prop.grave.gravestone_bevel",
+    "prop.grave.gravestone_cross",
+    "prop.grave.gravestone_round",
+    "prop.grave.iron_fence",
+    "prop.grave.lantern_candle",
+    "prop.grave.pine_crooked",
+    "prop.grave.pumpkin_carved",
+    "prop.grave.shovel",
+    "prop.grave.urn_round",
+    "remote.kenney_graveyard_kit"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/furniture-kit",
+   "credit_text": "Kenney furniture-kit (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "prop.kf.bathroom_cabinet",
+    "prop.kf.bathroom_cabinet_drawer",
+    "prop.kf.bathroom_mirror",
+    "prop.kf.bathroom_sink",
+    "prop.kf.bathroom_sink_square",
+    "prop.kf.bathtub",
+    "prop.kf.bear",
+    "prop.kf.bed_bunk",
+    "prop.kf.bed_double",
+    "prop.kf.bed_single",
+    "prop.kf.bench",
+    "prop.kf.bench_cushion",
+    "prop.kf.bench_cushion_low",
+    "prop.kf.bookcase_closed",
+    "prop.kf.bookcase_closed_doors",
+    "prop.kf.bookcase_closed_wide",
+    "prop.kf.bookcase_open",
+    "prop.kf.bookcase_open_low",
+    "prop.kf.books",
+    "prop.kf.cabinet_bed",
+    "prop.kf.cabinet_bed_drawer",
+    "prop.kf.cabinet_bed_drawer_table",
+    "prop.kf.cabinet_television",
+    "prop.kf.cabinet_television_doors",
+    "prop.kf.cardboard_box_closed",
+    "prop.kf.cardboard_box_open",
+    "prop.kf.ceiling_fan",
+    "prop.kf.chair",
+    "prop.kf.chair_cushion",
+    "prop.kf.chair_desk",
+    "prop.kf.chair_modern_cushion",
+    "prop.kf.chair_modern_frame_cushion",
+    "prop.kf.chair_rounded",
+    "prop.kf.coat_rack",
+    "prop.kf.coat_rack_standing",
+    "prop.kf.computer_keyboard",
+    "prop.kf.computer_mouse",
+    "prop.kf.computer_screen",
+    "prop.kf.desk",
+    "prop.kf.desk_corner",
+    "prop.kf.dryer",
+    "prop.kf.hood_large",
+    "prop.kf.hood_modern",
+    "prop.kf.kitchen_bar",
+    "prop.kf.kitchen_bar_end",
+    "prop.kf.kitchen_blender",
+    "prop.kf.kitchen_cabinet",
+    "prop.kf.kitchen_cabinet_corner_inner",
+    "prop.kf.kitchen_cabinet_corner_round",
+    "prop.kf.kitchen_cabinet_drawer",
+    "prop.kf.kitchen_cabinet_upper",
+    "prop.kf.kitchen_cabinet_upper_corner",
+    "prop.kf.kitchen_cabinet_upper_double",
+    "prop.kf.kitchen_cabinet_upper_low",
+    "prop.kf.kitchen_coffee_machine",
+    "prop.kf.kitchen_fridge",
+    "prop.kf.kitchen_fridge_built_in",
+    "prop.kf.kitchen_fridge_large",
+    "prop.kf.kitchen_fridge_small",
+    "prop.kf.kitchen_microwave",
+    "prop.kf.kitchen_sink",
+    "prop.kf.kitchen_stove",
+    "prop.kf.kitchen_stove_electric",
+    "prop.kf.lamp_round_floor",
+    "prop.kf.lamp_round_table",
+    "prop.kf.lamp_square_ceiling",
+    "prop.kf.lamp_square_floor",
+    "prop.kf.lamp_square_table",
+    "prop.kf.lamp_wall",
+    "prop.kf.laptop",
+    "prop.kf.lounge_chair",
+    "prop.kf.lounge_chair_relax",
+    "prop.kf.lounge_design_chair",
+    "prop.kf.lounge_design_sofa",
+    "prop.kf.lounge_design_sofa_corner",
+    "prop.kf.lounge_sofa",
+    "prop.kf.lounge_sofa_corner",
+    "prop.kf.lounge_sofa_long",
+    "prop.kf.lounge_sofa_ottoman",
+    "prop.kf.pillow",
+    "prop.kf.pillow_blue",
+    "prop.kf.pillow_blue_long",
+    "prop.kf.pillow_long",
+    "prop.kf.plant_small1",
+    "prop.kf.plant_small2",
+    "prop.kf.plant_small3",
+    "prop.kf.potted_plant",
+    "prop.kf.radio",
+    "prop.kf.rug_doormat",
+    "prop.kf.rug_rectangle",
+    "prop.kf.rug_round",
+    "prop.kf.rug_rounded",
+    "prop.kf.rug_square",
+    "prop.kf.shower",
+    "prop.kf.shower_round",
+    "prop.kf.side_table",
+    "prop.kf.side_table_drawers",
+    "prop.kf.speaker",
+    "prop.kf.speaker_small",
+    "prop.kf.stool_bar",
+    "prop.kf.stool_bar_square",
+    "prop.kf.table",
+    "prop.kf.table_cloth",
+    "prop.kf.table_coffee",
+    "prop.kf.table_coffee_glass",
+    "prop.kf.table_coffee_glass_square",
+    "prop.kf.table_coffee_square",
+    "prop.kf.table_cross",
+    "prop.kf.table_cross_cloth",
+    "prop.kf.table_glass",
+    "prop.kf.table_round",
+    "prop.kf.television_antenna",
+    "prop.kf.television_modern",
+    "prop.kf.television_vintage",
+    "prop.kf.toaster",
+    "prop.kf.toilet",
+    "prop.kf.toilet_square",
+    "prop.kf.trashcan",
+    "prop.kf.washer",
+    "prop.kf.washer_dryer_stacked",
+    "remote.kenney_furniture_kit",
+    "set.kf.doorway",
+    "set.kf.doorway_front",
+    "set.kf.doorway_open",
+    "set.kf.floor_corner",
+    "set.kf.floor_corner_round",
+    "set.kf.floor_full",
+    "set.kf.floor_half",
+    "set.kf.stairs",
+    "set.kf.stairs_corner",
+    "set.kf.stairs_open",
+    "set.kf.stairs_open_single",
+    "set.kf.wall",
+    "set.kf.wall_corner",
+    "set.kf.wall_corner_rond",
+    "set.kf.wall_doorway",
+    "set.kf.wall_doorway_wide",
+    "set.kf.wall_half",
+    "set.kf.wall_window",
+    "set.kf.wall_window_slide"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/mini-market",
+   "credit_text": "Kenney mini-market (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "prop.market.bottle_return",
+    "prop.market.cash_register",
+    "prop.market.display_bread",
+    "prop.market.display_fruit",
+    "prop.market.freezer",
+    "prop.market.shelf_bags",
+    "prop.market.shelf_boxes",
+    "prop.market.shopping_basket",
+    "prop.market.shopping_cart",
+    "remote.kenney_mini_market"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/nature-kit",
+   "credit_text": "Kenney nature-kit (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "prop.nature.bed",
+    "prop.nature.cactus_short",
+    "prop.nature.cactus_tall",
+    "prop.nature.campfire_logs",
+    "prop.nature.canoe",
+    "prop.nature.crop_pumpkin",
+    "prop.nature.fence_simple",
+    "prop.nature.flower_purple_a",
+    "prop.nature.flower_red_a",
+    "prop.nature.flower_yellow_a",
+    "prop.nature.grass",
+    "prop.nature.grass_large",
+    "prop.nature.lily_large",
+    "prop.nature.log",
+    "prop.nature.log_large",
+    "prop.nature.mushroom_red",
+    "prop.nature.plant_bush",
+    "prop.nature.plant_bush_large",
+    "prop.nature.rock_large_a",
+    "prop.nature.rock_large_b",
+    "prop.nature.rock_small_a",
+    "prop.nature.rock_tall_a",
+    "prop.nature.stone_large_a",
+    "prop.nature.stone_tall_a",
+    "prop.nature.stump_round",
+    "prop.nature.tent_detailed_open",
+    "prop.nature.tree_blocks",
+    "prop.nature.tree_cone",
+    "prop.nature.tree_default",
+    "prop.nature.tree_detailed",
+    "prop.nature.tree_fat",
+    "prop.nature.tree_oak",
+    "prop.nature.tree_palm",
+    "prop.nature.tree_palm_tall",
+    "prop.nature.tree_pine_default_a",
+    "prop.nature.tree_pine_tall_a",
+    "prop.nature.tree_plateau",
+    "prop.nature.tree_simple",
+    "prop.nature.tree_tall",
+    "remote.kenney_nature_kit"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/city-kit-roads",
+   "credit_text": "Kenney city-kit-roads (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "prop.roads.construction_barrier",
+    "prop.roads.construction_cone",
+    "prop.roads.construction_light",
+    "prop.roads.dumpster",
+    "prop.roads.electricity_pole",
+    "prop.roads.light_curved",
+    "prop.roads.light_square",
+    "prop.roads.road_sign_stop",
+    "prop.roads.road_sign_warning",
+    "remote.kenney_city_kit_roads",
+    "set.roads.road_bend",
+    "set.roads.road_bridge",
+    "set.roads.road_crossing",
+    "set.roads.road_crossroad",
+    "set.roads.road_end",
+    "set.roads.road_intersection",
+    "set.roads.road_roundabout",
+    "set.roads.road_side",
+    "set.roads.road_square",
+    "set.roads.road_straight"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/space-station-kit",
+   "credit_text": "Kenney space-station-kit (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "prop.station.bed_single",
+    "prop.station.chair",
+    "prop.station.computer",
+    "prop.station.computer_screen",
+    "prop.station.computer_system",
+    "prop.station.computer_wide",
+    "prop.station.container",
+    "prop.station.container_tall",
+    "prop.station.display_wall",
+    "prop.station.pipe",
+    "prop.station.table",
+    "prop.station.table_display",
+    "prop.station.table_display_planet",
+    "remote.kenney_space_station_kit"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/survival-kit",
+   "credit_text": "Kenney survival-kit (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "prop.surv.barrel",
+    "prop.surv.bottle_large",
+    "prop.surv.box",
+    "prop.surv.box_large",
+    "prop.surv.bucket",
+    "prop.surv.campfire_pit",
+    "prop.surv.chest",
+    "prop.surv.fish_large",
+    "prop.surv.resource_wood",
+    "prop.surv.signpost",
+    "prop.surv.tent",
+    "prop.surv.tool_axe",
+    "prop.surv.tool_hammer",
+    "prop.surv.tool_pickaxe",
+    "prop.surv.tool_shovel",
+    "prop.surv.workbench",
+    "remote.kenney_survival_kit"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/space-kit",
+   "credit_text": "Kenney space-kit (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "vehicle.k.alien",
+    "vehicle.k.astronaut_a",
+    "vehicle.k.astronaut_b",
+    "vehicle.k.crater",
+    "vehicle.k.meteor",
+    "vehicle.k.rocket_base_a",
+    "vehicle.k.rocket_fins_a",
+    "vehicle.k.rocket_fuel_a",
+    "vehicle.k.rocket_sides_a",
+    "vehicle.k.rocket_top_a",
+    "vehicle.k.satellite_dish_large",
+    "remote.kenney_space_kit",
+    "vehicle.k.craft_cargo_a",
+    "vehicle.k.craft_speeder_a",
+    "vehicle.k.rover"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/car-kit",
+   "credit_text": "Kenney car-kit (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "remote.kenney_car_kit",
+    "vehicle.k.ambulance",
+    "vehicle.k.delivery",
+    "vehicle.k.firetruck",
+    "vehicle.k.garbage_truck",
+    "vehicle.k.hatchback_sports",
+    "vehicle.k.police",
+    "vehicle.k.race",
+    "vehicle.k.sedan",
+    "vehicle.k.sedan_sports",
+    "vehicle.k.suv",
+    "vehicle.k.taxi",
+    "vehicle.k.tractor",
+    "vehicle.k.truck",
+    "vehicle.k.van"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/city-kit-commercial",
+   "credit_text": "Kenney city-kit-commercial (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "remote.kenney_city_kit_commercial",
+    "set.commercial.building_a",
+    "set.commercial.building_b",
+    "set.commercial.building_c",
+    "set.commercial.building_d",
+    "set.commercial.building_e",
+    "set.commercial.building_f",
+    "set.commercial.building_g",
+    "set.commercial.building_h",
+    "set.commercial.building_i",
+    "set.commercial.building_j",
+    "set.commercial.building_k",
+    "set.commercial.building_l",
+    "set.commercial.building_m",
+    "set.commercial.building_n",
+    "set.commercial.building_skyscraper_a",
+    "set.commercial.building_skyscraper_b",
+    "set.commercial.building_skyscraper_c",
+    "set.commercial.building_skyscraper_d",
+    "set.commercial.building_skyscraper_e",
+    "set.commercial.detail_awning",
+    "set.commercial.detail_parasol_a"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/city-kit-industrial",
+   "credit_text": "Kenney city-kit-industrial (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "remote.kenney_city_kit_industrial",
+    "set.industrial.building_a",
+    "set.industrial.building_b",
+    "set.industrial.building_c",
+    "set.industrial.building_d",
+    "set.industrial.building_e",
+    "set.industrial.chimney_large",
+    "set.industrial.detail_tank",
+    "set.industrial.shipping_container_a",
+    "set.industrial.water_tower",
+    "set.industrial.windmill"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/city-kit-suburban",
+   "credit_text": "Kenney city-kit-suburban (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "remote.kenney_city_kit_suburban",
+    "set.suburban.building_type_a",
+    "set.suburban.building_type_b",
+    "set.suburban.building_type_c",
+    "set.suburban.building_type_d",
+    "set.suburban.building_type_e",
+    "set.suburban.building_type_f",
+    "set.suburban.building_type_g",
+    "set.suburban.building_type_h",
+    "set.suburban.building_type_i",
+    "set.suburban.building_type_j",
+    "set.suburban.building_type_k",
+    "set.suburban.building_type_l",
+    "set.suburban.building_type_m",
+    "set.suburban.building_type_n",
+    "set.suburban.building_type_o",
+    "set.suburban.building_type_p",
+    "set.suburban.building_type_q",
+    "set.suburban.building_type_r",
+    "set.suburban.building_type_s",
+    "set.suburban.building_type_t",
+    "set.suburban.building_type_u",
+    "set.suburban.fence",
+    "set.suburban.planter",
+    "set.suburban.tree_large",
+    "set.suburban.tree_small"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/retro-urban-kit",
+   "credit_text": "Kenney retro-urban-kit (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "remote.kenney_retro_urban_kit"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/train-kit",
+   "credit_text": "Kenney train-kit (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "remote.kenney_train_kit"
+   ]
+  },
+  {
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0-1.0",
+   "source_url": "https://kenney.nl/assets/watercraft-kit",
+   "credit_text": "Kenney watercraft-kit (kenney.nl), CC0",
+   "required": false,
+   "ids": [
+    "remote.kenney_watercraft_kit",
+    "vehicle.k.boat_fishing_small",
+    "vehicle.k.boat_row_small",
+    "vehicle.k.boat_sail_a",
+    "vehicle.k.boat_speed_a",
+    "vehicle.k.boat_tug_a",
+    "vehicle.k.buoy",
+    "vehicle.k.cargo_container_a",
+    "vehicle.k.ship_cargo_a",
+    "vehicle.k.ship_ocean_liner"
+   ]
+  },
+  {
+   "author": "Polygonal Mind",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/4orkFqR9c9",
+   "credit_text": "Astronaut by Polygonal Mind (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "prop.pp.astronaut_4ork"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.com/packs/ultimatemonsters.html",
+   "credit_text": "Ultimate Monsters by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "animal.mon.alien",
+    "animal.mon.bunny",
+    "animal.mon.demon",
+    "animal.mon.dino",
+    "animal.mon.frog",
+    "animal.mon.ninja",
+    "animal.mon.orc",
+    "animal.mon.yeti",
+    "remote.umon"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/lowpoly-animated-monsters",
+   "credit_text": "Animated Monster Pack by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "animal.mon.bat",
+    "animal.mon.dragon",
+    "animal.mon.skeleton",
+    "animal.mon.slime",
+    "remote.monsters_old"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/lowpoly-robot",
+   "credit_text": "Animated Robot by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "animal.mon.robot"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+   "credit_text": "Ultimate Animated Animals by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.alpaca",
+    "animal.q.bull",
+    "animal.q.cow",
+    "animal.q.deer",
+    "animal.q.donkey",
+    "animal.q.fox",
+    "animal.q.horse",
+    "animal.q.horse_white",
+    "animal.q.husky",
+    "animal.q.shiba_inu",
+    "animal.q.stag",
+    "animal.q.wolf",
+    "remote.uaa"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/gYYC0gYMnw",
+   "credit_text": "Bird by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.bird_gyyc"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/2f54vbV0In",
+   "credit_text": "Cat by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.cat_2f54"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/qKICY6xla2",
+   "credit_text": "Cat by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.cat_qkic"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/LH96IMq0rE",
+   "credit_text": "Chick by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.chick_lh96"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/ineV9pU5VL",
+   "credit_text": "Chicken by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.chicken_inev"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/Z3RCoCYss4",
+   "credit_text": "Chicken by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.chicken_z3rc"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/2kUk0QqpCg",
+   "credit_text": "Dog by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.dog_2kuk"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/lowpoly-animated-fish",
+   "credit_text": "Animated Fish Pack by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.dolphin",
+    "animal.q.fish1",
+    "animal.q.fish2",
+    "animal.q.fish3",
+    "animal.q.manta_ray",
+    "animal.q.shark",
+    "animal.q.whale"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/lowpoly-animated-animals",
+   "credit_text": "Farm Animals Animated by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.llama",
+    "animal.q.pig",
+    "animal.q.pug",
+    "animal.q.sheep",
+    "animal.q.zebra"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/9NGlBTpDEr",
+   "credit_text": "Pigeon by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.pigeon_9ngl"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/iltq5bVNaV",
+   "credit_text": "Rat by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "animal.q.rat_iltq"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/universal-animation-library",
+   "credit_text": "Universal Animation Library (Standard) by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "anim.ual1",
+    "anim.ual1_rm",
+    "char.mannequin_m",
+    "remote.ual1"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/universal-animation-library-2",
+   "credit_text": "Universal Animation Library 2 (Standard) by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "anim.ual2",
+    "anim.ual2_rm",
+    "char.mannequin_f",
+    "remote.ual2"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/universal-base-characters",
+   "credit_text": "Universal Base Characters (Standard) by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "char.base_f_black",
+    "char.base_f_grey",
+    "char.base_m_black",
+    "char.base_m_grey",
+    "char.eyebrows_female",
+    "char.eyebrows_regular",
+    "char.hair_beard",
+    "char.hair_buns",
+    "char.hair_buzzed",
+    "char.hair_buzzedfemale",
+    "char.hair_long",
+    "char.hair_simpleparted",
+    "remote.ubc"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/ianC28eMOF",
+   "credit_text": "Bed Single by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "prop.pp.bed_single_ianc"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/3jRhAgbc6t",
+   "credit_text": "Gold Ingots by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "prop.pp.gold_ingots_3jrh"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/FsCIGEfTEs",
+   "credit_text": "Open Book by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "prop.pp.open_book_fsci"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/k2kgBepoMU",
+   "credit_text": "Phone by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "prop.pp.phone_k2kg"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://poly.pizza/m/DM4QScSmbS",
+   "credit_text": "Skeleton by Quaternius (poly.pizza), CC0",
+   "required": false,
+   "ids": [
+    "prop.pp.skeleton_dm4q"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.com/packs/publictransport.html",
+   "credit_text": "Public Transport Pack by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "prop.qt.traffic_cone",
+    "prop.qt.traffic_light",
+    "remote.utransport",
+    "vehicle.qt.ambulance",
+    "vehicle.qt.bicycle",
+    "vehicle.qt.bus",
+    "vehicle.qt.school_bus",
+    "vehicle.qt.train"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.com/packs/backgroundposedhumans.html",
+   "credit_text": "Background Posed Humans by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "remote.bgposed"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/downtown-city-megakit",
+   "credit_text": "Downtown City MegaKit (Standard) by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "remote.downtown"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/150-lowpoly-nature-models",
+   "credit_text": "Ultimate Nature Pack by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "remote.nature"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/sci-fi-essentials-kit",
+   "credit_text": "Sci-Fi Essentials Kit (Standard) by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "remote.scifi"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.com/packs/ultimatefood.html",
+   "credit_text": "Ultimate Food Pack by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "remote.ufood"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+   "credit_text": "Ultimate Home Interior Pack by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "remote.uhome"
+   ]
+  },
+  {
+   "author": "Quaternius",
+   "licence": "CC0-1.0",
+   "source_url": "https://quaternius.itch.io/lowpoly-cars",
+   "credit_text": "Realistic Car Pack by Quaternius (quaternius.com), CC0",
+   "required": false,
+   "ids": [
+    "vehicle.q.cop",
+    "vehicle.q.normal_car1",
+    "vehicle.q.normal_car2",
+    "vehicle.q.sports_car",
+    "vehicle.q.sports_car2",
+    "vehicle.q.suv"
+   ]
+  }
+ ]
+}

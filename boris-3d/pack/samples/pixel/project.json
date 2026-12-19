@@ -1,0 +1,8 @@
+{
+  "engine": "pixel",
+  "title": "Sample: the long commute",
+  "scenes": ["s01_commute"],
+  "end": 5.5,
+  "timeline": "audio/timeline.json",
+  "settings": { "format": "landscape", "art": { "width": 640, "height": 360 }, "color": { "palette": "hibit" } }
+}

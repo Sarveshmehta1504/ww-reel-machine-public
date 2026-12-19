@@ -1,0 +1,7 @@
+{
+  "engine": "roblox",
+  "title": "Sample: the lucky sneeze",
+  "scenes": ["s01_sneeze"],
+  "end": 4.6,
+  "settings": { "format": "portrait" }
+}

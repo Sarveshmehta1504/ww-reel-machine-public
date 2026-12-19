@@ -1,0 +1,23 @@
+{
+  "name": "Kabir",
+  "handle": "@Kabir",
+  "language": "hi-en",
+  "personality": "Sarcastic deadpan co-founder with glasses, dry sitcom timing, subtle disbelief",
+  "portrait_prompt": "Photorealistic close-up portrait of a 26-year-old Indian man wearing thick black-rimmed glasses, neat short dark hair, wearing a dark forest-green crew-neck sweater, warm indoor tungsten apartment lighting, shallow depth of field, neutral studio backdrop",
+  "full_body_prompt": "Photorealistic full-body shot of a 26-year-old Indian man wearing thick black-rimmed glasses, wearing a dark forest-green crew-neck sweater and dark joggers, standing in a warmly lit apartment",
+  "prompt_anchor": "Photorealistic close-up portrait of a 26-year-old Indian man wearing thick black-rimmed glasses, neat short dark hair, wearing a dark forest-green crew-neck sweater, warm indoor tungsten apartment lighting, shallow depth of field, neutral studio backdrop",
+  "portrait_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/kabir/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/kabir/full_body.png",
+  "flow_character_id": "fd4e915e-b8d5-4c93-bc56-fb3e5eefd748",
+  "flow_character_url": "https://flow.google.com/project/c9e5dd13-775a-4ab9-b02e-e4d491a9dc4f/character/fd4e915e-b8d5-4c93-bc56-fb3e5eefd748",
+  "voice": {
+    "saved_name": "Kabir",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi-en",
+    "sample_dialogue": "Main raat bhar jaag kar Excel bhar raha tha, aur iska bot bina jaage paise kama raha hai?"
+  },
+  "locked": false
+}

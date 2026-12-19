@@ -1,0 +1,739 @@
+{
+ "shots": [
+  {
+   "id": "s01",
+   "t0": 0.0,
+   "t1": 5.351,
+   "spec": {
+    "id": "s01",
+    "cast": [
+     "GIRL"
+    ],
+    "move": "push",
+    "fx": [
+     "fog",
+     "dust"
+    ],
+    "blink": true,
+    "image": "Extreme close-up portrait of GIRL at night, her face filling most of the frame, lit by cold blue moonlight, eyes wide and wet, tears on her cheeks, mouth slightly open in shock, looking straight at the camera. Behind her, out of focus, dark hills and a pale mist. Her head and shoulders are centered in the upper two thirds of the frame.",
+    "captions": "HOOK",
+    "tears": [
+     [
+      0.33,
+      0.405
+     ],
+     [
+      0.685,
+      0.405
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "t0": 5.351,
+   "t1": 10.350999999999999,
+   "spec": {
+    "id": "s02",
+    "cast": [
+     "SETTING"
+    ],
+    "move": "pan_down",
+    "fx": [
+     "rays",
+     "birds"
+    ],
+    "card": true,
+    "image": "Wide establishing shot from high above: the round blue crater lake of the SETTING in warm late-afternoon light, ringed by steep green hills and a rock cliff, a few small mud-brick houses and grazing cattle on the green slopes far below the rim, soft clouds, light rays. Peaceful and beautiful. No people visible up close.",
+    "captions": [
+     "Lake Nyos was calm and *blue*."
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "t0": 10.350999999999999,
+   "t1": 13.050999999999998,
+   "spec": {
+    "id": "s03",
+    "cast": [
+     "FATHER",
+     "MOTHER",
+     "GIRL",
+     "SETTING"
+    ],
+    "move": "drift",
+    "fx": [
+     "rays",
+     "dust"
+    ],
+    "image": "Medium-wide shot in golden hour: FATHER, MOTHER and GIRL stand smiling in front of their mud-brick house with a rusty tin roof in the green valley, a few long-horned brown cattle grazing beside them, the green hills of the crater rising behind. The family is in the lower middle of the frame.",
+    "captions": [
+     "Farmers and herders lived in the *valleys* below."
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "t0": 13.050999999999998,
+   "t1": 18.950999999999997,
+   "spec": {
+    "id": "s04",
+    "cast": [],
+    "world": false,
+    "move": "push",
+    "fx": [
+     "bubbles"
+    ],
+    "image": "Cutaway cross-section diagram-like illustration of a crater lake, cut flat like a slice of cake: a thin layer of blue water on top, then darker and darker blue water layers going down, and at the very bottom the dark deep water is packed with millions of tiny gas bubbles held down. Below the lake bed, in the rock, a glowing orange magma chamber with thin cracks leaking bubbles upward into the lake. Night sky above the lake, green hills on both sides cut open too. Painted, moody, no labels.",
+    "captions": [
+     "But deep down, the lake hid a *secret*.",
+     "For centuries, gas from the earth seeped into its *deep water*."
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "t0": 18.950999999999997,
+   "t1": 22.150999999999996,
+   "spec": {
+    "id": "s05",
+    "cast": [],
+    "world": false,
+    "move": "push",
+    "fx": [
+     "bubbles_small"
+    ],
+    "image": "Close-up of a hand holding a green glass soda bottle with a metal cap, the soda inside full of tight tiny bubbles pressing up under the cap, on a plain dark warm brown background with a soft spotlight. Painted 2D vector style, simple.",
+    "captions": [
+     "The cold water held it down, like a shaken *soda bottle*."
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "t0": 22.150999999999996,
+   "t1": 25.100999999999996,
+   "spec": {
+    "id": "s06",
+    "cast": [
+     "SETTING"
+    ],
+    "move": "pan_up",
+    "fx": [
+     "fireflies",
+     "flicker"
+    ],
+    "image": "Night in the village in the valley: mud-brick houses with tin roofs and small warm lamp-lit windows, a full moon, the dark crater rim on the hill above the village, a quiet dirt path, a sleeping dog by a door. Calm, blue moonlight with warm orange window glow. Nobody outside.",
+    "captions": [
+     "On August 21, after dark, villagers heard a *rumble*."
+    ],
+    "shake_at": 0,
+    "_shake_t": 22.150999999999996
+   }
+  },
+  {
+   "id": "s07",
+   "t0": 25.100999999999996,
+   "t1": 29.350999999999996,
+   "spec": {
+    "id": "s07",
+    "cast": [
+     "SETTING"
+    ],
+    "move": "push",
+    "fx": [
+     "mist",
+     "spray"
+    ],
+    "shake": true,
+    "image": "Night, moonlight: the crater lake erupting. A huge white column of water and foam bursts straight up from the middle of the dark lake, hundreds of feet tall, a big wave crashing against the rock cliff, spray drifting, the moon behind. Dramatic and terrifying, seen from the hillside.",
+    "captions": [
+     "The lake *exploded*.",
+     "Water shot *100 meters* into the air."
+    ],
+    "cut": "flash",
+    "marker": "dark"
+   }
+  },
+  {
+   "id": "s08",
+   "t0": 29.350999999999996,
+   "t1": 34.501,
+   "spec": {
+    "id": "s08",
+    "cast": [
+     "SETTING"
+    ],
+    "move": "pan_down",
+    "fx": [
+     "fog_heavy"
+    ],
+    "image": "Night, moonlight: a thick, pale, ghostly white cloud spilling over the rim of the crater and pouring down the green hillside like a slow river, toward the small village with tiny warm windows far below in the valley. Eerie, silent, beautiful and scary.",
+    "captions": [
+     "A giant cloud of *gas* poured out.",
+     "Heavier than air, it *rolled* down the hills."
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "t0": 34.501,
+   "t1": 37.201,
+   "spec": {
+    "id": "s09",
+    "cast": [],
+    "move": "drift",
+    "fx": [
+     "fog_low",
+     "flicker"
+    ],
+    "image": "Night, a narrow dirt street between mud-brick houses with tin roofs, a low white mist flowing along the ground between the houses, curling under the wooden doors, a lamp glowing in one small window. Nobody outside. Quiet and eerie, blue moonlight.",
+    "captions": [
+     "It flowed into the villages in total *silence*."
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "t0": 37.201,
+   "t1": 39.901,
+   "spec": {
+    "id": "s10",
+    "cast": [
+     "MOTHER",
+     "GIRL"
+    ],
+    "move": "push",
+    "fx": [
+     "fog_low",
+     "flicker"
+    ],
+    "image": "Inside a small mud-brick house at night: MOTHER and GIRL asleep side by side on a woven mat under a patterned blanket, eyes closed, a small oil lamp burning low beside them, a thin white mist creeping in under the wooden door. Warm low lamplight and cold blue shadows. Peaceful, tender, ominous.",
+    "captions": [
+     "Most people were asleep. Many never *woke up*."
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "t0": 39.901,
+   "t1": 42.101000000000006,
+   "spec": {
+    "id": "s11",
+    "cast": [
+     "SETTING"
+    ],
+    "move": "pan_right",
+    "fx": [
+     "fog",
+     "dust"
+    ],
+    "image": "Moonlit green hillside pasture at night with thin mist: many long-horned brown cattle lying still on their sides in the grass, nothing moving, a lone tree, the dark crater rim behind. Sad and silent, painted, not gory.",
+    "captions": [
+     "*3,500* cattle died in the fields."
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "t0": 42.101000000000006,
+   "t1": 45.30100000000001,
+   "spec": {
+    "id": "s12",
+    "cast": [
+     "FATHER"
+    ],
+    "move": "push",
+    "fx": [
+     "rays",
+     "dust"
+    ],
+    "blink": true,
+    "image": "Dawn: FATHER lying on the dirt floor of his house by the open wooden door, just waking up, propped on one elbow, dazed, eyes half open, cold morning light coming through the doorway, mist outside. Medium close shot, his face clearly visible in the middle of the frame.",
+    "captions": [
+     "Survivors woke up the next *morning*, to a village gone *quiet*."
+    ],
+    "marker": "calm"
+   }
+  },
+  {
+   "id": "s13",
+   "t0": 45.30100000000001,
+   "t1": 47.75100000000001,
+   "spec": {
+    "id": "s13",
+    "cast": [
+     "SETTING"
+    ],
+    "move": "pull",
+    "fx": [
+     "mist"
+    ],
+    "image": "Morning, overcast pale light: the crater lake, its water now a deep rusty blood red, the shoreline trees knocked flat, foam and mud on the rocks, low haze over the water, the green hills around it. Ominous and still.",
+    "captions": [
+     "The blue lake had turned deep *red*."
+    ],
+    "stamp": "AUGUST 22"
+   }
+  },
+  {
+   "id": "s14",
+   "t0": 47.75100000000001,
+   "t1": 50.201000000000015,
+   "spec": {
+    "id": "s14",
+    "cast": [
+     "FATHER"
+    ],
+    "move": "push",
+    "fx": [
+     "dust"
+    ],
+    "blink": true,
+    "image": "Close-up portrait of FATHER outside at dawn, tears running down his cheeks, eyes red and wet, mouth trembling, looking just past the camera, the empty village and haze softly blurred behind him. His face fills the upper middle of the frame.",
+    "captions": [
+     "In one night, *1,746* people were gone."
+    ],
+    "tears": [
+     [
+      0.4,
+      0.318
+     ],
+     [
+      0.645,
+      0.318
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s15",
+   "t0": 50.201000000000015,
+   "t1": 52.40100000000002,
+   "spec": {
+    "id": "s15",
+    "cast": [],
+    "world": false,
+    "move": "drift",
+    "fx": [
+     "mist"
+    ],
+    "image": "Two scientists in tan field clothes and hats in a small grey inflatable boat on the deep red crater lake, one lowering a sampling bottle on a rope into the water, the other writing in a notebook, steep green hills and the rock cliff behind, overcast light.",
+    "captions": [
+     "Scientists found the killer: *carbon dioxide*."
+    ]
+   }
+  },
+  {
+   "id": "s16",
+   "t0": 52.40100000000002,
+   "t1": 55.10100000000002,
+   "spec": {
+    "id": "s16",
+    "cast": [],
+    "world": false,
+    "move": "pull",
+    "fx": [
+     "spray",
+     "rays"
+    ],
+    "image": "Daytime, the crater lake blue again: a small floating raft in the middle of the lake with a tall white pipe sticking up from it, a narrow fountain of water and gas spraying high into the air from the pipe, green hills and rock cliff around, bright sky. Calm and hopeful.",
+    "captions": [
+     "Since *2001*, pipes let the gas out slowly."
+    ],
+    "stamp": "TODAY"
+   }
+  },
+  {
+   "id": "s17",
+   "t0": 55.10100000000002,
+   "t1": 62.45100000000003,
+   "spec": {
+    "id": "s17",
+    "cast": [],
+    "world": false,
+    "move": "pan_right",
+    "fx": [
+     "fireflies"
+    ],
+    "image": "Dusk over Lake Kivu in Rwanda, a huge lake that stretches to the horizon between green volcanic mountains: along the shore a big East African lakeside town of simple houses with red clay-tile and tin roofs, eucalyptus and palm trees, warm lit windows, wooden dugout fishing boats with lanterns on the water, the sky orange and purple. Vast and calm. No pagodas, no Asian architecture.",
+    "captions": [
+     "But Lake Nyos is not the *only* one.",
+     "Lake Kivu is *2,000 times* bigger.",
+     "And its deep water holds *gas* too."
+    ],
+    "stamp": "LAKE KIVU"
+   }
+  },
+  {
+   "id": "s18",
+   "t0": 62.45100000000003,
+   "t1": 68.10100000000003,
+   "spec": {
+    "id": "s18",
+    "cast": [],
+    "world": false,
+    "move": "push",
+    "fx": [
+     "fog",
+     "fireflies"
+    ],
+    "image": "Night on the shore of Lake Kivu in Rwanda: a Rwandan mother with dark brown skin in a colorful patterned wrap and headscarf, and her small daughter with short black hair, sitting on a wooden dock seen from behind and a little to the side, looking out over the black still water toward a long line of town lights along the far shore, mist on the water, a lantern beside them. Quiet and uneasy.",
+    "captions": [
+     "About *2 million* people live around it."
+    ]
+   }
+  }
+ ],
+ "caps": [
+  {
+   "kind": "hook",
+   "t0": 0.25,
+   "t1": 3.779,
+   "lines": [
+    [
+     {
+      "w": "In",
+      "start": 0.25,
+      "key": false
+     },
+     {
+      "w": "1986,",
+      "start": 0.436,
+      "key": true
+     }
+    ],
+    [
+     {
+      "w": "a",
+      "start": 1.446,
+      "key": false
+     },
+     {
+      "w": "lake",
+      "start": 1.574,
+      "key": false
+     },
+     {
+      "w": "killed",
+      "start": 1.783,
+      "key": false
+     },
+     {
+      "w": "1,746",
+      "start": 2.0380000000000003,
+      "key": true
+     },
+     {
+      "w": "people",
+      "start": 3.524,
+      "key": false
+     }
+    ]
+   ]
+  },
+  {
+   "kind": "hook",
+   "t0": 3.779,
+   "t1": 5.351,
+   "lines": [
+    [
+     {
+      "w": "in",
+      "start": 3.779,
+      "key": false
+     },
+     {
+      "w": "a",
+      "start": 3.872,
+      "key": false
+     },
+     {
+      "w": "single",
+      "start": 3.954,
+      "key": false
+     },
+     {
+      "w": "night.",
+      "start": 4.267,
+      "key": false
+     }
+    ]
+   ]
+  },
+  {
+   "kind": "phrase",
+   "t0": 8.151,
+   "t1": 10.350999999999999,
+   "text": "Lake Nyos was calm and *blue*."
+  },
+  {
+   "kind": "phrase",
+   "t0": 10.350999999999999,
+   "t1": 13.050999999999998,
+   "text": "Farmers and herders lived in the *valleys* below."
+  },
+  {
+   "kind": "phrase",
+   "t0": 13.050999999999998,
+   "t1": 15.750999999999998,
+   "text": "But deep down, the lake hid a *secret*."
+  },
+  {
+   "kind": "phrase",
+   "t0": 15.750999999999998,
+   "t1": 18.950999999999997,
+   "text": "For centuries, gas from the earth seeped into its *deep water*."
+  },
+  {
+   "kind": "phrase",
+   "t0": 18.950999999999997,
+   "t1": 22.150999999999996,
+   "text": "The cold water held it down, like a shaken *soda bottle*."
+  },
+  {
+   "kind": "phrase",
+   "t0": 22.150999999999996,
+   "t1": 25.100999999999996,
+   "text": "On August 21, after dark, villagers heard a *rumble*."
+  },
+  {
+   "kind": "phrase",
+   "t0": 25.100999999999996,
+   "t1": 26.900999999999996,
+   "text": "The lake *exploded*."
+  },
+  {
+   "kind": "phrase",
+   "t0": 26.900999999999996,
+   "t1": 29.350999999999996,
+   "text": "Water shot *100 meters* into the air."
+  },
+  {
+   "kind": "phrase",
+   "t0": 29.350999999999996,
+   "t1": 31.800999999999995,
+   "text": "A giant cloud of *gas* poured out."
+  },
+  {
+   "kind": "phrase",
+   "t0": 31.800999999999995,
+   "t1": 34.501,
+   "text": "Heavier than air, it *rolled* down the hills."
+  },
+  {
+   "kind": "phrase",
+   "t0": 34.501,
+   "t1": 37.201,
+   "text": "It flowed into the villages in total *silence*."
+  },
+  {
+   "kind": "phrase",
+   "t0": 37.201,
+   "t1": 39.901,
+   "text": "Most people were asleep. Many never *woke up*."
+  },
+  {
+   "kind": "phrase",
+   "t0": 39.901,
+   "t1": 42.101000000000006,
+   "text": "*3,500* cattle died in the fields."
+  },
+  {
+   "kind": "phrase",
+   "t0": 42.101000000000006,
+   "t1": 45.30100000000001,
+   "text": "Survivors woke up the next *morning*, to a village gone *quiet*."
+  },
+  {
+   "kind": "phrase",
+   "t0": 45.30100000000001,
+   "t1": 47.75100000000001,
+   "text": "The blue lake had turned deep *red*."
+  },
+  {
+   "kind": "phrase",
+   "t0": 47.75100000000001,
+   "t1": 50.201000000000015,
+   "text": "In one night, *1,746* people were gone."
+  },
+  {
+   "kind": "phrase",
+   "t0": 50.201000000000015,
+   "t1": 52.40100000000002,
+   "text": "Scientists found the killer: *carbon dioxide*."
+  },
+  {
+   "kind": "phrase",
+   "t0": 52.40100000000002,
+   "t1": 55.10100000000002,
+   "text": "Since *2001*, pipes let the gas out slowly."
+  },
+  {
+   "kind": "phrase",
+   "t0": 55.10100000000002,
+   "t1": 57.80100000000002,
+   "text": "But Lake Nyos is not the *only* one."
+  },
+  {
+   "kind": "phrase",
+   "t0": 57.80100000000002,
+   "t1": 60.001000000000026,
+   "text": "Lake Kivu is *2,000 times* bigger."
+  },
+  {
+   "kind": "phrase",
+   "t0": 60.001000000000026,
+   "t1": 62.45100000000003,
+   "text": "And its deep water holds *gas* too."
+  },
+  {
+   "kind": "phrase",
+   "t0": 62.45100000000003,
+   "t1": 64.90100000000002,
+   "text": "About *2 million* people live around it."
+  }
+ ],
+ "card": {
+  "t0": 5.351,
+  "t1": 8.151,
+  "place": "LAKE NYOS, CAMEROON",
+  "year": "1986",
+  "seconds": 2.8
+ },
+ "end": {
+  "t0": 64.90100000000002,
+  "title": "THE SILENT LAKE",
+  "sub": "LAKE NYOS  \u00b7  1986",
+  "seconds": 3.2
+ },
+ "total": 68.10100000000003,
+ "markers": {
+  "card": 5.351,
+  "dark": 25.100999999999996,
+  "calm": 42.101000000000006,
+  "end": 64.90100000000002
+ },
+ "sfx": [
+  {
+   "kind": "wind",
+   "t": 0.0,
+   "d": 5.851
+  },
+  {
+   "kind": "whoosh",
+   "t": 5.351
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.350999999999999
+  },
+  {
+   "kind": "whoosh",
+   "t": 13.050999999999998
+  },
+  {
+   "kind": "whoosh",
+   "t": 18.950999999999997
+  },
+  {
+   "kind": "rumble",
+   "t": 22.150999999999996
+  },
+  {
+   "kind": "whoosh",
+   "t": 22.150999999999996
+  },
+  {
+   "kind": "boom",
+   "t": 25.100999999999996
+  },
+  {
+   "kind": "water",
+   "t": 25.100999999999996,
+   "d": 4.25
+  },
+  {
+   "kind": "whoosh",
+   "t": 25.100999999999996
+  },
+  {
+   "kind": "wind",
+   "t": 29.350999999999996,
+   "d": 5.650000000000002
+  },
+  {
+   "kind": "whoosh",
+   "t": 29.350999999999996
+  },
+  {
+   "kind": "wind",
+   "t": 34.501,
+   "d": 3.200000000000003
+  },
+  {
+   "kind": "whoosh",
+   "t": 34.501
+  },
+  {
+   "kind": "wind",
+   "t": 37.201,
+   "d": 3.200000000000003
+  },
+  {
+   "kind": "whoosh",
+   "t": 37.201
+  },
+  {
+   "kind": "wind",
+   "t": 39.901,
+   "d": 2.700000000000003
+  },
+  {
+   "kind": "whoosh",
+   "t": 39.901
+  },
+  {
+   "kind": "whoosh",
+   "t": 42.101000000000006
+  },
+  {
+   "kind": "whoosh",
+   "t": 45.30100000000001
+  },
+  {
+   "kind": "whoosh",
+   "t": 47.75100000000001
+  },
+  {
+   "kind": "whoosh",
+   "t": 50.201000000000015
+  },
+  {
+   "kind": "water",
+   "t": 52.40100000000002,
+   "d": 2.700000000000003
+  },
+  {
+   "kind": "whoosh",
+   "t": 52.40100000000002
+  },
+  {
+   "kind": "whoosh",
+   "t": 55.10100000000002
+  },
+  {
+   "kind": "wind",
+   "t": 62.45100000000003,
+   "d": 2.9499999999999957
+  },
+  {
+   "kind": "whoosh",
+   "t": 62.45100000000003
+  }
+ ],
+ "vo_offset": 0.25,
+ "key": "D",
+ "bpm": 78
+}

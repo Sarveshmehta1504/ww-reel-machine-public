@@ -1,0 +1,114 @@
+{
+ "title": "1 Brand, 4 Alag Teams — Stop Chaos",
+ "caption": "4 alag vendors, 4 alag strategies — aur result zero. Web Wizard deta hai 1 connected system: Instagram Reels + Fast Website + SEO/AI Search + Custom CRM & WhatsApp AI Bot. Comment SCALE!",
+ "beats": [
+  {
+   "vo": "एक बिज़नेस, और चार अलग टीमें? यही सबसे बड़ी गलती है।",
+   "lines": [
+    [
+     ["1 BRAND?", "hi"],
+     ["4 Alag Teams?", "big"]
+    ]
+   ],
+   "vis": "hook_split"
+  },
+  {
+   "vo": "इसीलिए वेब विज़ार्ड लाया है सब कुछ एक कनेक्टेड सिस्टम में।",
+   "lines": [
+    [
+     ["Web Wizard:", "ser"],
+     ["ONE CONNECTED", "hi"],
+     ["system.", "big"]
+    ]
+   ],
+   "vis": "hub"
+  },
+  {
+   "vo": "पहला, इंस्टाग्राम रील्स और ग्रोथ — जो रोज़ नए कस्टमर्स लाए।",
+   "lines": [
+    [
+     ["01 /", "hi"],
+     ["INSTAGRAM REELS", "md"]
+    ]
+   ],
+   "vis": "pillar_ig"
+  },
+  {
+   "vo": "दूसरा, फास्ट प्रीमियम वेबसाइट — जो हर विज़िटर को लीड में बदले।",
+   "lines": [
+    [
+     ["02 /", "hi"],
+     ["FAST WEBSITE", "md"]
+    ]
+   ],
+   "vis": "pillar_web"
+  },
+  {
+   "vo": "तीसरा, गूगल और ए आई सर्च रैंकिंग — ताकि कस्टमर आपको ही ढूंढे।",
+   "lines": [
+    [
+     ["03 /", "hi"],
+     ["SEO + AI SEARCH", "md"]
+    ]
+   ],
+   "vis": "pillar_seo"
+  },
+  {
+   "vo": "चौथा, कस्टम सी आर एम और व्हाट्सएप ए आई बॉट — तीन सेकंड में ऑटो रिप्लाई।",
+   "lines": [
+    [
+     ["04 /", "hi"],
+     ["CRM + WHATSAPP AI", "md"]
+    ]
+   ],
+   "vis": "pillar_crm"
+  },
+  {
+   "vo": "नतीजा? क्लाइंट्स की लीड कॉस्ट सत्तर प्रतिशत तक कम हुई।",
+   "lines": [
+    [
+     ["Real result:", "ser"],
+     ["-70% CPL", "hi"]
+    ]
+   ],
+   "vis": "proof",
+   "data": {
+    "label": "COST PER LEAD",
+    "value": "-70%",
+    "sub": "25+ brands • One connected team"
+   }
+  },
+  {
+   "vo": "चार सर्विस, एक टीम — प्लान से एग्ज़ीक्यूशन तक सब कुछ एक जगह।",
+   "lines": [
+    [
+     ["4 Services,", "md"],
+     ["1 TEAM.", "hi"]
+    ]
+   ],
+   "vis": "checklist",
+   "data": {
+    "items": [
+     "01  Instagram Reels & Growth",
+     "02  Fast High-Converting Website",
+     "03  SEO + Google + AI Search",
+     "04  Custom CRM & 24x7 AI Bot"
+    ]
+   }
+  },
+  {
+   "vo": "कमेंट में स्केल लिखें, या व्हाट्सएप पर अभी मैसेज करें।",
+   "lines": [
+    [
+     ["Comment / DM", "md"],
+     ["“SCALE”", "hi"]
+    ]
+   ],
+   "vis": "cta_v2",
+   "keyword": "SCALE",
+   "data": {
+    "keyword": "SCALE"
+   }
+  }
+ ]
+}

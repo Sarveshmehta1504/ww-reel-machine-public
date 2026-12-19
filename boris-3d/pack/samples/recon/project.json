@@ -1,0 +1,14 @@
+{
+  "engine": "recon",
+  "title": "Sample: the mug on the bench",
+  "scenes": [
+    "s01_bench"
+  ],
+  "end": 6,
+  "settings": {
+    "format": "landscape",
+    "quality": {
+      "ss": 1
+    }
+  }
+}

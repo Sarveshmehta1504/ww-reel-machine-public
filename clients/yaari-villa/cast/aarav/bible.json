@@ -1,0 +1,32 @@
+{
+  "name": "Aarav",
+  "role": "Overconfident Idea Guy (The Dramatic Best Friend)",
+  "age": 24,
+  "face_structure": "Sharp jawline, expressive dark brown eyes, light stubble, warm wheatish skin",
+  "hair": "Tousled voluminous wavy black hair",
+  "wardrobe": "Fitted black unbuttoned-collar henley shirt, beige linen trousers, white sneakers",
+  "personality": "Dramatic, fast-talking, always has a terrible plan he thinks is genius; panics when caught by Meera",
+  "voice": {
+    "saved_name": "Aarav",
+    "base_voice": "auto",
+    "tone": "warm, expressive, slightly dramatic Hindi-English",
+    "pitch": "medium-low",
+    "pacing": "lively conversational",
+    "language": "hi-en",
+    "sample_dialogue": "Arre Kabir, sun toh sahi! Mera plan hundred percent foolproof hai, bas Meera ko mat batana."
+  },
+  "portrait_prompt": "Photorealistic 24-year-old handsome Indian man, tousled wavy black hair, light stubble, fitted black henley shirt, warm golden-hour studio lighting",
+  "language": "hi-en",
+  "locked": true,
+  "portrait_path": "/path/to/ww-reel-machine/clients/yaari-villa/cast/aarav/portrait.png",
+  "cast_sheet_path": "/path/to/ww-reel-machine/clients/yaari-villa/cast/aarav/cast_sheet.png",
+  "handle": "@Aarav",
+  "full_body_prompt": "",
+  "prompt_anchor": "Photorealistic 24-year-old handsome Indian man, tousled wavy black hair, light stubble, fitted black henley shirt, warm golden-hour studio lighting",
+  "portrait_image": "/path/to/ww-reel-machine/clients/yaari-villa/cast/aarav/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/yaari-villa/cast/aarav/full_body.png",
+  "flow_character_id": "2679d60b-4ee7-4f9b-9e34-a056ee3fd514",
+  "flow_character_url": "https://flow.google.com/project/51dfbdac-debd-4097-92d8-ee483a7e0bb3/character/2679d60b-4ee7-4f9b-9e34-a056ee3fd514",
+  "flow_character_id_acc4": "1157b1fa-6273-4ed8-aba9-294cbc2211bf",
+  "flow_account": "acc2"
+}

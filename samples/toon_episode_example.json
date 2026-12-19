@@ -1,0 +1,58 @@
+{
+  "topic": "Part 3: Delivery app bola har order ka 28% humara",
+  "pillar": "education",
+  "hook_formula": "dialogue-shock",
+  "layout": "A",
+  "part": 3,
+  "caption": "Delivery app bola — har order ka 28% humara! 😱 ₹80 ke cup mein ₹22 app lega, ₹34 saaman... bacha sirf ₹14!\n\nAap kya chunte? Comment mein likho: APP PE JAAO ya APNE BOYS 👇\n\n#ZeroSeBrand #ChaiAndCo #StartupIndia #Part3",
+  "beats": [
+    {
+      "vis": "call_hook",
+      "cam": "mid",
+      "speaker": "AARAV",
+      "vo": "Delivery app बोला — हर order का अट्ठाईस percent हमारा!",
+      "cap": "Delivery app bola — har order ka 28% humara!",
+      "data": {"badgeTop": "ZAPPIFY APP CALLING...", "badgeMain": "28% COMMISSION!"}
+    },
+    {
+      "vis": "vote_bars",
+      "cam": "wide",
+      "speaker": "PRIYA",
+      "vo": "Part two में बहत्तर percent ने legal notice चुना! MSME का notice भेजते ही पूरा पैसा वापस आ गया!",
+      "cap": "Part 2 mein 72% ne NOTICE chuna! Paisa wapas aa gaya!",
+      "data": {"optA": "NOTICE BHEJO", "pctA": 72, "optB": "NAYA ORDER", "pctB": 28}
+    },
+    {
+      "vis": "famous_celebration",
+      "cam": "close",
+      "speaker": "AARAV",
+      "vo": "और अब पूरा मोहल्ला हमारी चाय का दीवाना है — हम famous हो गए भाई!",
+      "cap": "Ab poora mohalla deewana hai — hum FAMOUS ho gaye!",
+      "data": {"headline": "FAMOUS!"}
+    },
+    {
+      "vis": "app_map_28",
+      "cam": "two",
+      "speaker": "ZAPPIFY",
+      "vo": "Hello! Zappify App से बोल रहा हूँ — पूरा शहर आपकी चाय पीएगा, बस हर order का अट्ठाईस percent हमारा!",
+      "cap": "Poora shehar chai piyega! Bas har order ka 28% humara!",
+      "data": {"pill": "POORA SHEHAR!", "stamp": "28%"}
+    },
+    {
+      "vis": "plate_math",
+      "cam": "close",
+      "speaker": "PRIYA",
+      "vo": "अट्ठाईस percent?! अस्सी रुपये के cup में बाईस रुपये app ले जाएगा, चौंतीस का सामान — बचेगा सिर्फ़ चौदह रुपये!",
+      "cap": "28%?! ₹80 cup mein ₹22 app lega — bacha sirf ₹14!",
+      "data": {"price": "₹80 CUP", "fee": "- ₹22 App Fee (28%)", "cost": "- ₹34 Dudh / Chai / Gas", "net": "BACHA: SIRF ₹14?!"}
+    },
+    {
+      "vis": "split_vote",
+      "cam": "wide",
+      "speaker": "VOTE",
+      "vo": "क्या करोगे? App पे जाओ या अपने boys रखो? Comment करो — Part four में वही होगा!",
+      "cap": "Comment karo: APP PE JAAO ya APNE BOYS? (Part 4)",
+      "data": {"optATitle": "APP PE JAAO", "optALine1": "100+ Extra Orders/Day", "optALine2": "Par 28% Commission!", "optBTitle": "APNE BOYS", "optBLine1": "0% Commission + WhatsApp", "optBLine2": "Par ₹36,000/mo Kharcha!", "nextPart": "PART 4"}
+    }
+  ]
+}

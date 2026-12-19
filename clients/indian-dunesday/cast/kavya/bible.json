@@ -1,0 +1,23 @@
+{
+  "name": "Kavya",
+  "handle": "@Kavya",
+  "language": "hi",
+  "personality": "Playful laughing Indian roommate who loves teasing her friends",
+  "portrait_prompt": "Photorealistic close-up portrait of a 24-year-old Indian woman with wavy chestnut brown hair, wearing a cozy light blue zip-up hoodie, laughing amused expression, warm Indian apartment living room lighting, neutral backdrop",
+  "full_body_prompt": "Photorealistic full-body shot of a 24-year-old Indian woman with wavy chestnut brown hair, wearing a cozy light blue zip-up hoodie and navy track pants, holding a smartphone, standing in a warm Indian apartment",
+  "prompt_anchor": "Photorealistic close-up portrait of a 24-year-old Indian woman with wavy chestnut brown hair, wearing a cozy light blue zip-up hoodie, laughing amused expression, warm Indian apartment living room lighting, neutral backdrop",
+  "portrait_image": "/path/to/ww-reel-machine/clients/indian-dunesday/cast/kavya/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/indian-dunesday/cast/kavya/full_body.png",
+  "flow_character_id": "4a36c72e-598b-450a-8e75-ca4fa6357a8a",
+  "flow_character_url": "https://flow.google.com/project/1779b921-bcf9-4b8c-9703-2c27860ec5c5/character/4a36c72e-598b-450a-8e75-ca4fa6357a8a",
+  "voice": {
+    "saved_name": "Kavya",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi",
+    "sample_dialogue": "Oh no, Dune housefull ho gaya!"
+  },
+  "locked": false
+}

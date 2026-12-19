@@ -1,0 +1,53 @@
+{
+  "theme": "studio",
+  "voice_id": "iP95p4xoKVk53GoZ742B",
+  "title": "Why Cheap Websites Cost 3x More",
+  "caption": "Your website is your highest-paid salesperson — or your biggest leak. Build it right, scale it smart. DM WEB.",
+  "beats": [
+    {
+      "tag": "DIGITAL CREDIBILITY",
+      "vo": "A five thousand rupee website ends up costing you ten times more in lost trust.",
+      "vis": "ed_hero",
+      "data": {
+        "kicker": "THE HIDDEN COST",
+        "serif": "Cheap design",
+        "sans": "COSTS MORE.",
+        "sub": "High-ticket buyers judge your product in 3 seconds."
+      }
+    },
+    {
+      "tag": "THE 3 LEAKS",
+      "vo": "Slow loading speed, cookie-cutter templates, and zero clear call to action kill conversions silently.",
+      "vis": "ed_list",
+      "data": {
+        "title": "3 Silent Leaks",
+        "items": [
+          "8-second mobile load",
+          "Cookie-cutter templates",
+          "Zero conversion flow"
+        ]
+      }
+    },
+    {
+      "tag": "CUSTOM CRAFT",
+      "vo": "Custom engineering, fast motion, and sharp positioning turn casual visitors into booked calls.",
+      "vis": "ed_phone3d",
+      "data": {
+        "headline": "Built To Convert",
+        "screen_title": "Custom Code. Zero Templates.",
+        "screen_sub": "Sub-2s speed + editorial design that commands trust."
+      }
+    },
+    {
+      "tag": "BUILD IT RIGHT",
+      "vo": "Stop sending paid traffic to a broken storefront. DM Web and let's build it right.",
+      "vis": "ed_cta",
+      "keyword": "WEB",
+      "data": {
+        "kicker": "UPGRADE YOUR FRONT DOOR",
+        "keyword": "WEB",
+        "sub": "DM WEB to see how we rebuild high-converting sites."
+      }
+    }
+  ]
+}

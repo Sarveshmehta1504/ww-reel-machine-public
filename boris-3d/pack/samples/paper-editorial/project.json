@@ -1,0 +1,7 @@
+{
+  "engine": "paper-editorial",
+  "title": "Sample: the storm log",
+  "scenes": ["s01_storms"],
+  "end": 5.6,
+  "settings": { "format": "vertical", "theme": "archive" }
+}

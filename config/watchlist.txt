@@ -1,0 +1,2 @@
+# One Instagram handle per line (public accounts only). Add 5-10 niche / competitor / adjacent agency accounts.
+# Client-specific lists go in clients/<slug>/watchlist.txt

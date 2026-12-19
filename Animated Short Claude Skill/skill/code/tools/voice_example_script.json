@@ -1,0 +1,284 @@
+{
+ "title": "The Desert Freezer",
+ "voice": "am_michael",
+ "speed": 1.3,
+ "lead": 0.1,
+ "outro": 0.3,
+ "gap": 0.12,
+ "sources": [
+  "Wikipedia 'Yakhchal' + Encyclopaedia Iranica 'Yakcal': Persian ice houses from c. 400 BCE; shallow pools (5-10 cm) flooded from qanats on winter nights, shaded by tall east-west walls, freeze by night-sky radiation even above 0 C; ice cut in the morning and stored in a domed pit with straw insulation; mud-brick walls ~2 m thick at the base; ice kept through summer for food and desserts (faloodeh); ~129 survive (Atlas Obscura)."
+ ],
+ "lines": [
+  {
+   "text": "This man is building a freezer. In the desert. Out of mud.",
+   "parts": [
+    {
+     "say": "This man is building a freezer.",
+     "speed": 1.278,
+     "pitch": 0.5,
+     "energy": 0.3
+    },
+    {
+     "say": "In the desert.",
+     "speed": 1.15,
+     "pitch": 1.2,
+     "energy": 0.45,
+     "pause": 0.154
+    },
+    {
+     "say": "Out of mud.",
+     "speed": 0.98,
+     "pitch": -1.0,
+     "gain": 1.1
+    }
+   ]
+  },
+  {
+   "text": "The weird part? Electricity won't exist for another two thousand years.",
+   "pre": 0.098,
+   "breath": true,
+   "parts": [
+    {
+     "say": "The weird part?",
+     "speed": 1.193,
+     "pitch": 1.5,
+     "energy": 0.5,
+     "pause": 0.126
+    },
+    {
+     "say": "Electricity won't exist for another",
+     "speed": 1.385,
+     "pitch": 0
+    },
+    {
+     "say": "two thousand years.",
+     "speed": 1.05,
+     "pitch": -0.8,
+     "gain": 1.1,
+     "pause": 0.0
+    }
+   ]
+  },
+  {
+   "text": "First, he digs a pond. Ankle-deep. Next to it, a wall. Taller than a house.",
+   "clause": 0.14,
+   "parts": [
+    {
+     "say": "First, he digs a pond. Ankle-deep.",
+     "speed": 1.427,
+     "energy": 0.2
+    },
+    {
+     "say": "Next to it, a wall.",
+     "speed": 1.385,
+     "pause": 0.07
+    },
+    {
+     "say": "Taller than a house.",
+     "speed": 1.193,
+     "pitch": 1.3,
+     "energy": 0.4,
+     "gain": 1.08,
+     "pause": 0.0
+    }
+   ]
+  },
+  {
+   "text": "\"Building a wall to protect your puddle?\"",
+   "voice": "am_puck",
+   "speed": 1.193,
+   "pitch": 1.5,
+   "energy": 0.0,
+   "pre": 0.084,
+   "gain": 1.08,
+   "say": "Building a wall... to protect your puddle?"
+  },
+  {
+   "text": "Then a giant mud dome. Walls six feet thick.",
+   "breath": true,
+   "parts": [
+    {
+     "say": "Then a giant mud dome.",
+     "speed": 1.299,
+     "pitch": 0.6,
+     "energy": 0.35
+    },
+    {
+     "say": "Walls six feet thick.",
+     "speed": 1.15,
+     "pitch": -0.5,
+     "gain": 1.08,
+     "pause": 0.0
+    }
+   ]
+  },
+  {
+   "text": "\"Nice oven.\"",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "pitch": -0.8,
+   "pre": 0.182,
+   "say": "Nice... oven."
+  },
+  {
+   "text": "Every winter night, he floods the pond. Every morning, he walks out with a hammer and chips something loose.",
+   "pre": 0.07,
+   "breath": true,
+   "clause": 0.08,
+   "parts": [
+    {
+     "say": "Every winter night, he floods the pond.",
+     "speed": 1.47
+    },
+    {
+     "say": "Every morning, he walks out with a hammer",
+     "speed": 1.448
+    },
+    {
+     "say": "and chips something loose.",
+     "speed": 1.15,
+     "pitch": -0.6,
+     "pause": 0.0
+    }
+   ]
+  },
+  {
+   "text": "Ice.",
+   "speed": 0.82,
+   "pitch": -1.5,
+   "pre": 0.5,
+   "gain": 1.18
+  },
+  {
+   "text": "In the desert.",
+   "speed": 1.0,
+   "pitch": 0.5,
+   "pre": 0.112,
+   "gain": 0.92
+  },
+  {
+   "text": "Wait, what?",
+   "pre": 0.26,
+   "energy": 0.6,
+   "parts": [
+    {
+     "say": "Wait...",
+     "speed": 1.05,
+     "pitch": 1.0,
+     "pause": 0.2
+    },
+    {
+     "say": "what?",
+     "speed": 1.0,
+     "pitch": 2.5,
+     "gain": 1.12,
+     "pause": 0
+    }
+   ]
+  },
+  {
+   "text": "You see, ever found frost on your car when it wasn't even freezing?",
+   "pre": 0.084,
+   "breath": true,
+   "parts": [
+    {
+     "say": "You see,",
+     "speed": 1.05,
+     "pitch": -0.6,
+     "pause": 0.14
+    },
+    {
+     "say": "ever found frost on your car",
+     "speed": 1.321,
+     "energy": 0.3
+    },
+    {
+     "say": "when it wasn't even freezing?",
+     "speed": 1.214,
+     "pitch": 1.2,
+     "energy": 0.4,
+     "pause": 0.0
+    }
+   ]
+  },
+  {
+   "text": "A clear desert sky pulls the heat out of shallow water. The wall blocks the sun. So the pond freezes.",
+   "gain": 0.97,
+   "parts": [
+    {
+     "say": "A clear desert sky pulls the heat out of shallow water.",
+     "speed": 1.278
+    },
+    {
+     "say": "The wall blocks the sun.",
+     "speed": 1.235,
+     "pause": 0.112
+    },
+    {
+     "say": "So the pond... freezes.",
+     "speed": 1.04,
+     "pitch": 0.8,
+     "energy": 0.3,
+     "pause": 0.0
+    }
+   ]
+  },
+  {
+   "text": "Into the dome it goes, packed in straw. Those thick mud walls keep it frozen for months.",
+   "clause": 0.14,
+   "parts": [
+    {
+     "say": "Into the dome it goes, packed in straw.",
+     "speed": 1.363
+    },
+    {
+     "say": "Those thick mud walls keep it frozen for months.",
+     "speed": 1.257,
+     "pitch": 0.4,
+     "energy": 0.25,
+     "pause": 0.0
+    }
+   ]
+  },
+  {
+   "text": "Summer hits.",
+   "speed": 0.98,
+   "pitch": -1.0,
+   "pre": 0.34,
+   "breath": true,
+   "gain": 1.12
+  },
+  {
+   "text": "And the guy who called it an oven? First in line for ice.",
+   "pre": 0.1,
+   "parts": [
+    {
+     "say": "And the guy who called it an oven?",
+     "speed": 1.16,
+     "pitch": 0.8,
+     "energy": 0.45,
+     "pause": 0.32
+    },
+    {
+     "say": "First in line for ice.",
+     "speed": 1.05,
+     "pitch": 1.6,
+     "energy": 0.55,
+     "gain": 1.1,
+     "pause": 0
+    }
+   ]
+  },
+  {
+   "text": "Some of those domes are still standing today.",
+   "speed": 0.98,
+   "pitch": -0.6,
+   "pre": 0.36,
+   "breath": true,
+   "gain": 0.92,
+   "clause": 0.2
+  }
+ ],
+ "room": 0.1,
+ "vary": 0.02
+}

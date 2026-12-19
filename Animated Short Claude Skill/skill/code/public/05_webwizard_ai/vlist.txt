@@ -1,0 +1,4 @@
+file 'hook.wav'
+file 'rival.wav'
+file 'mech.wav'
+file 'payoff.wav'

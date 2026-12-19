@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "max_flow_clips_per_reel": 5,
+  "weights": {
+    "concept_fit": 0.30,
+    "quality_ceiling": 0.16,
+    "character_consistency": 0.14,
+    "browser_availability": 0.12,
+    "latency": 0.08,
+    "route_health": 0.10,
+    "past_performance": 0.05,
+    "originality_safety": 0.05
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "version": 2,
+  "routes": [
+    {
+      "id": "R1",
+      "name": "code_motion",
+      "adapter": "ww_v3",
+      "label": "Code-Driven Kinetic Motion Graphics (render_v3)",
+      "entrypoint": "reel.py daily --client web-wizard --renderer ww_v3",
+      "best_for": [
+        "explainers, stats, product demos, UI cards, kinetic type, charts, counters"
+      ],
+      "weaknesses": [
+        "weakest for human emotion and photoreal storytelling"
+      ],
+      "quality_ceiling": 8,
+      "asset_quality_bar": "quarantined_until_sheet_approved",
+      "browser_session_required": false,
+      "cooldown_sec": 0,
+      "latency": "fast",
+      "character_consistency": 5,
+      "last_qc_pass_rate": 1.0,
+      "check": {
+        "type": "files_and_bins",
+        "required_files": [
+          "render_v3.py",
+          "reelmachine/renderers.py"
+        ],
+        "required_bins": ["ffmpeg", "ffprobe"],
+        "required_modules": ["PIL", "numpy"]
+      }
+    },
+    {
+      "id": "R2",
+      "name": "toon_2d",
+      "adapter": "puppet",
+      "label": "2D Puppet Rig & Parallax Engine (render_puppet)",
+      "entrypoint": "render_puppet.py",
+      "best_for": [
+        "two-character shop dialogues, ref_2 bar animated UI + lip-sync"
+      ],
+      "weaknesses": [
+        "requires bespoke cast & location workorder in run/assets/"
+      ],
+      "quality_ceiling": 9,
+      "browser_session_required": false,
+      "cooldown_sec": 0,
+      "latency": "medium",
+      "character_consistency": 9,
+      "last_qc_pass_rate": 0.95,
+      "check": {
+        "type": "files_and_bins",
+        "required_files": [
+          "render_puppet.py"
+        ],
+        "required_bins": ["ffmpeg"],
+        "required_modules": ["PIL", "numpy"]
+      }
+    },
+    {
+      "id": "R3",
+      "name": "town_3d",
+      "adapter": "town",
+      "label": "In This Town 3D Dialogue Engine (town.py)",
+      "entrypoint": "town.py",
+      "best_for": [
+        "two-character 3D dialogue scenes"
+      ],
+      "weaknesses": [
+        "limited to stylized town environments"
+      ],
+      "quality_ceiling": 8,
+      "asset_quality_bar": "quarantined_until_sheet_approved",
+      "browser_session_required": false,
+      "cooldown_sec": 0,
+      "latency": "medium",
+      "character_consistency": 9,
+      "last_qc_pass_rate": 0.9,
+      "check": {
+        "type": "cli_doctor",
+        "cmd": ["python3", "town.py", "doctor"]
+      }
+    },
+    {
+      "id": "R4",
+      "name": "boris_3d",
+      "adapter": "boris",
+      "label": "Boris 3D + Sculta Story Engine (boris.py)",
+      "entrypoint": "boris.py",
+      "best_for": [
+        "3D story reels without Blender"
+      ],
+      "weaknesses": [
+        "longer render time than 2D motion"
+      ],
+      "quality_ceiling": 9,
+      "asset_quality_bar": "quarantined_until_sheet_approved",
+      "browser_session_required": false,
+      "cooldown_sec": 0,
+      "latency": "medium",
+      "character_consistency": 9,
+      "last_qc_pass_rate": 0.95,
+      "check": {
+        "type": "cli_doctor",
+        "cmd": ["python3", "boris.py", "doctor"]
+      }
+    },
+    {
+      "id": "R5",
+      "name": "astra_3d",
+      "adapter": "astra",
+      "label": "Astra 6.3 3D Montage & Product Edits (astra.py)",
+      "entrypoint": "astra.py",
+      "best_for": [
+        "3D montage and product-style edits"
+      ],
+      "weaknesses": [
+        "not suited for long dialogue"
+      ],
+      "quality_ceiling": 9,
+      "asset_quality_bar": "quarantined_until_sheet_approved",
+      "browser_session_required": false,
+      "cooldown_sec": 0,
+      "latency": "medium",
+      "character_consistency": 7,
+      "last_qc_pass_rate": 0.95,
+      "check": {
+        "type": "cli_doctor",
+        "cmd": ["python3", "astra.py", "doctor"]
+      }
+    },
+    {
+      "id": "R7",
+      "name": "flow_agent",
+      "adapter": "flow",
+      "label": "Google Flow Agent Mode + Character Assets + Watermark Remover",
+      "entrypoint": "reel.py daily --client web-wizard --renderer flow",
+      "best_for": [
+        "talking characters, photoreal/cinematic human acting, brand/product hero shots"
+      ],
+      "weaknesses": [
+        "requires active Chrome CDP session and Flow credits; slower than code_motion"
+      ],
+      "quality_ceiling": 9,
+      "browser_session_required": true,
+      "cooldown_sec": 300,
+      "latency": "slow",
+      "character_consistency": 9,
+      "last_qc_pass_rate": 0.9,
+      "check": {
+        "type": "cli_doctor",
+        "cmd": ["python3", "-m", "reelmachine.flow_pool"]
+      }
+    },
+    {
+      "id": "R8",
+      "name": "manual_import",
+      "adapter": "manual",
+      "label": "Manual Clip Import & Auto-Conform (inbox/manual/)",
+      "entrypoint": "inbox/manual/",
+      "best_for": [
+        "hand-made clips auto-conformed (9:16, fps, loudness) and slotted into the plan"
+      ],
+      "weaknesses": [
+        "requires manual clip drop in inbox/manual/"
+      ],
+      "quality_ceiling": 10,
+      "browser_session_required": false,
+      "cooldown_sec": 0,
+      "latency": "fast",
+      "character_consistency": 10,
+      "last_qc_pass_rate": 1.0,
+      "check": {
+        "type": "files_and_bins",
+        "required_files": [
+          "reelmachine/quality.py"
+        ],
+        "required_bins": ["ffmpeg", "ffprobe"],
+        "required_modules": ["PIL", "numpy"]
+      }
+    },
+    {
+      "id": "R9",
+      "name": "screen_talk",
+      "adapter": "yt_shorts",
+      "label": "Screen Recording, YouTube Shorts Clip & Founder Talks",
+      "entrypoint": "yt.py shorts",
+      "best_for": [
+        "tutorials, founder talks, screen recordings + captions"
+      ],
+      "weaknesses": [
+        "requires screen recording or source talk clip"
+      ],
+      "quality_ceiling": 8,
+      "asset_quality_bar": "quarantined_until_sheet_approved",
+      "browser_session_required": false,
+      "cooldown_sec": 0,
+      "latency": "fast",
+      "character_consistency": 9,
+      "last_qc_pass_rate": 0.95,
+      "check": {
+        "type": "cli_doctor",
+        "cmd": ["python3", "yt.py", "doctor"]
+      }
+    },
+    {
+      "id": "R10",
+      "name": "cpp_3d",
+      "adapter": "cpp_3d",
+      "label": "C++20 3D Rasterizer Reels (cpp-3d-styles + ElevenLabs Web only)",
+      "entrypoint": "cpp3d.py render-steamed",
+      "best_for": [
+        "custom scene-by-scene 3D animated stories, character comedy, and stylized 3D reels"
+      ],
+      "weaknesses": [
+        "requires clang++ C++20 compile and active eleven_web.py browser session"
+      ],
+      "quality_ceiling": 10,
+      "asset_quality_bar": "quarantined_until_sheet_approved",
+      "browser_session_required": true,
+      "cooldown_sec": 30,
+      "latency": "medium",
+      "character_consistency": 10,
+      "last_qc_pass_rate": 1.0,
+      "check": {
+        "type": "cli_doctor",
+        "cmd": ["python3", "cpp3d.py", "doctor"]
+      }
+    }
+  ]
+}

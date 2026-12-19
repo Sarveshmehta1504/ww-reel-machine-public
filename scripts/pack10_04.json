@@ -1,0 +1,12 @@
+{
+  "theme": "emerald_lux",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "title": "How One Story Shift Turned 300 Into 1,200",
+  "caption": "Same product, 4x higher price. Customers don't buy commodities — they buy perceived status and trust. Comment BRAND.",
+  "beats": [
+    {"tag": "BRAND IDENTITY", "vo": "Two local brands sell the exact same quality product. One struggles at three hundred; the other sells out at twelve hundred.", "vis": "hero", "data": {"kicker": "PERCEPTION GAME", "serif": "Same Product.", "sans": "4X HIGHER PRICE.", "sub": "Why do buyers happily pay more?"}},
+    {"tag": "THE SECRET", "vo": "Luxury brands never compete on discounts. They build a visual standard, a story, and an unboxing experience worth sharing.", "vis": "stat", "data": {"kicker": "BRAND EQUITY", "value": "STANDARD", "sub": "Design signals your price tier in 0.5 seconds."}},
+    {"tag": "3 UPGRADES", "vo": "Upgrade your typography, tell the founder craft story, and make your digital storefront feel unmistakable.", "vis": "list", "data": {"title": "Premium Playbook", "items": ["Editorial visual identity", "Craft-led storytelling", "Cohesive web + packaging"]}},
+    {"tag": "ELEVATE NOW", "vo": "Stop competing on price. Comment Brand to see how we reposition growing businesses.", "vis": "cta", "keyword": "BRAND", "data": {"kicker": "COMMAND PREMIUM", "keyword": "BRAND", "sub": "Comment BRAND for the positioning guide."}}
+  ]
+}

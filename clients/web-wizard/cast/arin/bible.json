@@ -1,0 +1,23 @@
+{
+  "name": "Arin",
+  "handle": "@Arin",
+  "language": "en",
+  "personality": "Quiet, observant 16-year-old survivor with sudden explosive combat reflexes",
+  "portrait_prompt": "Stylized 3D animated portrait of Arin, 16-year-old boy, messy dark-navy hair, amber-hazel eyes, charcoal 409 jumpsuit, Arcane Spider-Verse 3D cel-shaded style",
+  "full_body_prompt": "Full-body 3D character sheet of Arin, 16-year-old boy with messy dark-navy hair and one loose front curl, wearing a worn charcoal-grey tactical jumpsuit with 409 stenciled on chest and dark combat boots, standing head-to-toe on neutral dark floor, Arcane Spider-Verse 3D cel-shaded style",
+  "prompt_anchor": "Stylized 3D animated portrait of Arin, 16-year-old boy, messy dark-navy hair, amber-hazel eyes, charcoal 409 jumpsuit, Arcane Spider-Verse 3D cel-shaded style",
+  "portrait_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/arin/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/arin/full_body.png",
+  "flow_character_id": "181eb198-14ea-4fe7-9845-14d007f99354",
+  "flow_character_url": "https://flow.google.com/project/1779b921-bcf9-4b8c-9703-2c27860ec5c5/character/181eb198-14ea-4fe7-9845-14d007f99354",
+  "voice": {
+    "saved_name": "Arin",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "en",
+    "sample_dialogue": "The clock says one day. My body remembers a hundred years."
+  },
+  "locked": false
+}

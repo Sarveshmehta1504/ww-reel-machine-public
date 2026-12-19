@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Plays With His Mind v3</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+  @font-face { font-family: "Archivo Local"; src: url("assets/ArchivoBlack-Regular.ttf"); }
+  @font-face { font-family: "Libertine Local"; src: url("assets/LinLibertine_RI_G.ttf"); }
+  @font-face { font-family: "Mono Local"; src: url("assets/DejaVuSansMono.ttf"); }
+  body { margin: 0; background: #0a0a0a; }
+  #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #0a0a0a; }
+  .scene { position: absolute; inset: 0; overflow: hidden; }
+  .fill { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  .layer { position: absolute; inset: 0; }
+  canvas { display: block; }
+  .vig { position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse 78% 62% at 50% 45%, rgba(0,0,0,0) 32%, rgba(0,0,0,0.32) 68%, rgba(0,0,0,0.8) 100%); }
+  .halftone { position: absolute; inset: 0; opacity: 0.3; mix-blend-mode: multiply;
+    background-image: radial-gradient(circle, rgba(0,0,0,0.55) 1.1px, rgba(0,0,0,0) 1.8px); background-size: 7px 7px; }
+
+  /* typography system */
+  .serif { font-family: "Libertine Local", serif; font-style: normal; }
+  .hero { font-family: "Archivo Local", sans-serif; text-transform: uppercase; letter-spacing: -0.035em; line-height: 0.86; }
+  .mono { font-family: "Mono Local", monospace; text-transform: uppercase; letter-spacing: 0.14em; }
+  .line { position: absolute; left: 0; right: 0; text-align: center; white-space: nowrap; }
+  .m { display: inline-block; overflow: hidden; vertical-align: top; padding: 0.06em 0.12em 0.1em 0.02em; margin: -0.06em -0.06em -0.1em 0; }
+  .m > i { display: inline-block; font-style: normal; }
+  .ink { color: #1b1b1b; }
+  .ink2 { color: #3a3a3a; }
+  .chalk { color: #ebe9e3; }
+  .chalk2 { color: #b9b6b0; }
+
+  /* HUD */
+  #hud { position: absolute; inset: 0; color: #2a2a2a; }
+  #hud .tl { position: absolute; left: 64px; top: 72px; }
+  #hud .tl b { font-family: "Archivo Local", sans-serif; font-size: 34px; font-weight: normal; display: block; letter-spacing: -0.02em; }
+  #hud .tl span { font-size: 19px; display: block; margin-top: 8px; }
+  #hud .tr { position: absolute; right: 64px; top: 78px; font-size: 19px; text-align: right; }
+  #hud .bl { position: absolute; left: 64px; bottom: 76px; font-size: 19px; height: 24px; width: 600px; }
+  #hud .bl span { position: absolute; left: 0; top: 0; opacity: 0; }
+  #hud .br { position: absolute; right: 64px; bottom: 76px; font-size: 19px; }
+  #crops { position: absolute; inset: 0; }
+  #crops path { fill: none; stroke: currentColor; stroke-width: 2.5; }
+
+  /* scene 1 */
+  #w1 { transform-origin: 540px 980px; }
+  #card { position: absolute; left: 290px; top: 620px; width: 500px; height: 680px; filter: drop-shadow(10px 28px 26px rgba(0,0,0,0.45)); }
+  .half { position: absolute; top: -60px; width: 310px; height: 800px; overflow: hidden; }
+  #hl { left: -60px; } #hr { left: 250px; }
+  .half canvas { position: absolute; top: 60px; width: 500px; height: 680px;
+    clip-path: polygon(11% 0, 89% 0, 100% 8%, 100% 92%, 89% 100%, 11% 100%, 0 92%, 0 8%); }
+  #hl canvas { left: 60px; } #hr canvas { left: -250px; }
+  .half svg { position: absolute; top: 48px; width: 524px; height: 704px; overflow: visible; }
+  #hl svg { left: 48px; } #hr svg { left: -262px; }
+  .half polygon { fill: none; stroke: rgba(50,50,50,0.6); stroke-width: 2.5; }
+  .tape { position: absolute; width: 170px; height: 50px; background: rgba(236,231,218,0.72);
+    clip-path: polygon(2% 8%, 8% 0, 16% 10%, 26% 2%, 38% 9%, 52% 1%, 64% 8%, 78% 0, 90% 9%, 98% 3%, 100% 92%, 92% 100%, 80% 91%, 66% 99%, 52% 90%, 38% 100%, 24% 92%, 12% 100%, 0 94%); }
+  #tape1 { left: 30px; top: 40px; transform: rotate(-32deg); }
+  #tape2 { left: 150px; top: 40px; transform: rotate(32deg); }
+  #lines1 { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+  #lines1 line { stroke: rgba(25,25,25,0.8); stroke-width: 2; }
+  #callouts line, #callouts polyline { stroke: #262626; stroke-width: 2; fill: none; }
+  #callouts circle { fill: #f2f0eb; stroke: #1e1e1e; stroke-width: 2.5; }
+  .cl { position: absolute; font-size: 19px; color: #232323; line-height: 1.45; white-space: nowrap; }
+  .cl em { font-family: "Libertine Local", serif; font-style: normal; text-transform: none; letter-spacing: 0; font-size: 30px; color: #3a3a3a; display: block; }
+  #b1 { position: absolute; left: 300px; top: 800px; width: 480px; height: 373px; }
+  #c1a { top: 380px; font-size: 74px; }
+  #c1b { top: 380px; font-size: 74px; }
+  #feet { top: 1290px; font-size: 250px; }
+  #c1c { top: 372px; font-size: 70px; }
+  #mind { top: 440px; font-size: 262px; }
+
+  /* scene 2 */
+  #w2 { transform-origin: 540px 1000px; }
+  #eyeLine { position: absolute; left: -660px; top: 999px; width: 2400px; height: 2.5px; background: rgba(35,35,35,0.6); transform-origin: 1200px 1.25px; }
+  #rings { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+  #rings circle { fill: none; stroke: rgba(30,30,30,0.55); stroke-width: 2; }
+  #rings line { stroke: rgba(30,30,30,0.7); stroke-width: 2.5; }
+  #eyeShadow { position: absolute; left: 250px; top: 1150px; width: 620px; height: 200px; border-radius: 50%;
+    background: radial-gradient(ellipse, rgba(0,0,0,0.5), rgba(0,0,0,0) 65%); }
+  #eye { position: absolute; left: 280px; top: 740px; width: 520px; height: 520px; }
+  #ball { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; }
+  #ball > canvas { position: absolute; left: 0; top: 0; width: 520px; height: 520px; }
+  #iris { position: absolute; left: 150px; top: 150px; width: 220px; height: 220px; }
+  #irisC { width: 220px; height: 220px; }
+  #pupil { position: absolute; left: 70px; top: 70px; width: 80px; height: 80px; border-radius: 50%;
+    background: radial-gradient(circle, #040404 58%, rgba(4,4,4,0.85) 66%, rgba(4,4,4,0) 74%); }
+  #c2a { top: 300px; font-size: 70px; }
+  #quick { top: 372px; font-size: 208px; height: 200px; }
+  #quick .g { position: absolute; left: 0; right: 0; top: 0; text-align: center; }
+  #c2b { top: 300px; font-size: 70px; }
+  #vision { top: 372px; font-size: 216px; }
+  #fig2 { position: absolute; left: 0; right: 0; top: 1395px; text-align: center; font-size: 19px; color: #2b2b2b; }
+
+  /* scene 3 */
+  #w3, #w3b, #pitchLayer { transform-origin: 540px 960px; }
+  #pitch3 { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+  #pitch3 .box { fill: none; stroke: rgba(160,158,152,0.42); stroke-width: 3.5; }
+  #pitch3 .half-line { stroke: rgba(180,178,172,0.62); stroke-width: 3.5; }
+  #pitch3 .pass { stroke: rgba(236,234,228,0.85); stroke-width: 3; fill: none; stroke-linecap: round; }
+  #pitch3 .mate { fill: #dcd9d3; }
+  #pitch3 .opp { fill: #121212; stroke: #8f8c86; stroke-width: 3; }
+  #pitch3 .pshadow { fill: rgba(0,0,0,0.55); }
+  #pitch3 .ping { fill: none; stroke: rgba(236,234,228,0.9); stroke-width: 2.5; }
+  #disc { position: absolute; left: 395px; top: 815px; width: 290px; height: 290px; border-radius: 50%;
+    background: radial-gradient(circle at 42% 36%, #dedcd7 0%, #c6c3bd 55%, #a7a39d 88%, #8f8b85 100%);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.7), inset 0 -8px 18px rgba(0,0,0,0.25), inset 0 6px 10px rgba(255,255,255,0.35); }
+  #b3 { position: absolute; left: 455px; top: 893px; width: 170px; height: 132px; }
+  #coneWrap { position: absolute; left: 340px; top: -340px; width: 400px; height: 1300px; transform-origin: 200px 1300px; }
+  #coneBody { position: absolute; inset: 0; transform-origin: 200px 1300px; }
+  #coneC { position: absolute; left: 0; top: 0; width: 400px; height: 1300px; mix-blend-mode: screen; }
+  .mote { position: absolute; border-radius: 50%; background: #fff; }
+  #c3a { top: 1440px; font-size: 64px; }
+  #intel { top: 1512px; font-size: 118px; }
+  #c3b { top: 1440px; font-size: 64px; }
+  #control { top: 1512px; font-size: 210px; }
+  #c3c { top: 128px; font-size: 60px; }
+  #space { top: 192px; font-size: 200px; }
+  #c3d { top: 150px; font-size: 64px; }
+  #field { top: 216px; font-size: 262px; }
+  #blackIn { position: absolute; inset: 0; background: #000; }
+
+  /* global texture layers */
+  #leak { position: absolute; left: -300px; top: -420px; width: 1500px; height: 1300px; border-radius: 50%; mix-blend-mode: soft-light;
+    background: radial-gradient(circle, rgba(255,248,235,0.75), rgba(255,248,235,0) 65%); }
+  .dust { position: absolute; border-radius: 50%; }
+  #dustA .dust { background: rgba(20,20,20,0.55); }
+  #dustB .dust { background: rgba(255,255,255,0.55); }
+  #grain canvas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; mix-blend-mode: overlay; opacity: 0; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="14">
+  <audio id="vo" src="assets/vo.m4a" data-start="0" data-duration="14" data-track-index="0"></audio>
+
+  <!-- ============ SCENE 1 - the player / the mind ============ -->
+  <section id="s1" class="scene clip" data-start="0" data-duration="4.75" data-track-index="1">
+    <canvas id="paper1" class="fill"></canvas>
+    <div id="w1" class="layer">
+      <svg id="lines1" viewBox="0 0 1080 1920">
+        <line id="la" x1="540" y1="985" x2="540" y2="620" />
+        <line id="lb" x1="540" y1="985" x2="540" y2="1300" />
+        <line id="lc" x1="540" y1="985" x2="540" y2="620" />
+        <line id="ld" x1="540" y1="985" x2="540" y2="1300" />
+        <line id="le" x1="540" y1="985" x2="540" y2="985" />
+      </svg>
+      <canvas id="b1" width="1350" height="1050"></canvas>
+      <svg id="callouts" class="fill" viewBox="0 0 1080 1920">
+        <polyline id="co1" points="405,925 300,1110 230,1110" />
+        <polyline id="co2" points="590,850 700,760 850,760" />
+        <polyline id="co3" points="735,975 800,1150 865,1150" />
+        <circle id="cd1" cx="405" cy="925" r="7" />
+        <circle id="cd2" cx="590" cy="850" r="7" />
+        <circle id="cd3" cx="735" cy="975" r="7" />
+      </svg>
+      <div id="k1" class="cl mono" style="left:210px;top:1122px">A · Frontal<em>decisions</em></div>
+      <div id="k2" class="cl mono" style="left:700px;top:700px">B · Parietal<em>space</em></div>
+      <div id="k3" class="cl mono" style="left:720px;top:1162px">C · Occipital<em>vision</em></div>
+      <div id="card">
+        <div class="half" id="hl"><canvas id="pl1" width="500" height="680"></canvas>
+          <svg viewBox="0 0 524 704"><polygon points="58,1 466,1 523,57 523,647 466,703 58,703 1,647 1,57" /></svg>
+          <div class="tape" id="tape1"></div></div>
+        <div class="half" id="hr"><canvas id="pl2" width="500" height="680"></canvas>
+          <svg viewBox="0 0 524 704"><polygon points="58,1 466,1 523,57 523,647 466,703 58,703 1,647 1,57" /></svg>
+          <div class="tape" id="tape2"></div></div>
+      </div>
+      <div id="c1a" class="line serif ink2" data-words="a true footballer"></div>
+      <div id="c1b" class="line serif ink2" data-words="doesn't just play with his"></div>
+      <div id="feet" class="line hero ink" data-words="feet"></div>
+      <div id="c1c" class="line serif ink2" data-words="he plays with his"></div>
+      <div id="mind" class="line hero ink" data-words="mind"></div>
+    </div>
+    <div class="halftone"></div>
+    <div class="vig"></div>
+  </section>
+
+  <!-- ============ SCENE 2 - perception ============ -->
+  <section id="s2" class="scene clip" data-start="4.75" data-duration="2" data-track-index="2">
+    <canvas id="paper2" class="fill"></canvas>
+    <div id="w2" class="layer">
+      <div id="eyeLine"></div>
+      <svg id="rings" viewBox="0 0 1080 1920">
+        <circle id="r1" cx="540" cy="1000" r="330" /><circle id="r2" cx="540" cy="1000" r="400" /><circle id="r3" cx="540" cy="1000" r="480" />
+        <g id="ticks"></g>
+      </svg>
+      <div id="eyeShadow"></div>
+      <div id="eye">
+        <div id="ball">
+          <canvas id="sclera" width="520" height="520"></canvas>
+          <div id="iris"><canvas id="irisC" width="440" height="440"></canvas><div id="pupil"></div></div>
+          <canvas id="gloss" width="520" height="520"></canvas>
+        </div>
+      </div>
+      <div id="c2a" class="line serif ink2" data-words="he thinks"></div>
+      <div id="quick" class="line hero ink"><div class="g" id="qg3">quickly</div><div class="g" id="qg2">quickly</div><div class="g" id="qg1">quickly</div><div class="g" id="q0">quickly</div></div>
+      <div id="c2b" class="line serif ink2" data-words="has"></div>
+      <div id="vision" class="line hero ink" data-chars="vision"></div>
+      <div id="fig2" class="mono">Scan radius 360° &nbsp;·&nbsp; 0.21 s</div>
+    </div>
+    <div class="halftone"></div>
+    <div class="vig"></div>
+  </section>
+
+  <!-- ============ SCENE 3 - field control ============ -->
+  <section id="s3" class="scene clip" data-start="6.75" data-duration="7.25" data-track-index="3">
+    <canvas id="dark" class="fill"></canvas>
+    <div id="w3" class="layer">
+      <div id="pitchLayer" class="layer">
+        <svg id="pitch3" viewBox="0 0 1080 1920">
+          <line class="half-line" x1="-3000" y1="960" x2="4080" y2="960" />
+          <g id="boxes">
+            <rect class="box" x="250" y="-40" width="580" height="290" />
+            <rect class="box" x="395" y="-40" width="290" height="130" />
+            <path class="box" d="M 440 250 A 110 110 0 0 0 640 250" />
+            <rect class="box" x="250" y="1670" width="580" height="290" />
+            <rect class="box" x="395" y="1830" width="290" height="130" />
+            <path class="box" d="M 440 1670 A 110 110 0 0 1 640 1670" />
+            <circle class="box" cx="540" cy="960" r="240" />
+            <circle class="box" cx="540" cy="175" r="4" style="fill:rgba(160,158,152,0.6)" />
+            <circle class="box" cx="540" cy="1745" r="4" style="fill:rgba(160,158,152,0.6)" />
+          </g>
+          <g id="passes"></g>
+          <g id="players"></g>
+          <line id="through" class="pass" x1="540" y1="960" x2="540" y2="60" />
+          <circle id="goalPing" class="ping" cx="540" cy="40" r="40" />
+        </svg>
+      </div>
+      <div id="disc"></div>
+    </div>
+    <div id="coneWrap"><div id="coneBody"><canvas id="coneC" width="400" height="1300"></canvas><div id="motes"></div></div></div>
+    <div id="c3c" class="line serif ink2" data-words="not only his"></div>
+    <div id="space" class="line hero ink" data-words="space"></div>
+    <div id="w3b" class="layer"><canvas id="b3" width="1350" height="1050"></canvas></div>
+    <div id="c3a" class="line serif chalk2" data-words="and uses his"></div>
+    <div id="intel" class="line hero chalk" data-chars="intelligence"></div>
+    <div id="c3b" class="line serif chalk2" data-words="to"></div>
+    <div id="control" class="line hero chalk" data-words="control"></div>
+    <div id="c3d" class="line serif chalk2" data-words="but the entire"></div>
+    <div id="field" class="line hero chalk" data-chars="field"></div>
+    <div class="vig" style="opacity:0.85"></div>
+    <div id="blackIn"></div>
+  </section>
+
+  <!-- ============ global layers ============ -->
+  <div id="leak"></div>
+  <div id="dustA" class="layer"></div>
+  <div id="dustB" class="layer"></div>
+  <div id="hud" class="mono">
+    <svg id="crops" viewBox="0 0 1080 1920"><path d="M40 90 V40 H90 M990 40 H1040 V90 M1040 1830 V1880 H990 M90 1880 H40 V1830" /></svg>
+    <div class="tl"><b>Nº 08</b><span>Football Intelligence</span></div>
+    <div class="tr"><div id="tc">TC 00:00:00:00</div><div style="margin-top:8px">Series / Mind</div></div>
+    <div class="bl"><span id="f1">Fig. 01 - The Player</span><span id="f2">Fig. 01b - The Mind</span><span id="f3">Fig. 02 - Perception</span><span id="f4">Fig. 03 - Field Control</span></div>
+    <div class="br">1080 × 1920 · 30p</div>
+  </div>
+  <div id="grain" class="fill"><canvas id="g0" width="540" height="960"></canvas><canvas id="g1" width="540" height="960"></canvas><canvas id="g2" width="540" height="960"></canvas><canvas id="g3" width="540" height="960"></canvas></div>
+</div>
+
+<script>
+/* =================== procedural toolkit (seeded, deterministic) =================== */
+function rng(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function hash(x, y, s) { let h = Math.imul(x, 374761393) + Math.imul(y, 668265263) + Math.imul(s, 982451653); h = Math.imul(h ^ h >>> 13, 1274126177); return ((h ^ h >>> 16) >>> 0) / 4294967296; }
+function vnoise(x, y, s) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi;
+  const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  const a = hash(xi, yi, s), b = hash(xi + 1, yi, s), c = hash(xi, yi + 1, s), d = hash(xi + 1, yi + 1, s);
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+}
+function fbm(x, y, s, oct) { let v = 0, a = 0.5, f = 1, n = 0; for (let i = 0; i < oct; i++) { v += a * vnoise(x * f, y * f, s + i); n += a; a *= 0.5; f *= 2; } return v / n; }
+const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
+const sstep = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+const $ = id => document.getElementById(id);
+function segDist(px, py, ax, ay, bx, by) { const dx = bx - ax, dy = by - ay; const t = clamp(((px - ax) * dx + (py - ay) * dy) / (dx * dx + dy * dy), 0, 1); return Math.hypot(px - ax - dx * t, py - ay - dy * t); }
+function boxBlur(src, W, H, r) {
+  const tmp = new Float32Array(W * H), out = new Float32Array(W * H), n = 2 * r + 1;
+  for (let y = 0; y < H; y++) { let s = 0; for (let x = -r; x <= r; x++) s += src[y * W + clamp(x, 0, W - 1)];
+    for (let x = 0; x < W; x++) { tmp[y * W + x] = s / n; s += src[y * W + clamp(x + r + 1, 0, W - 1)] - src[y * W + clamp(x - r, 0, W - 1)]; } }
+  for (let x = 0; x < W; x++) { let s = 0; for (let y = -r; y <= r; y++) s += tmp[clamp(y, 0, H - 1) * W + x];
+    for (let y = 0; y < H; y++) { out[y * W + x] = s / n; s += tmp[clamp(y + r + 1, 0, H - 1) * W + x] - tmp[clamp(y - r, 0, H - 1) * W + x]; } }
+  return out;
+}
+
+/* =================== textures =================== */
+function texture(cv, base, cloud, grain, seed, fibers) {
+  cv.width = 540; cv.height = 960; const ctx = cv.getContext("2d"); const img = ctx.createImageData(540, 960); const d = img.data;
+  for (let y = 0; y < 960; y++) for (let x = 0; x < 540; x++) {
+    let c = (fbm(x * 0.005, y * 0.005, seed, 5) - 0.5) * cloud + (hash(x, y, seed + 9) - 0.5) * grain + (fbm(x * 0.08, y * 0.08, seed + 3, 2) - 0.5) * grain * 0.7;
+    if (fibers) c += (fbm(x * 0.9, y * 0.04, seed + 5, 2) - 0.5) * fibers;
+    const v = clamp(base + c, 0, 255), i = (y * 540 + x) * 4; d[i] = v; d[i + 1] = v * 0.992; d[i + 2] = v * 0.975; d[i + 3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
+}
+texture($("paper1"), 216, 64, 14, 11, 10);
+texture($("paper2"), 212, 58, 14, 23, 10);
+texture($("dark"), 19, 20, 12, 37, 6);
+for (let k = 0; k < 4; k++) {
+  const ctx = $("g" + k).getContext("2d"), img = ctx.createImageData(540, 960), d = img.data;
+  for (let i = 0; i < 540 * 960; i++) { const v = hash(i, k, 77) * 255; d[i * 4] = d[i * 4 + 1] = d[i * 4 + 2] = v; d[i * 4 + 3] = 255; }
+  ctx.putImageData(img, 0, 0);
+  const R = rng(300 + k); ctx.strokeStyle = "rgba(255,255,255,0.5)"; ctx.lineWidth = 1;
+  if (k % 2 === 0) { const x = R() * 540; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x + (R() - 0.5) * 20, 960); ctx.stroke(); }
+}
+
+/* =================== brain: SDF silhouette, 2-scale gyri, fissures, AO, spec, halftone shadows =================== */
+function makeBrain() {
+  const S = 1.5, W = 1350, H = 1050, N = W * H;
+  const hgt = new Float32Array(N), alpha = new Float32Array(N), fold = new Float32Array(N), reg = new Uint8Array(N);
+  const ell = (x, y, cx, cy, rx, ry) => ((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2;
+  for (let py = 0; py < H; py++) for (let px = 0; px < W; px++) {
+    const x = px / S, y = py / S, i = py * W + px;
+    const wob = (fbm(x * 0.012, y * 0.012, 5, 3) - 0.5) * 0.14;
+    const cer = Math.min(ell(x, y, 430, 285, 385, 235), ell(x, y, 480, 405, 250, 118), ell(x, y, 735, 300, 110, 150)) + wob;
+    if (cer < 1.05) {
+      const dome = Math.sqrt(Math.max(0, 1 - cer));
+      const qx = x * 0.0062, qy = y * 0.0062;
+      const wx = fbm(qx, qy, 101, 3) * 3.0, wy = fbm(qx + 5.2, qy + 1.3, 202, 3) * 3.0;
+      const n1 = fbm(qx * 1.3 + wx, qy * 1.3 + wy, 303, 2);
+      const g1 = sstep(0.1, 0.62, 1 - Math.abs(2 * ((n1 * 7) % 1) - 1));
+      const n2 = fbm(x * 0.017 + wx * 0.6, y * 0.017 + wy * 0.6, 404, 2);
+      const g2 = sstep(0.05, 0.45, 1 - Math.abs(2 * ((n2 * 8) % 1) - 1));
+      let f = g1 * (0.72 + 0.28 * g2);
+      let groove = 1;
+      if (x > 270 && x < 710) groove *= sstep(3, 18, Math.abs(y - (412 - 0.34 * (x - 300))));
+      groove *= sstep(2, 13, segDist(x, y, 565, 55, 470, 335));
+      groove *= sstep(2, 11, segDist(x, y, 760, 110, 715, 250));
+      f *= groove;
+      hgt[i] = dome * 55 + f * 16 - (1 - groove) * 8; fold[i] = f; alpha[i] = clamp((1 - cer) * 45, 0, 1); reg[i] = 1; continue;
+    }
+    const eC = ell(x, y, 640, 488, 150, 88) + wob * 0.5;
+    if (eC < 1.05) {
+      const f = sstep(0.15, 0.85, 0.5 + 0.5 * Math.sin(y * 0.62 + x * 0.14 + fbm(x * 0.02, y * 0.02, 9, 3) * 9));
+      hgt[i] = Math.sqrt(Math.max(0, 1 - eC)) * 45 + f * 6; fold[i] = f; alpha[i] = clamp((1 - eC) * 45, 0, 1); reg[i] = 2; continue;
+    }
+    const t = clamp(((x - 545) * -40 + (y - 470) * 185) / (40 * 40 + 185 * 185), 0, 1);
+    const ds = Math.hypot(x - 545 + 40 * t, y - 470 - 185 * t) / (34 - 8 * t);
+    if (ds < 1.05) { hgt[i] = Math.sqrt(Math.max(0, 1 - ds * ds)) * 30 + (fbm(x * 0.05, y * 0.2, 12, 2) - 0.5) * 3; fold[i] = 0.9; alpha[i] = clamp((1 - ds) * 18, 0, 1); reg[i] = 3; }
+  }
+  const hb = boxBlur(hgt, W, H, 11);
+  const cv = document.createElement("canvas"); cv.width = W; cv.height = H; const ctx = cv.getContext("2d"); const img = ctx.createImageData(W, H), d = img.data;
+  let L = [-0.45, -0.65, 0.62]; const ln = Math.hypot(...L); L = L.map(v => v / ln);
+  let Hv = [L[0], L[1], L[2] + 1]; const hn = Math.hypot(...Hv); Hv = Hv.map(v => v / hn);
+  for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+    const i = y * W + x; if (!alpha[i]) continue;
+    const dx = (hgt[i + 1] - hgt[i - 1]) * 0.5 / 1.5, dy = (hgt[i + W] - hgt[i - W]) * 0.5 / 1.5, nl = Math.hypot(dx, dy, 1);
+    const nx = -dx / nl, ny = -dy / nl, nz = 1 / nl;
+    const dif = Math.max(0, nx * L[0] + ny * L[1] + nz * L[2]);
+    const spec = Math.pow(Math.max(0, nx * Hv[0] + ny * Hv[1] + nz * Hv[2]), 38) * 0.45 * (0.3 + 0.7 * fold[i]);
+    const ao = clamp(1 - (hb[i] - hgt[i]) * 0.055, 0.28, 1);
+    let v = 22 + 205 * dif * ao * (0.5 + 0.5 * fold[i]) + 255 * spec;
+    if (reg[i] === 3) v *= 0.86;
+    const dark = 1 - v / 255;
+    if (dark > 0.42) { const u = (x + y) / 6, w = (x - y) / 6; const fu = u - Math.floor(u) - 0.5, fw = w - Math.floor(w) - 0.5;
+      if (Math.hypot(fu, fw) < (dark - 0.42) * 1.1) v *= 0.62; }
+    v = clamp(v, 0, 255); const o = i * 4; d[o] = v; d[o + 1] = v * 0.978; d[o + 2] = v * 0.95; d[o + 3] = alpha[i] * 255;
+  }
+  ctx.putImageData(img, 0, 0);
+  return cv;
+}
+const brain = makeBrain();
+function paintBrain(id, sh) {
+  const ctx = $(id).getContext("2d");
+  ctx.save(); ctx.shadowColor = "rgba(0,0,0," + sh + ")"; ctx.shadowBlur = 50; ctx.shadowOffsetX = 26; ctx.shadowOffsetY = 48;
+  ctx.drawImage(brain, 60, 45, 1230, 957); ctx.restore();
+}
+paintBrain("b1", 0.5); paintBrain("b3", 0.6);
+
+/* =================== eye: sclera veins, iris crypts/collarette/furrows, cornea window reflection =================== */
+(function () {
+  const S = 520, sc = $("sclera").getContext("2d");
+  let g = sc.createRadialGradient(205, 185, 20, 260, 260, 262);
+  g.addColorStop(0, "#fbfaf6"); g.addColorStop(0.5, "#e6e2db"); g.addColorStop(0.82, "#b2ada6"); g.addColorStop(1, "#6a655f");
+  sc.fillStyle = g; sc.fillRect(0, 0, S, S);
+  const im = sc.getImageData(0, 0, S, S), dd = im.data;
+  for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) { const o = (y * S + x) * 4, n = 0.94 + 0.08 * fbm(x * 0.02, y * 0.02, 61, 4); dd[o] *= n; dd[o + 1] *= n * 0.995; dd[o + 2] *= n * 0.99; }
+  sc.putImageData(im, 0, 0);
+  const R = rng(4);
+  function vein(x, y, a, len, w, depth) {
+    sc.strokeStyle = "rgba(118,96,92," + (0.18 + w * 0.12) + ")"; sc.lineWidth = w; sc.beginPath(); sc.moveTo(x, y);
+    for (let j = 0; j < len; j++) { a += (R() - 0.5) * 0.5; x += Math.cos(a) * 6; y += Math.sin(a) * 6; sc.lineTo(x, y);
+      if (Math.hypot(x - 260, y - 260) < 125) break;
+      if (depth < 3 && R() < 0.12) { sc.stroke(); vein(x, y, a + (R() < 0.5 ? 0.7 : -0.7), len * 0.55, w * 0.6, depth + 1); sc.beginPath(); sc.moveTo(x, y); } }
+    sc.stroke();
+  }
+  for (let k = 0; k < 18; k++) { const a = R() * Math.PI * 2; vein(260 + Math.cos(a) * 255, 260 + Math.sin(a) * 255, a + Math.PI + (R() - 0.5) * 0.4, 22, 1.8, 0); }
+
+  const IS = 440, c = $("irisC").getContext("2d"), img = c.createImageData(IS, IS), d = img.data;
+  const K = []; for (let k = 0; k < 60; k++) K.push([16 + Math.floor(R() * 140), R() * 6.28, 0.3 + R()]);
+  for (let y = 0; y < IS; y++) for (let x = 0; x < IS; x++) {
+    const dx = (x - 220) / 220, dy = (y - 220) / 220, r = Math.hypot(dx, dy), a = Math.atan2(dy, dx), o = (y * IS + x) * 4;
+    if (r > 1) continue;
+    let f = 0; for (const [k, p, w] of K) f += Math.sin(a * k + p + r * 4 * w) * w; f /= 16;
+    const collar = 0.52 + 0.04 * Math.sin(a * 9 + 1) + 0.02 * Math.sin(a * 23);
+    let v = 128 + f * 80 + (fbm(x * 0.05, y * 0.05, 8, 3) - 0.5) * 50;
+    const crypt = fbm(a * 6 + 10, r * 5, 17, 3); if (r > collar + 0.03 && r < 0.86 && crypt > 0.62) v *= 0.8 + (0.62 - crypt);
+    v += (1 - sstep(0, 0.035, Math.abs(r - collar))) * 60;
+    v *= 1 - 0.2 * (1 - sstep(0, 0.015, Math.abs(r - 0.78))) - 0.2 * (1 - sstep(0, 0.015, Math.abs(r - 0.88)));
+    v *= 1 - sstep(0.8, 1, r) * 0.75;
+    v *= 0.75 + 0.35 * sstep(-0.6, 0.8, dx * 0.6 + dy * 0.7);
+    if (r < 0.34) v = 10;
+    d[o] = d[o + 1] = d[o + 2] = clamp(v, 0, 255); d[o + 3] = clamp((1 - r) * 70, 0, 1) * 255;
+  }
+  c.putImageData(img, 0, 0);
+
+  const gl = $("gloss").getContext("2d");
+  g = gl.createRadialGradient(260, 260, 170, 260, 260, 262); g.addColorStop(0, "rgba(0,0,0,0)"); g.addColorStop(1, "rgba(0,0,0,0.5)");
+  gl.fillStyle = g; gl.fillRect(0, 0, S, S);
+  g = gl.createLinearGradient(0, 0, 0, S); g.addColorStop(0, "rgba(0,0,0,0.28)"); g.addColorStop(0.25, "rgba(0,0,0,0)"); gl.fillStyle = g; gl.fillRect(0, 0, S, S);
+  gl.save(); gl.filter = "blur(2px)"; gl.fillStyle = "rgba(255,255,255,0.92)";
+  gl.beginPath(); gl.roundRect(168, 150, 84, 66, 12); gl.fill();
+  gl.fillStyle = "rgba(90,90,90,0.8)"; gl.fillRect(207, 150, 6, 66); gl.fillRect(168, 180, 84, 5);
+  gl.fillStyle = "rgba(255,255,255,0.4)"; gl.beginPath(); gl.arc(352, 360, 12, 0, 7); gl.fill(); gl.restore();
+  g = gl.createRadialGradient(200, 185, 0, 200, 185, 150); g.addColorStop(0, "rgba(255,255,255,0.22)"); g.addColorStop(1, "rgba(255,255,255,0)"); gl.fillStyle = g; gl.fillRect(0, 0, S, S);
+})();
+
+/* =================== player card: floodlit stadium, backlit silhouette =================== */
+(function () {
+  const cv = document.createElement("canvas"); cv.width = 500; cv.height = 680; const c = cv.getContext("2d"); const R = rng(9);
+  let g = c.createLinearGradient(0, 0, 0, 680); g.addColorStop(0, "#1c1c1c"); g.addColorStop(0.35, "#3a3a3a"); g.addColorStop(0.6, "#1a1a1a"); g.addColorStop(1, "#0a0a0a");
+  c.fillStyle = g; c.fillRect(0, 0, 500, 680);
+  c.save(); c.globalCompositeOperation = "lighter";
+  for (let k = 0; k < 14; k++) { const x = 30 + k * 34 + (R() - 0.5) * 6, y = 58 + (R() - 0.5) * 4;
+    g = c.createRadialGradient(x, y, 0, x, y, 46); g.addColorStop(0, "rgba(255,255,255,0.9)"); g.addColorStop(0.15, "rgba(255,255,255,0.35)"); g.addColorStop(1, "rgba(255,255,255,0)");
+    c.fillStyle = g; c.fillRect(x - 46, y - 46, 92, 92); }
+  for (let k = 0; k < 9; k++) { c.strokeStyle = "rgba(255,255,255,0.05)"; c.lineWidth = 30 + R() * 50; c.beginPath(); c.moveTo(80 + R() * 340, 58); c.lineTo(R() * 500, 680); c.stroke(); }
+  for (let k = 0; k < 260; k++) { const x = R() * 500, y = 150 + R() * 260, r = 2 + R() * 9;
+    g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, "rgba(255,255,255," + (0.05 + R() * 0.18) + ")"); g.addColorStop(1, "rgba(255,255,255,0)"); c.fillStyle = g; c.fillRect(x - r, y - r, r * 2, r * 2); }
+  c.restore();
+  const body = new Path2D("M -10 680 L 12 565 C 30 500 110 468 188 448 L 204 402 L 296 402 L 312 448 C 390 468 470 500 488 565 L 510 680 Z");
+  const neck = new Path2D("M 208 355 L 292 355 L 300 442 Q 250 474 200 442 Z");
+  const head = new Path2D(); head.ellipse(250, 296, 80, 104, 0, 0, Math.PI * 2);
+  const ears = new Path2D(); ears.ellipse(170, 306, 14, 26, -0.15, 0, 7); ears.ellipse(330, 306, 14, 26, 0.15, 0, 7);
+  c.fillStyle = "#171717"; c.fill(body);
+  c.save(); c.clip(body);
+  for (let x = -20; x < 520; x += 26) { c.fillStyle = (x / 26) % 2 ? "#202020" : "#141414"; c.beginPath(); c.moveTo(x, 440); c.lineTo(x + 26, 440); c.lineTo(x + 12, 680); c.lineTo(x - 14, 680); c.fill(); }
+  for (let k = 0; k < 6; k++) { c.strokeStyle = "rgba(0,0,0,0.45)"; c.lineWidth = 14; c.filter = "blur(6px)"; c.beginPath(); const x = 60 + k * 75; c.moveTo(x, 470); c.quadraticCurveTo(x + 30, 570, x - 10, 690); c.stroke(); }
+  c.filter = "none";
+  g = c.createLinearGradient(0, 0, 500, 0); g.addColorStop(0, "rgba(255,255,255,0.2)"); g.addColorStop(0.25, "rgba(255,255,255,0)"); g.addColorStop(0.85, "rgba(255,255,255,0)"); g.addColorStop(1, "rgba(255,255,255,0.1)");
+  c.fillStyle = g; c.fillRect(0, 400, 500, 280);
+  c.fillStyle = "#cfcfcf"; c.save(); c.translate(440, 585); c.rotate(-0.38); c.fillRect(-36, -15, 72, 30); c.fillStyle = "#222"; c.font = "bold 22px sans-serif"; c.textAlign = "center"; c.fillText("C", 0, 8); c.restore();
+  c.strokeStyle = "rgba(200,200,200,0.5)"; c.lineWidth = 3; c.beginPath(); c.arc(160, 520, 20, 0, 7); c.stroke();
+  c.restore();
+  c.strokeStyle = "#2c2c2c"; c.lineWidth = 9; c.beginPath(); c.moveTo(200, 440); c.quadraticCurveTo(250, 482, 300, 440); c.stroke();
+  g = c.createLinearGradient(200, 0, 300, 0); g.addColorStop(0, "#6d6d6d"); g.addColorStop(0.5, "#2c2c2c"); g.addColorStop(1, "#3c3c3c"); c.fillStyle = g; c.fill(neck);
+  c.fillStyle = "#2a2a2a"; c.fill(ears);
+  g = c.createRadialGradient(205, 262, 8, 250, 300, 125); g.addColorStop(0, "#8e8e8e"); g.addColorStop(0.55, "#3f3f3f"); g.addColorStop(1, "#191919"); c.fillStyle = g; c.fill(head);
+  c.save(); c.clip(head);
+  c.fillStyle = "#121212"; c.beginPath(); c.ellipse(255, 205, 94, 50, 0, 0, 7); c.fill();
+  for (let k = 0; k < 300; k++) { const a = R() * Math.PI, x = 255 + Math.cos(a) * 88 * R(), y = 212 - Math.sin(a) * 48 * R(); c.strokeStyle = "rgba(80,80,80,0.35)"; c.lineWidth = 1; c.beginPath(); c.moveTo(x, y); c.lineTo(x + 4, y - 3); c.stroke(); }
+  c.fillStyle = "rgba(0,0,0,0.35)"; c.beginPath(); c.ellipse(222, 290, 16, 7, 0, 0, 7); c.ellipse(282, 290, 16, 7, 0, 0, 7); c.fill();
+  c.strokeStyle = "rgba(170,170,170,0.35)"; c.lineWidth = 3; c.beginPath(); c.moveTo(246, 290); c.quadraticCurveTo(236, 330, 250, 340); c.stroke();
+  c.strokeStyle = "rgba(0,0,0,0.4)"; c.beginPath(); c.moveTo(230, 368); c.quadraticCurveTo(250, 374, 270, 368); c.stroke();
+  c.restore();
+  c.save(); c.globalCompositeOperation = "lighter"; c.shadowColor = "white"; c.shadowBlur = 22;
+  c.strokeStyle = "rgba(255,255,255,0.9)"; c.lineWidth = 5;
+  c.beginPath(); c.ellipse(250, 296, 80, 104, 0, Math.PI * 0.6, Math.PI * 1.42); c.stroke();
+  c.beginPath(); c.moveTo(14, 562); c.bezierCurveTo(32, 500, 110, 470, 188, 450); c.stroke();
+  c.strokeStyle = "rgba(255,255,255,0.45)"; c.lineWidth = 3;
+  c.beginPath(); c.ellipse(250, 296, 80, 104, 0, -Math.PI * 0.42, Math.PI * 0.3); c.stroke();
+  c.beginPath(); c.moveTo(312, 448); c.bezierCurveTo(390, 468, 470, 500, 488, 565); c.stroke(); c.restore();
+  const img = c.getImageData(0, 0, 500, 680), d = img.data;
+  for (let i = 0; i < d.length; i += 4) { const p = i / 4, x = p % 500, y = Math.floor(p / 500); let v = d[i];
+    const u = (x + y) / 5, w = (x - y) / 5, fu = u - Math.floor(u) - 0.5, fw = w - Math.floor(w) - 0.5, dk = 1 - v / 255;
+    if (dk > 0.55 && Math.hypot(fu, fw) < (dk - 0.55) * 0.9) v *= 0.7;
+    v = clamp(v + (hash(x, y, 3) - 0.5) * 24, 0, 255); d[i] = v; d[i + 1] = v * 0.99; d[i + 2] = v * 0.97; }
+  c.putImageData(img, 0, 0);
+  ["pl1", "pl2"].forEach(id => $(id).getContext("2d").drawImage(cv, 0, 0));
+})();
+
+/* =================== volumetric cone =================== */
+(function () {
+  const W = 400, H = 1300, c = $("coneC").getContext("2d"), img = c.createImageData(W, H), d = img.data;
+  for (let y = 0; y < H; y++) { const t = 1 - y / H, half = 26 + t * 174;
+    for (let x = 0; x < W; x++) { const dx = Math.abs(x - 200), edge = 1 - sstep(half - 18 - t * 30, half + 6, dx);
+      if (edge <= 0) continue;
+      const fall = (1 - sstep(0.15, 1, t)) * 0.85 + 0.15 * (1 - t);
+      const vol = 0.75 + 0.5 * fbm(x * 0.012, y * 0.004, 51, 4);
+      const core = 1 + 0.35 * (1 - sstep(0, half * 0.6, dx));
+      const a = clamp(edge * fall * vol * core * 0.95, 0, 1), o = (y * W + x) * 4;
+      d[o] = 240; d[o + 1] = 237; d[o + 2] = 230; d[o + 3] = a * 255; } }
+  c.putImageData(img, 0, 0);
+})();
+
+/* =================== text builders =================== */
+function splitWords(el) { const out = []; el.dataset.words.split(" ").forEach(w => { const m = document.createElement("span"); m.className = "m"; const i = document.createElement("i"); i.textContent = w; m.appendChild(i); el.appendChild(m); el.appendChild(document.createTextNode(" ")); out.push(i); }); return out; }
+function splitChars(el) { const out = []; [...el.dataset.chars].forEach(ch => { const m = document.createElement("span"); m.className = "m"; const i = document.createElement("i"); i.textContent = ch; m.style.padding = "0.06em 0 0.1em"; m.style.margin = "-0.06em 0 -0.1em"; m.appendChild(i); el.appendChild(m); out.push(i); }); return out; }
+const TXT = {}; document.querySelectorAll("[data-words]").forEach(el => TXT[el.id] = splitWords(el)); document.querySelectorAll("[data-chars]").forEach(el => TXT[el.id] = splitChars(el));
+
+/* ticks around the eye */
+(function () { const g = $("ticks"); for (let k = 0; k < 72; k++) { const a = k / 72 * Math.PI * 2, r1 = 480, r2 = k % 6 ? 494 : 512;
+  const l = document.createElementNS("http://www.w3.org/2000/svg", "line"); l.setAttribute("x1", 540 + Math.cos(a) * r1); l.setAttribute("y1", 1000 + Math.sin(a) * r1);
+  l.setAttribute("x2", 540 + Math.cos(a) * r2); l.setAttribute("y2", 1000 + Math.sin(a) * r2); g.appendChild(l); } })();
+
+/* players + passes */
+const MATES = [[540, 1850], [250, 1500], [430, 1560], [650, 1560], [830, 1500], [330, 1180], [750, 1170], [220, 700], [860, 720], [540, 560]];
+const OPPS = [[540, 70], [260, 420], [430, 360], [650, 360], [820, 420], [300, 760], [540, 800], [780, 760], [400, 1250], [680, 1260], [900, 1030]];
+const SVGNS = "http://www.w3.org/2000/svg";
+function mk(tag, attrs, parent) { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; }
+const playerEls = [];
+MATES.concat(OPPS).forEach(([x, y], i) => { const g = mk("g", {}, $("players"));
+  mk("circle", { cx: x + 6, cy: y + 9, r: 17, class: "pshadow" }, g); mk("circle", { cx: x, cy: y, r: 16, class: i < MATES.length ? "mate" : "opp" }, g); playerEls.push(g); });
+const PASS_TO = [5, 7, 9, 8, 6];
+const passEls = PASS_TO.map(k => { const [x, y] = MATES[k]; const l = mk("line", { x1: 540, y1: 960, x2: x, y2: y, class: "pass" }, $("passes")); const L = Math.hypot(x - 540, y - 960); l.style.strokeDasharray = L; l.style.strokeDashoffset = L; return [l, x, y]; });
+const pingEls = PASS_TO.map(k => mk("circle", { cx: MATES[k][0], cy: MATES[k][1], r: 30, class: "ping" }, $("passes")));
+$("through").style.strokeDasharray = 900; $("through").style.strokeDashoffset = 900;
+
+/* motes inside cone + dust */
+(function () { const R = rng(21), m = $("motes"); for (let k = 0; k < 40; k++) { const e = document.createElement("div"); e.className = "mote"; const y = 100 + R() * 1150, t = 1 - y / 1300, s = 2 + R() * 5;
+  e.style.left = (200 + (R() - 0.5) * 2 * (20 + t * 150)) + "px"; e.style.top = y + "px"; e.style.width = e.style.height = s + "px"; e.style.opacity = 0.2 + R() * 0.6; if (s > 5) e.style.filter = "blur(1.5px)"; m.appendChild(e); } })();
+function dust(id, seed) { const R = rng(seed), L = $(id), out = []; for (let k = 0; k < 34; k++) { const e = document.createElement("div"); e.className = "dust"; const s = 2 + R() * R() * 14;
+  e.style.left = R() * 1080 + "px"; e.style.top = R() * 1920 + "px"; e.style.width = e.style.height = s + "px"; e.style.opacity = 0.15 + R() * 0.5; if (s > 7) e.style.filter = "blur(" + (s / 3).toFixed(1) + "px)"; L.appendChild(e); out.push([e, s]); } return out; }
+const dustA = dust("dustA", 31), dustB = dust("dustB", 32);
+
+/* =================== timeline =================== */
+const tl = gsap.timeline({ paused: true });
+const up = (els, t, st, d) => tl.fromTo(els, { yPercent: 115 }, { yPercent: 0, duration: d || 0.42, ease: "expo.out", stagger: st || 0 }, t);
+const out = (el, t, y) => tl.to(el, { opacity: 0, y: y || -40, filter: "blur(8px)", duration: 0.22, ease: "power2.in" }, t);
+const wordsAt = (id, times) => TXT[id].forEach((w, k) => up(w, times[k]));
+const HIDE = { c1a: 0.05, c1b: 0.94, feet: 2.3, c1c: 2.76, mind: 3.72, c2a: 4.75, c2b: 5.38, vision: 5.56, c3a: 6.75, intel: 6.79, c3b: 7.58, control: 7.74, c3c: 8.32, space: 8.96, c3d: 9.46, field: 10.3 };
+for (const id in HIDE) { tl.set("#" + id, { visibility: "hidden" }, 0); tl.set("#" + id, { visibility: "visible" }, HIDE[id]); }
+tl.set("#quick", { visibility: "hidden" }, 0); tl.set("#quick", { visibility: "visible" }, 4.79);
+
+// global: grain, leak, dust, HUD, timecode
+for (let f = 0; f < 14 * 12; f++) for (let k = 0; k < 4; k++) tl.set("#g" + k, { opacity: f % 4 === k ? 0.12 : 0 }, f / 12);
+tl.fromTo("#leak", { x: -250, opacity: 0.9 }, { x: 350, opacity: 0.5, duration: 14, ease: "none" }, 0);
+dustA.forEach(([e, s], k) => tl.fromTo(e, { y: 0, x: 0 }, { y: -40 - s * 14, x: (k % 5 - 2) * 12, duration: 6.75, ease: "none" }, 0));
+dustB.forEach(([e, s], k) => tl.fromTo(e, { y: 0, x: 0 }, { y: -30 - s * 10, x: (k % 5 - 2) * 10, duration: 7.25, ease: "none" }, 6.75));
+tl.set("#dustA", { opacity: 1 }, 0); tl.set("#dustA", { opacity: 0 }, 6.75);
+tl.set("#dustB", { opacity: 0 }, 0); tl.set("#dustB", { opacity: 1 }, 6.75);
+tl.set("#hud", { color: "#2a2a2a", opacity: 0.85 }, 0); tl.set("#hud", { color: "#aeaaa3", opacity: 0.9 }, 6.75);
+tl.fromTo("#hud", { opacity: 0 }, { opacity: 0.85, duration: 0.4, immediateRender: false }, 0.1);
+const TC = { f: 0 }; tl.fromTo(TC, { f: 0 }, { f: 419, duration: 14, ease: "none", onUpdate: () => { const f = Math.round(TC.f), s = Math.floor(f / 30); $("tc").textContent = "TC 00:00:" + String(s).padStart(2, "0") + ":" + String(f % 30).padStart(2, "0"); } }, 0);
+[["#f1", 0.3, 2.5], ["#f2", 2.5, 4.75], ["#f3", 4.75, 6.75], ["#f4", 6.75, 14]].forEach(([s, a, b]) => { tl.fromTo(s, { opacity: 0, x: -12 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, a); if (b < 14) tl.to(s, { opacity: 0, duration: 0.12 }, b - 0.12); });
+
+// ---------- S1 ----------
+tl.fromTo("#card", { opacity: 0, scale: 0.9, rotation: -3, y: 40 }, { opacity: 1, scale: 1, rotation: 0, y: 0, duration: 0.8, ease: "expo.out" }, 0.25);
+tl.fromTo("#card", { filter: "drop-shadow(10px 28px 26px rgba(0,0,0,0.45)) blur(10px)" }, { filter: "drop-shadow(10px 28px 26px rgba(0,0,0,0.45)) blur(0px)", duration: 0.6, ease: "power2.out", immediateRender: false }, 0.25);
+tl.fromTo(["#tape1", "#tape2"], { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", stagger: 0.12 }, 0.75);
+tl.fromTo("#w1", { scale: 1 }, { scale: 1.05, duration: 2.2, ease: "none" }, 0.25);
+wordsAt("c1a", [0.05, 0.31, 0.46]);
+out("#c1a", 0.86);
+wordsAt("c1b", [0.94, 1.39, 1.63, 1.93, 2.13]);
+tl.fromTo(TXT.feet, { yPercent: 115, scaleY: 1.3 }, { yPercent: 0, scaleY: 1, duration: 0.4, ease: "expo.out" }, 2.3);
+out("#c1b", 2.62); tl.to("#feet", { y: 180, opacity: 0, filter: "blur(10px)", duration: 0.35, ease: "power3.in" }, 2.6);
+
+const SPLIT = 2.5, P = { x: 0 };
+const setSplit = () => {
+  const L = 540 - P.x, Rr = 540 + P.x;
+  gsap.set("#hl", { x: -P.x }); gsap.set("#hr", { x: P.x });
+  gsap.set("#la", { attr: { x2: L } }); gsap.set("#lb", { attr: { x2: L } }); gsap.set("#lc", { attr: { x2: Rr } }); gsap.set("#ld", { attr: { x2: Rr } });
+  gsap.set("#le", { attr: { x1: L, x2: Rr } });
+};
+tl.to(P, { x: 350, duration: 0.62, ease: "power4.inOut", onUpdate: setSplit }, SPLIT);
+tl.to(P, { x: 425, duration: 1.63, ease: "none", onUpdate: setSplit }, SPLIT + 0.62);
+tl.fromTo("#lines1", { opacity: 0 }, { opacity: 1, duration: 0.25 }, SPLIT + 0.25);
+tl.fromTo("#b1", { opacity: 0, scale: 0.5, y: 60, rotation: -10, filter: "blur(8px)" }, { opacity: 1, scale: 1, y: 0, rotation: 0, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }, SPLIT + 0.1);
+tl.to("#b1", { scale: 1.05, rotation: 2, duration: 1.6, ease: "none" }, SPLIT + 0.8);
+wordsAt("c1c", [2.76, 2.9, 3.24, 3.53]);
+tl.fromTo(TXT.mind, { yPercent: 115, scaleY: 1.35, transformOrigin: "50% 100%" }, { yPercent: 0, scaleY: 1, duration: 0.45, ease: "expo.out" }, 3.72);
+tl.to("#w1", { scale: 0.95, y: 40, duration: 0.85, ease: "power2.inOut" }, 3.1);
+// callouts
+[["#co1", "#cd1", "#k1", 3.95], ["#co2", "#cd2", "#k2", 4.05], ["#co3", "#cd3", "#k3", 4.15]].forEach(([l, dot, k, t]) => {
+  const len = 300; $(l.slice(1)).style.strokeDasharray = len;
+  tl.fromTo(dot, { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.2, ease: "back.out(3)" }, t);
+  tl.fromTo(l, { strokeDashoffset: len }, { strokeDashoffset: 0, duration: 0.3, ease: "power2.out" }, t + 0.05);
+  tl.fromTo(k, { opacity: 0, x: -10 }, { opacity: 1, x: 0, duration: 0.25, ease: "power2.out" }, t + 0.2);
+});
+// zoom-through exit
+tl.to("#w1", { scale: 2.6, filter: "blur(22px)", opacity: 0.2, duration: 0.3, ease: "power3.in" }, 4.45);
+
+// ---------- S2 ----------
+tl.fromTo("#w2", { scale: 0.45, filter: "blur(22px)", opacity: 0.3 }, { scale: 1, filter: "blur(0px)", opacity: 1, duration: 0.55, ease: "expo.out" }, 4.75);
+tl.to("#w2", { scale: 1.05, duration: 1.1, ease: "none" }, 5.3);
+tl.fromTo("#eyeLine", { rotation: -12 }, { rotation: 58, duration: 2, ease: "power1.inOut" }, 4.75);
+tl.fromTo("#iris", { x: -90, y: -75, scaleX: 0.74, scaleY: 0.78 }, { x: -25, y: -20, scaleX: 0.95, scaleY: 0.96, duration: 0.2, ease: "power2.out" }, 4.75);
+[[4.95, 70, -12, 0.86], [5.08, -60, 18, 0.88], [5.22, 40, 30, 0.92], [5.4, 0, 0, 1]].forEach(([t, x, y, s]) =>
+  tl.to("#iris", { x, y, scaleX: s, scaleY: 1, duration: 0.07, ease: "power3.out" }, t));
+tl.fromTo("#pupil", { scale: 1 }, { scale: 1.4, duration: 0.4, ease: "back.out(2.5)" }, 5.58);
+tl.to("#pupil", { scale: 1.1, duration: 0.5, ease: "power2.inOut" }, 6.0);
+["#r1", "#r2", "#r3"].forEach((r, k) => { const L = 2 * Math.PI * [330, 400, 480][k]; $(r.slice(1)).style.strokeDasharray = L;
+  tl.fromTo(r, { strokeDashoffset: L, rotation: -90, transformOrigin: "50% 50%" }, { strokeDashoffset: 0, rotation: 0, duration: 0.6, ease: "expo.out" }, 5.58 + k * 0.06); });
+tl.fromTo("#ticks", { opacity: 0, rotation: -30, svgOrigin: "540 1000" }, { opacity: 1, rotation: 0, duration: 0.7, ease: "expo.out" }, 5.62);
+tl.fromTo("#fig2", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3 }, 5.75);
+wordsAt("c2a", [4.75, 4.72 + 0.06]);
+tl.fromTo("#q0", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "expo.out" }, 4.79);
+[["#qg1", -60, 0.35], ["#qg2", -130, 0.2], ["#qg3", -210, 0.1]].forEach(([g, x, o]) =>
+  tl.fromTo(g, { x, opacity: o }, { x: 0, opacity: 0, duration: 0.28, ease: "power3.out" }, 4.8));
+out("#c2a", 5.3); out("#quick", 5.3);
+wordsAt("c2b", [5.38]);
+tl.fromTo(TXT.vision, { x: (k) => (k - 2.5) * 70, opacity: 0, filter: "blur(10px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.55, ease: "expo.out" }, 5.56);
+out("#c2b", 6.25); out("#vision", 6.25);
+// dive into the pupil
+tl.to("#w2", { scale: 42, duration: 0.36, ease: "expo.in" }, 6.39);
+tl.to(["#rings", "#fig2", "#eyeLine"], { opacity: 0, duration: 0.15 }, 6.4);
+
+// ---------- S3 ----------
+tl.fromTo("#blackIn", { opacity: 1 }, { opacity: 0, duration: 0.5, ease: "power2.out" }, 6.75);
+tl.fromTo(["#w3", "#w3b"], { scale: 1.6 }, { scale: 2.85, duration: 1.3, ease: "expo.out" }, 6.75);
+tl.fromTo("#pitchLayer", { rotation: 80 }, { rotation: 0, duration: 1.0, ease: "expo.out" }, 6.75);
+tl.fromTo("#b3", { filter: "blur(10px)", rotation: -14 }, { filter: "blur(0px)", rotation: 0, duration: 0.7, ease: "power2.out" }, 6.75);
+wordsAt("c3a", [6.75, 6.8, 6.85]);
+tl.fromTo(TXT.intel, { yPercent: 115 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.045 }, 6.79);
+out("#c3a", 7.52); out("#intel", 7.52);
+wordsAt("c3b", [7.58]);
+tl.fromTo(TXT.control, { yPercent: 115, scaleX: 1.25 }, { yPercent: 0, scaleX: 1, duration: 0.45, ease: "expo.out" }, 7.74);
+out("#c3b", 8.4); out("#control", 8.4, 40);
+// cone
+tl.fromTo("#coneBody", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "expo.out" }, 7.6);
+tl.fromTo("#coneWrap", { rotation: 70 }, { rotation: 0, duration: 1.25, ease: "power2.inOut" }, 7.6);
+tl.to("#coneWrap", { rotation: -80, duration: 0.9, ease: "power1.in" }, 9.05);
+tl.to("#coneWrap", { rotation: -360, duration: 2.3, ease: "power2.out" }, 9.95);
+tl.fromTo("#coneBody", { scaleX: 1 }, { scaleX: 0.42, duration: 1.2, ease: "power3.inOut", immediateRender: false }, 9.5);
+tl.to("#coneBody", { scaleX: 0.03, duration: 0.9, ease: "power2.in" }, 11.4);
+tl.fromTo("#coneBody", { opacity: 1 }, { opacity: 0, duration: 0.2, immediateRender: false }, 12.25);
+tl.fromTo("#motes", { y: 0 }, { y: -260, duration: 5, ease: "none" }, 7.6);
+wordsAt("c3c", [8.32, 8.51, 8.81]);
+tl.fromTo(TXT.space, { yPercent: 115 }, { yPercent: 0, duration: 0.45, ease: "expo.out" }, 8.96);
+tl.to(["#c3c", "#space"], { opacity: 0, duration: 0.35 }, 9.85);
+// pull back to the full field
+tl.to(["#w3", "#w3b"], { scale: 1, duration: 1.35, ease: "power3.inOut" }, 9.46);
+tl.fromTo("#boxes", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "power1.out" }, 9.95);
+playerEls.forEach((g, k) => tl.fromTo(g, { scale: 0, transformOrigin: "50% 50%", opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.5)" }, 10.0 + (k % 11) * 0.035 + (k >= MATES.length ? 0.12 : 0)));
+passEls.forEach(([l, x, y], k) => { const L = Math.hypot(x - 540, y - 960);
+  tl.fromTo(l, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: 0.32, ease: "power2.inOut" }, 10.45 + k * 0.16);
+  tl.fromTo(pingEls[k], { scale: 0.3, opacity: 1, transformOrigin: "50% 50%" }, { scale: 1.6, opacity: 0, duration: 0.5, ease: "power2.out" }, 10.72 + k * 0.16); });
+tl.to("#passes line", { opacity: 0.35, duration: 0.6 }, 11.6);
+tl.fromTo("#through", { strokeDashoffset: 900 }, { strokeDashoffset: 0, duration: 0.55, ease: "power3.inOut" }, 11.95);
+tl.fromTo("#goalPing", { scale: 0.2, opacity: 1, transformOrigin: "50% 50%" }, { scale: 2.2, opacity: 0, duration: 0.8, ease: "power2.out" }, 12.45);
+wordsAt("c3d", [9.46, 9.68, 9.9]);
+tl.fromTo(TXT.field, { yPercent: 115 }, { yPercent: 0, duration: 0.5, ease: "expo.out", stagger: 0.05 }, 10.3);
+tl.to(["#w3", "#w3b"], { scale: 0.955, duration: 2.8, ease: "none" }, 10.81);
+
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

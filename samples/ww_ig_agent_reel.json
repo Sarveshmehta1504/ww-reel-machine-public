@@ -1,0 +1,118 @@
+{
+  "title": "Stop Boosting Reels: Fix This 10-Second Click Leak",
+  "hook_formula": "ig-reel #3 Stop Boosting + 10-second click leak (scored 88.0 STRONG)",
+  "caption": "Stop boosting reels until you fix the 10-second click leak after the click. 😅\n\nA showroom spent ₹50,000 on Meta Ads, got 80 night DMs, and lost 54 buyers by 10 AM because nobody was online.\n\nWe plugged in Web Wizard (Fast Website + WhatsApp AI Bot + CRM) -> 8-second reply, 38 booked demos.\n\nComment BOT to fix yours! 👇\n#webwizard #instagramreels #metaads #whatsappbot #crm",
+  "hashtags": ["#webwizard", "#instagramreels", "#metaads", "#whatsappbot", "#crm"],
+  "first_comment": "Comment BOT if you want the 10-second AI follow-up setup for your business!",
+  "beats": [
+    {
+      "speaker": "AARAV",
+      "theme": "studio",
+      "vo": "रील्स बूस्ट करना बंद करो, जब तक ये दस सेकंड का क्लिक लीक ठीक ना कर लो!",
+      "cap": "Stop boosting reels — fix this 10-second click leak!",
+      "vis": "call_hook",
+      "cam": "wide",
+      "data": {
+        "studio": true,
+        "topRight": "HOOK • 88/100",
+        "badgeTop": "10-SECOND CLICK LEAK",
+        "badgeMain": "₹50,000 AD BUDGET WASTED!"
+      }
+    },
+    {
+      "speaker": "PRIYA",
+      "theme": "studio",
+      "vo": "एक शोरूम ने पिछले महीने मेटा एड्स पर पचास हज़ार खर्च किए, और रात को अस्सी डीएम आए!",
+      "cap": "₹50,000 on Meta Ads -> 80 night DMs arrived!",
+      "vis": "vote_bars",
+      "cam": "close",
+      "data": {
+        "studio": true,
+        "topRight": "THE STAKE",
+        "optA": "LOST BY 10 AM",
+        "optB": "REPLIED ON TIME",
+        "pctA": 68,
+        "pctB": 32,
+        "comments": [
+          "● showroom_owner: Raat ke 80 DMs subah tak thande!",
+          "● priya_crm: 54 buyers booked competitor by 10 AM!",
+          "● ads_rohan: Click ke baad empty chat = zero ROI 😅"
+        ]
+      }
+    },
+    {
+      "speaker": "ZAPPIFY",
+      "theme": "studio",
+      "vo": "सुबह दस बजे तक चव्वन कस्टमर्स कॉम्पिटिटर के पास बुक कर चुके थे!",
+      "cap": "By 10 AM, 54 buyers booked his competitor!",
+      "vis": "app_map_28",
+      "cam": "mid",
+      "data": {
+        "studio": true,
+        "topRight": "THE LEAK",
+        "pill": "54 BUYERS LOST!",
+        "stamp": "68% LOST"
+      }
+    },
+    {
+      "speaker": "PRIYA",
+      "theme": "studio",
+      "vo": "क्यों? क्योंकि एड के क्लिक के बाद खाली व्हाट्सएप चैट खुलती थी, और कोई ऑनलाइन नहीं था!",
+      "cap": "Why? The ad link dropped them into an empty chat!",
+      "vis": "plate_math",
+      "cam": "close",
+      "data": {
+        "studio": true,
+        "topRight": "ROOT CAUSE",
+        "price": "EMPTY CHAT",
+        "fee": "NO AUTO-REPLY",
+        "net": "0 BOOKINGS!"
+      }
+    },
+    {
+      "speaker": "AARAV",
+      "theme": "studio",
+      "vo": "फिर हमने लगाया वेब विज़ार्ड: एक फास्ट लैंडिंग पेज, व्हाट्सएप एआई बॉट और लाइव सीआरएम!",
+      "cap": "We added Web Wizard: Fast Page + AI Bot + Live CRM!",
+      "vis": "famous_celebration",
+      "cam": "two",
+      "data": {
+        "studio": true,
+        "topRight": "THE FIX",
+        "headline": "8-SEC AI AUTO-REPLY!"
+      }
+    },
+    {
+      "speaker": "PRIYA",
+      "theme": "studio",
+      "vo": "अब हर क्लिक को आठ सेकंड में प्राइस, फोटो और बुकिंग स्लॉट खुद मिल जाता है!",
+      "cap": "Now every click gets price & booking in 8 seconds!",
+      "vis": "receipt",
+      "cam": "mid",
+      "data": {
+        "studio": true,
+        "topRight": "THE PAYOFF",
+        "header": "SAME ₹50,000 AD BUDGET",
+        "formula": "80 NIGHT CLICKS -> 8 SEC REPLY",
+        "net": "38 BOOKED DEMOS!"
+      }
+    },
+    {
+      "speaker": "VOTE",
+      "theme": "studio",
+      "vo": "पहले ये लीक ठीक करो, या कमेंट करो बॉट, वरना हर क्लिक बर्बाद होगा!",
+      "cap": "Comment BOT to fix your 10-second click leak!",
+      "vis": "split_vote",
+      "cam": "wide",
+      "data": {
+        "studio": true,
+        "topRight": "COMMENT BOT",
+        "leftTitle": "A: COMMENT 'BOT'",
+        "leftSub": "8-Sec AI + CRM Setup",
+        "rightTitle": "B: KEEP BOOSTING",
+        "rightSub": "Waste Another Click 😅",
+        "nextPart": "2"
+      }
+    }
+  ]
+}

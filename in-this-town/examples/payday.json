@@ -1,0 +1,28 @@
+{
+  "name":"Kit", "shirt":"#12be8d", "count":24, "reps":60, "years":2,
+  "duration":16, "captionColor":"#ffeb44",
+  "shots":[
+    {"at":0,"scene":"aerial"},
+    {"at":1.02,"scene":"timer"},
+    {"at":2.4,"scene":"hero"},
+    {"at":3.53,"scene":"pitch","id":0,"food":"apple"},
+    {"at":4.39,"scene":"flight","kind":"river","food":"apple"},
+    {"at":5.3,"scene":"pet","pet":"penguin","coins":true},
+    {"at":6.74,"scene":"shrug"},
+    {"at":7.57,"scene":"flock"},
+    {"at":9.75,"scene":"pool"},
+    {"at":11.35,"scene":"gym","id":5},
+    {"at":12.75,"scene":"pitch","id":5,"food":"burger"},
+    {"at":13.85,"scene":"flight","food":"burger"},
+    {"at":14.86,"scene":"clouds"}
+  ],
+  "lines":[
+    [0,"In this town, penguins pay rent."],
+    [2.4,"I'm Kit. I threw one apple across the river."],
+    [5.3,"One penguin showed up."],
+    [6.74,"By Friday, he had twenty-three roommates."],
+    [9.75,"My landlord retired."],
+    [11.35,"Then Grandma tried it with a burger."],
+    [13.85,"We're still waiting for it to land."]
+  ]
+}

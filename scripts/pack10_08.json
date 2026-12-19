@@ -1,0 +1,12 @@
+{
+  "theme": "midnight_chat",
+  "voice_id": "EXAVITQu4vr4xnSDxMaL",
+  "title": "19 Booked Visits Between 10 PM and 2 AM",
+  "caption": "Your best buyers browse after dinner. Here's how a custom CRM & AI qualification flow books them automatically. Comment CRM.",
+  "beats": [
+    {"tag": "CUSTOM CRM + AI", "vo": "Most high-ticket buyers don't message at noon. They browse at eleven PM when your sales team is asleep.", "vis": "hero", "data": {"kicker": "AFTER-HOURS BUYERS", "serif": "11:30 PM", "sans": "PEAK INTENT.", "sub": "Waiting till morning loses 75% of leads."}},
+    {"tag": "LIVE QUALIFICATION", "vo": "Instead of making buyers wait, a custom AI workflow answers pricing, shares catalog photos, and books tomorrow's slot.", "vis": "chat", "data": {"title": "Automated Qualification", "messages": [["left", "11:42 PM — Looking for bridal collection?"], ["right", "11:42 PM — Sent catalog! Book 4 PM visit?"], ["left", "11:43 PM — Yes, confirmed for tomorrow!"]]}},
+    {"tag": "THE RESULT", "vo": "One showroom booked nineteen qualified visits in seven days — mostly between ten PM and two AM.", "vis": "stat", "data": {"kicker": "7-DAY IMPACT", "value": "19 VISITS", "sub": "Booked automatically while the team slept."}},
+    {"tag": "SEE THE WORKFLOW", "vo": "Want your calendar full by 9 AM? Comment CRM and I'll send the architecture.", "vis": "cta", "keyword": "CRM", "data": {"kicker": "24x7 PIPELINE", "keyword": "CRM", "sub": "Comment CRM to see the live flow."}}
+  ]
+}

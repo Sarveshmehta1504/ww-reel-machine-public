@@ -1,0 +1,17 @@
+{
+  "name": "boris-3d",
+  "displayName": "Boris 3D",
+  "version": "1.0.0",
+  "description": "One command for 15 code-built animation styles: shipped style engines, three.js pages rendered headless, or Blender through a Blender MCP connection. Voiceover, word-timed captions, sound mix and a numbered prompt library included.",
+  "author": {
+    "name": "Boris"
+  },
+  "keywords": [
+    "animation",
+    "three.js",
+    "blender",
+    "video",
+    "shorts",
+    "explainer"
+  ]
+}

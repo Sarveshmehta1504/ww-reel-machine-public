@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1080px; height: 1920px; overflow: hidden;
+    background: #080a10;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    color: #f8fafc;
+  }
+  canvas#gl {
+    position: absolute; inset: 0; width: 1080px; height: 1920px; display: block;
+  }
+  .hud {
+    position: absolute; inset: 0; pointer-events: none;
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: 52px 64px 120px;
+  }
+  .topbar {
+    display: flex; flex-direction: column; gap: 18px;
+  }
+  .prog-track {
+    width: 100%; height: 8px; border-radius: 999px;
+    background: rgba(255,255,255,0.12); overflow: hidden;
+  }
+  .prog-fill {
+    height: 100%; width: 0%; border-radius: 999px;
+    background: linear-gradient(90deg, #38bdf8, #facc15);
+  }
+  .meta-row {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 24px; font-weight: 800; letter-spacing: 1.5px;
+  }
+  .tag-pill {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 10px 22px; border-radius: 999px;
+    background: rgba(15, 23, 42, 0.78);
+    border: 1.5px solid rgba(250, 204, 21, 0.45);
+    color: #facc15;
+  }
+  .tag-dot { width: 10px; height: 10px; border-radius: 50%; background: #facc15; }
+  .handle { color: rgba(248, 250, 252, 0.65); }
+
+  .headline-wrap {
+    margin-top: 38px; text-align: center;
+    display: flex; flex-direction: column; align-items: center; gap: 10px;
+  }
+  .hl-line {
+    max-width: 940px; word-wrap: break-word;
+    line-height: 1.14; font-weight: 900;
+    text-shadow: 0 8px 28px rgba(0,0,0,0.85);
+  }
+  .hl-md { font-size: 48px; color: #f8fafc; }
+  .hl-hi { font-size: 62px; color: #facc15; }
+
+  .center-card-slot {
+    flex: 1; display: flex; align-items: flex-end; justify-content: center;
+    padding-bottom: 50px;
+  }
+  .glass-card {
+    width: 880px; max-width: 920px;
+    padding: 34px 40px; border-radius: 32px;
+    background: rgba(15, 20, 32, 0.78);
+    border: 2px solid rgba(56, 189, 248, 0.42);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.65), inset 0 1px 0 rgba(255,255,255,0.12);
+    text-align: center;
+  }
+  .card-big {
+    font-size: 56px; font-weight: 900; color: #facc15; margin-bottom: 10px;
+  }
+  .card-sub {
+    font-size: 28px; font-weight: 700; color: #e2e8f0; line-height: 1.35;
+  }
+  .split-row {
+    display: flex; gap: 24px; width: 920px;
+  }
+  .split-box {
+    flex: 1; padding: 28px 24px; border-radius: 26px; text-align: center;
+    background: rgba(15, 20, 32, 0.84);
+  }
+  .split-bad { border: 2px solid rgba(248, 113, 113, 0.6); }
+  .split-good { border: 2px solid rgba(52, 211, 153, 0.75); }
+  .split-lbl { font-size: 22px; font-weight: 800; letter-spacing: 1px; margin-bottom: 10px; }
+  .split-val { font-size: 38px; font-weight: 900; color: #fff; }
+
+  .caption-wrap {
+    display: flex; justify-content: center; width: 100%;
+  }
+  .caption-pill {
+    max-width: 920px; padding: 18px 34px; border-radius: 26px;
+    background: rgba(250, 246, 232, 0.96);
+    border: 4px solid #0f172a;
+    box-shadow: 0 14px 36px rgba(0,0,0,0.55);
+    font-size: 36px; font-weight: 800; color: #0f172a;
+    text-align: center; line-height: 1.35;
+    font-family: "Kohinoor Devanagari", "Devanagari MT", Arial, sans-serif;
+  }
+  .cap-word { display: inline-block; padding: 2px 8px; border-radius: 10px; margin: 0 2px; }
+  .cap-active { background: #facc15; color: #0f172a; }
+
+  .end-screen {
+    position: absolute; inset: 0; display: none;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 80px; text-align: center;
+  }
+  .end-box {
+    width: 860px; padding: 64px 48px; border-radius: 36px;
+    background: rgba(15, 20, 32, 0.85);
+    border: 2px solid rgba(250, 204, 21, 0.45);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.75);
+  }
+</style>
+</head>
+<body>
+<canvas id="gl" width="1080" height="1920"></canvas>
+
+<div class="hud" id="hud">
+  <div>
+    <div class="topbar">
+      <div class="prog-track"><div class="prog-fill" id="prog"></div></div>
+      <div class="meta-row">
+        <div class="tag-pill"><span class="tag-dot"></span><span id="tag">STORY</span></div>
+        <div class="handle">@web_wizard.in</div>
+      </div>
+    </div>
+    <div class="headline-wrap" id="headlines"></div>
+  </div>
+
+  <div class="center-card-slot" id="cardSlot"></div>
+
+  <div class="caption-wrap">
+    <div class="caption-pill" id="caption"></div>
+  </div>
+</div>
+
+<div class="end-screen" id="endScreen">
+  <div class="end-box">
+    <div style="font-size:58px;font-weight:900;letter-spacing:2px;color:#fff;">WEB WIZARD</div>
+    <div style="font-size:24px;font-weight:800;color:#38bdf8;margin-top:10px;letter-spacing:2px;">3D STORIES • AI SYSTEMS</div>
+    <div id="endKw" style="margin:42px auto 28px;width:540px;padding:24px 36px;border-radius:26px;background:#facc15;color:#0f172a;font-size:40px;font-weight:900;">COMMENT "AI" ↓</div>
+    <div style="font-size:28px;font-weight:700;color:#94a3b8;">@web_wizard.in • Follow for Part 2</div>
+  </div>
+</div>
+
+<script type="module">
+import * as THREE from './node_modules/three/build/three.module.js';
+
+const canvas = document.getElementById('gl');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+renderer.setSize(1080, 1920, false);
+renderer.setPixelRatio(1);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.15;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x080b14);
+scene.fog = new THREE.FogExp2(0x080b14, 0.055);
+
+const camera = new THREE.PerspectiveCamera(44, 1080 / 1920, 0.1, 100);
+camera.position.set(0, 0.4, 7.2);
+
+// Studio 3-point lighting
+scene.add(new THREE.AmbientLight(0x94a3b8, 0.9));
+const keyLight = new THREE.DirectionalLight(0x38bdf8, 2.8);
+keyLight.position.set(4, 6, 5);
+scene.add(keyLight);
+const rimLight = new THREE.DirectionalLight(0xfacc15, 2.4);
+rimLight.position.set(-5, 3, -3);
+scene.add(rimLight);
+const coreGlow = new THREE.PointLight(0x38bdf8, 4.0, 14);
+coreGlow.position.set(0, 0.4, 2);
+scene.add(coreGlow);
+
+// 3D Particle Starfield
+const pCount = 260;
+const pGeo = new THREE.BufferGeometry();
+const pPos = new Float32Array(pCount * 3);
+for (let i = 0; i < pCount; i++) {
+  pPos[i * 3] = (Math.random() - 0.5) * 14;
+  pPos[i * 3 + 1] = (Math.random() - 0.5) * 20;
+  pPos[i * 3 + 2] = (Math.random() - 0.5) * 10 - 2;
+}
+pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0x38bdf8, size: 0.06, transparent: true, opacity: 0.7 }));
+scene.add(particles);
+
+// Hero 3D Group (rebuilt or morphed per scene)
+const hero = new THREE.Group();
+hero.position.set(0, -0.05, 0);
+hero.scale.setScalar(0.86);
+scene.add(hero);
+
+// 1) 3D Smartphone + Floating Orbiting Cards
+const phoneGroup = new THREE.Group();
+const phoneBody = new THREE.Mesh(
+  new THREE.BoxGeometry(1.7, 3.3, 0.16),
+  new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.85, roughness: 0.22 })
+);
+const phoneScreen = new THREE.Mesh(
+  new THREE.PlaneGeometry(1.52, 3.05),
+  new THREE.MeshStandardMaterial({ color: 0x0f172a, emissive: 0x0284c7, emissiveIntensity: 0.45, roughness: 0.15 })
+);
+phoneScreen.position.z = 0.085;
+phoneGroup.add(phoneBody, phoneScreen);
+for (let i = 0; i < 3; i++) {
+  const card = new THREE.Mesh(
+    new THREE.BoxGeometry(1.35, 0.36, 0.05),
+    new THREE.MeshStandardMaterial({ color: i === 2 ? 0xfacc15 : 0x38bdf8, emissive: i === 2 ? 0xfacc15 : 0x0ea5e9, emissiveIntensity: 0.35, roughness: 0.2 })
+  );
+  card.position.set((i - 1) * 0.15, 0.7 - i * 0.6, 0.35 + i * 0.12);
+  phoneGroup.add(card);
+}
+hero.add(phoneGroup);
+
+// 2) 3D AI Core Icosahedron + Orbiting Rings
+const aiGroup = new THREE.Group();
+const coreMesh = new THREE.Mesh(
+  new THREE.IcosahedronGeometry(1.05, 1),
+  new THREE.MeshStandardMaterial({ color: 0x38bdf8, emissive: 0x0369a1, emissiveIntensity: 0.7, wireframe: true })
+);
+const innerSphere = new THREE.Mesh(
+  new THREE.SphereGeometry(0.68, 32, 32),
+  new THREE.MeshStandardMaterial({ color: 0xfacc15, emissive: 0xd97706, emissiveIntensity: 0.55, metalness: 0.7, roughness: 0.2 })
+);
+const ring1 = new THREE.Mesh(
+  new THREE.TorusGeometry(1.65, 0.045, 16, 80),
+  new THREE.MeshStandardMaterial({ color: 0xfacc15, emissive: 0xfacc15, emissiveIntensity: 0.5, metalness: 0.8, roughness: 0.2 })
+);
+const ring2 = new THREE.Mesh(
+  new THREE.TorusGeometry(2.05, 0.03, 16, 80),
+  new THREE.MeshStandardMaterial({ color: 0x38bdf8, emissive: 0x38bdf8, emissiveIntensity: 0.5 })
+);
+ring2.rotation.x = Math.PI / 3;
+aiGroup.add(coreMesh, innerSphere, ring1, ring2);
+hero.add(aiGroup);
+
+// 3) 3D Growth Bars
+const barsGroup = new THREE.Group();
+const bars = [];
+for (let i = 0; i < 5; i++) {
+  const h = 0.7 + i * 0.48;
+  const bar = new THREE.Mesh(
+    new THREE.BoxGeometry(0.36, h, 0.36),
+    new THREE.MeshStandardMaterial({ color: i === 4 ? 0xfacc15 : 0x34d399, emissive: i === 4 ? 0xca8a04 : 0x059669, emissiveIntensity: 0.35, metalness: 0.5, roughness: 0.25 })
+  );
+  bar.position.set((i - 2) * 0.62, h / 2 - 1.2, 0);
+  bars.push({ mesh: bar, targetH: h });
+  barsGroup.add(bar);
+}
+hero.add(barsGroup);
+
+// 4) 3D Split Panels
+const splitGroup = new THREE.Group();
+const leftPanel = new THREE.Mesh(
+  new THREE.BoxGeometry(1.45, 2.2, 0.12),
+  new THREE.MeshStandardMaterial({ color: 0x7f1d1d, emissive: 0xef4444, emissiveIntensity: 0.35, metalness: 0.4, roughness: 0.3 })
+);
+leftPanel.position.set(-1.1, 0, -0.2);
+leftPanel.rotation.y = 0.28;
+const rightPanel = new THREE.Mesh(
+  new THREE.BoxGeometry(1.45, 2.2, 0.12),
+  new THREE.MeshStandardMaterial({ color: 0x064e3b, emissive: 0x10b981, emissiveIntensity: 0.45, metalness: 0.5, roughness: 0.2 })
+);
+rightPanel.position.set(1.1, 0, 0.25);
+rightPanel.rotation.y = -0.28;
+splitGroup.add(leftPanel, rightPanel);
+hero.add(splitGroup);
+
+let SCRIPT = null;
+window.setScript = (s) => { SCRIPT = s; };
+
+window.renderAt = (t) => {
+  if (!SCRIPT) return;
+  const beats = SCRIPT.beats;
+  let bi = beats.length - 1;
+  for (let i = 0; i < beats.length; i++) {
+    if (t < beats[i].start + beats[i].dur) { bi = i; break; }
+  }
+  const bt = beats[bi];
+  const lt = t - bt.start;
+  const totalDur = beats[beats.length - 1].start + beats[beats.length - 1].dur;
+
+  // Background particles & camera motion
+  particles.rotation.y = t * 0.08;
+  particles.rotation.x = Math.sin(t * 0.2) * 0.06;
+  camera.position.x = Math.sin(t * 0.55) * 0.35;
+  camera.position.y = 0.35 + Math.cos(t * 0.4) * 0.15;
+  camera.lookAt(0, 0.15, 0);
+
+  const isEnd = bt.vis === 'end';
+  document.getElementById('hud').style.display = isEnd ? 'none' : 'flex';
+  document.getElementById('endScreen').style.display = isEnd ? 'flex' : 'none';
+
+  // Switch 3D hero object by beat vis
+  phoneGroup.visible = (bt.vis === 'char_phone' || bt.vis === 'char_shop');
+  aiGroup.visible = (bt.vis === 'story_cta' || bt.vis === 'end' || bt.vis === 'char_math');
+  barsGroup.visible = (bt.vis === 'char_win');
+  splitGroup.visible = (bt.vis === 'char_split');
+
+  phoneGroup.rotation.y = Math.sin(lt * 1.4) * 0.45;
+  phoneGroup.rotation.x = Math.cos(lt * 1.1) * 0.12;
+  phoneGroup.position.y = Math.sin(lt * 2.2) * 0.12;
+
+  coreMesh.rotation.y = t * 0.7;
+  coreMesh.rotation.x = t * 0.4;
+  ring1.rotation.z = t * 0.9;
+  ring1.rotation.x = Math.sin(t * 0.6) * 0.5;
+  ring2.rotation.y = -t * 0.8;
+
+  barsGroup.rotation.y = Math.sin(lt * 0.9) * 0.35;
+  const grow = Math.min(1, lt / 0.6);
+  bars.forEach((b, idx) => {
+    const s = Math.max(0.05, Math.min(1, grow * 1.3 - idx * 0.1));
+    b.mesh.scale.y = s;
+  });
+
+  splitGroup.rotation.y = Math.sin(lt * 0.8) * 0.18;
+
+  if (isEnd) {
+    const kw = beats.find(x => x.keyword || (x.data && x.data.keyword));
+    const k = kw ? (kw.keyword || kw.data.keyword) : 'AI';
+    document.getElementById('endKw').textContent = `COMMENT "${k}" ↓`;
+    renderer.render(scene, camera);
+    return;
+  }
+
+  // HUD updates
+  document.getElementById('prog').style.width = `${Math.min(100, (t / totalDur) * 100)}%`;
+  document.getElementById('tag').textContent = (bt.tag || 'STORY').toUpperCase();
+
+  const hl = document.getElementById('headlines');
+  hl.innerHTML = '';
+  (bt.lines || []).forEach(row => {
+    row.forEach(([txt, st]) => {
+      const div = document.createElement('div');
+      div.className = `hl-line ${st === 'hi' ? 'hl-hi' : 'hl-md'}`;
+      div.textContent = txt;
+      hl.appendChild(div);
+    });
+  });
+
+  // Center floating data card
+  const slot = document.getElementById('cardSlot');
+  const d = bt.data || {};
+  if (bt.vis === 'char_split') {
+    slot.innerHTML = `<div class="split-row">
+      <div class="split-box split-bad"><div class="split-lbl" style="color:#f87171">${d.left_title || 'BEFORE'}</div><div class="split-val">${d.left_val || ''}</div></div>
+      <div class="split-box split-good"><div class="split-lbl" style="color:#34d399">${d.right_title || 'AFTER'}</div><div class="split-val">${d.right_val || ''}</div></div>
+    </div>`;
+  } else if (d.big_num || d.badge || (d.notifs && d.notifs.length)) {
+    const big = d.big_num || d.badge || (d.notifs ? d.notifs[0] : '');
+    const sub = d.sub || (d.sub1 ? `${d.sub1} • ${d.sub2 || ''}` : (d.notifs && d.notifs[1] ? d.notifs.slice(1).join('  |  ') : ''));
+    slot.innerHTML = `<div class="glass-card"><div class="card-big">${big}</div>${sub ? `<div class="card-sub">${sub}</div>` : ''}</div>`;
+  } else if (bt.vis === 'story_cta') {
+    slot.innerHTML = `<div class="glass-card"><div class="card-big">COMMENT "${d.keyword || 'AI'}"</div><div class="card-sub">${d.sub || ''}</div></div>`;
+  } else {
+    slot.innerHTML = '';
+  }
+
+  // Rolling 5-word Hindi/English caption
+  const words = (bt.vo || '').split(/\s+/).filter(Boolean);
+  const capEl = document.getElementById('caption');
+  if (!words.length) {
+    capEl.style.display = 'none';
+  } else {
+    capEl.style.display = 'block';
+    const p = Math.max(0, Math.min(1, lt / Math.max(0.4, bt.dur)));
+    const idx = Math.min(words.length - 1, Math.floor(p * words.length));
+    const start = Math.floor(idx / 5) * 5;
+    const chunk = words.slice(start, start + 5);
+    capEl.innerHTML = chunk.map((w, i) => `<span class="cap-word ${start + i === idx ? 'cap-active' : ''}">${w}</span>`).join(' ');
+  }
+
+  renderer.render(scene, camera);
+};
+</script>
+</body>
+</html>

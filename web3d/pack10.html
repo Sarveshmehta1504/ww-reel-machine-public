@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+
+  .bg { position: absolute; inset: 0; display: none; }
+  /* 1: noir_gold */
+  .bg-noir_gold { background: radial-gradient(circle at 50% 35%, #1f1b14 0%, #0b0b0d 72%); }
+  /* 2: blueprint */
+  .bg-blueprint { background-color: #071324; background-image: linear-gradient(rgba(56,189,248,0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(56,189,248,0.12) 1px, transparent 1px); background-size: 64px 64px; }
+  /* 3: cream_pin */
+  .bg-cream_pin { background: #f8f6ef; }
+  /* 4: emerald_lux */
+  .bg-emerald_lux { background: radial-gradient(circle at 50% 45%, rgba(255,255,255,0.7) 0%, rgba(214,218,210,0.25) 45%, rgba(12,24,18,0.9) 100%), radial-gradient(#7d857b 2px, transparent 2px); background-color: #d6dad2; background-size: 100% 100%, 54px 54px; }
+  /* 5: studio_white */
+  .bg-studio_white { background: #ffffff; }
+  /* 6: silver_dot */
+  .bg-silver_dot { background-color: #e6e8ec; background-image: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.8) 0%, transparent 65%), radial-gradient(#aeb4be 1.8px, transparent 1.8px); background-size: 100% 100%, 34px 34px; }
+  /* 7: crimson_alert */
+  .bg-crimson_alert { background: radial-gradient(circle at 50% 35%, #2a0d12 0%, #0d090b 75%); }
+  /* 8: midnight_chat */
+  .bg-midnight_chat { background: linear-gradient(160deg, #090d1a 0%, #0f172a 55%, #062822 100%); }
+  /* 9: amber_math */
+  .bg-amber_math { background: radial-gradient(circle at 50% 40%, #1c2420 0%, #0e1110 75%); }
+  /* 10: cobalt_3d */
+  .bg-cobalt_3d { background: radial-gradient(circle at 50% 30%, #172554 0%, #050816 78%); }
+
+  .decor { position: absolute; inset: 0; pointer-events: none; display: none; }
+
+  .stage {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: 68px 80px 118px;
+  }
+  .top-row { display: flex; justify-content: space-between; align-items: center; font-size: 22px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase; }
+  .prog-line { width: 100%; height: 5px; border-radius: 5px; margin-top: 16px; overflow: hidden; background: rgba(128,128,128,0.25); }
+  .prog-fill { height: 100%; width: 0%; }
+
+  .center { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; perspective: 1200px; }
+
+  .kicker { font-size: 28px; font-weight: 800; letter-spacing: 2px; margin-bottom: 14px; text-transform: uppercase; }
+  .hero-serif { font-family: Georgia, serif; font-style: italic; font-weight: 700; font-size: 80px; line-height: 1.08; text-align: center; }
+  .hero-sans { font-weight: 900; font-size: 72px; line-height: 1.08; letter-spacing: -1.5px; text-align: center; margin-top: 10px; }
+  .hero-sub { font-size: 30px; font-weight: 500; line-height: 1.4; text-align: center; margin-top: 24px; max-width: 820px; }
+
+  .card {
+    width: 840px; padding: 48px 46px; border-radius: 28px;
+    box-shadow: 0 36px 80px rgba(0,0,0,0.28); text-align: center;
+  }
+  .list-box { width: 840px; }
+  .list-row {
+    display: flex; align-items: center; gap: 26px; padding: 28px 36px; margin-bottom: 20px;
+    border-radius: 22px; box-shadow: 0 18px 40px rgba(0,0,0,0.14);
+  }
+  .list-num { font-family: Georgia, serif; font-style: italic; font-weight: 800; font-size: 46px; width: 64px; }
+  .list-txt { font-size: 34px; font-weight: 800; text-align: left; }
+
+  .pinned {
+    position: relative; width: 660px; padding: 62px 54px 54px;
+    background: #8a8d8f; color: #fff; box-shadow: 0 38px 75px rgba(0,0,0,0.28);
+  }
+  .pushpin {
+    position: absolute; top: -22px; left: 50%; transform: translateX(-50%);
+    width: 54px; height: 54px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #ff5a5a, #b91c1c 70%, #7f1d1d);
+    box-shadow: 0 12px 18px rgba(0,0,0,0.42);
+  }
+
+  .chat-wrap { width: 840px; display: flex; flex-direction: column; gap: 20px; }
+  .bubble { padding: 26px 34px; border-radius: 26px; font-size: 32px; font-weight: 700; max-width: 78%; box-shadow: 0 16px 36px rgba(0,0,0,0.25); }
+  .b-left { align-self: flex-start; background: #1e293b; color: #f8fafc; border: 1.5px solid #334155; }
+  .b-right { align-self: flex-end; background: #065f46; color: #ecfdf5; border: 1.5px solid #34d399; }
+
+  .stat-big { font-size: 106px; font-weight: 900; line-height: 1.05; margin: 14px 0; }
+
+  .cap-box { text-align: center; min-height: 90px; display: flex; align-items: center; justify-content: center; }
+  .cap-text {
+    display: inline-block; max-width: 900px; padding: 12px 26px; border-radius: 14px;
+    background: rgba(15, 15, 18, 0.92); color: #f8fafc;
+    font-size: 30px; font-weight: 700; line-height: 1.35; box-shadow: 0 10px 28px rgba(0,0,0,0.2);
+  }
+  .cap-hi { color: #facc15; }
+
+  .end-wrap {
+    position: absolute; inset: 0; display: none;
+    flex-direction: column; align-items: center; justify-content: center;
+    background: #111215; color: #f4f3ee; text-align: center; padding: 90px;
+  }
+</style>
+</head>
+<body>
+
+<div class="bg bg-noir_gold" id="bg_noir_gold"></div>
+<div class="bg bg-blueprint" id="bg_blueprint"></div>
+<div class="bg bg-cream_pin" id="bg_cream_pin"></div>
+<div class="bg bg-emerald_lux" id="bg_emerald_lux"></div>
+<div class="bg bg-studio_white" id="bg_studio_white"></div>
+<div class="bg bg-silver_dot" id="bg_silver_dot"></div>
+<div class="bg bg-crimson_alert" id="bg_crimson_alert"></div>
+<div class="bg bg-midnight_chat" id="bg_midnight_chat"></div>
+<div class="bg bg-amber_math" id="bg_amber_math"></div>
+<div class="bg bg-cobalt_3d" id="bg_cobalt_3d"></div>
+
+<!-- Theme-specific ambient decor -->
+<svg class="decor" id="dec_cream_pin" viewBox="0 0 1080 1920">
+  <path d="M 180 -60 Q 640 720 480 1120 T 980 2020" fill="none" stroke="rgba(0,0,0,0.13)" stroke-width="115" stroke-linecap="round"/>
+</svg>
+<div class="decor" id="dec_studio_white">
+  <div style="position:absolute;top:-120px;right:-120px;width:460px;height:460px;background:#0d0d0d;border-radius:0 0 0 420px;"></div>
+</div>
+<div class="decor" id="dec_noir_gold">
+  <div style="position:absolute;top:240px;left:50%;transform:translateX(-50%);width:720px;height:720px;border-radius:50%;border:2px solid rgba(230,194,122,0.16);"></div>
+</div>
+
+<div class="stage" id="stage">
+  <div>
+    <div class="top-row" id="topRow"><span id="brandLeft">WEB WIZARD</span><span>@web_wizard.in</span></div>
+    <div class="prog-line"><div class="prog-fill" id="prog"></div></div>
+  </div>
+  <div class="center" id="center"></div>
+  <div class="cap-box"><div class="cap-text" id="caption"></div></div>
+</div>
+
+<div class="end-wrap" id="endScreen">
+  <img src="./ww_logo.png" style="width:520px;max-width:85%;height:auto;margin-bottom:24px;" />
+  <div style="font-family:Georgia,serif;font-style:italic;font-size:32px;color:#a3a3a3;margin-bottom:10px;">Story + Strategy + Systems</div>
+  <div id="endCta" style="margin:36px 0 30px;padding:24px 52px;border-radius:999px;background:#f4f3ee;color:#141414;font-size:38px;font-weight:900;">DM "SCALE" ↓</div>
+  <div style="font-size:28px;font-weight:600;color:#a3a3a3;">@web_wizard.in  •  web-wizard.in</div>
+</div>
+
+<script>
+const PAL = {
+  noir_gold:     { dark: true,  fg: '#f5f2eb', acc: '#e6c27a', cardBg: '#18181b', cardBd: '#e6c27a', sub: '#a1a1aa' },
+  blueprint:     { dark: true,  fg: '#f0f9ff', acc: '#38bdf8', cardBg: '#0c1e35', cardBd: '#38bdf8', sub: '#94a3b8' },
+  cream_pin:     { dark: false, fg: '#141414', acc: '#0f5132', cardBg: '#ffffff', cardBd: '#d4d4d8', sub: '#52525b' },
+  emerald_lux:   { dark: false, fg: '#141414', acc: '#0f5132', cardBg: '#ffffff', cardBd: '#0f5132', sub: '#3f3f46' },
+  studio_white:  { dark: false, fg: '#111111', acc: '#111111', cardBg: '#f4f4f5', cardBd: '#111111', sub: '#52525b' },
+  silver_dot:    { dark: false, fg: '#141414', acc: '#2563eb', cardBg: '#ffffff', cardBd: '#cbd5e1', sub: '#475569' },
+  crimson_alert: { dark: true,  fg: '#fef2f2', acc: '#f87171', cardBg: '#1c1014', cardBd: '#ef4444', sub: '#fca5a5' },
+  midnight_chat: { dark: true,  fg: '#ecfdf5', acc: '#34d399', cardBg: '#0f172a', cardBd: '#34d399', sub: '#94a3b8' },
+  amber_math:    { dark: true,  fg: '#fefce8', acc: '#facc15', cardBg: '#161b18', cardBd: '#facc15', sub: '#a3a3a3' },
+  cobalt_3d:     { dark: true,  fg: '#eff6ff', acc: '#60a5fa', cardBg: '#0f172a', cardBd: '#60a5fa', sub: '#93c5fd' },
+};
+
+let SCRIPT = null;
+window.setScript = (s) => {
+  SCRIPT = s;
+  const th = s.theme || 'noir_gold';
+  Object.keys(PAL).forEach(k => {
+    document.getElementById('bg_' + k).style.display = (k === th) ? 'block' : 'none';
+  });
+  ['cream_pin', 'studio_white', 'noir_gold'].forEach(k => {
+    document.getElementById('dec_' + k).style.display = (k === th) ? 'block' : 'none';
+  });
+  const p = PAL[th];
+  document.getElementById('topRow').style.color = p.dark ? '#cbd5e1' : '#333333';
+  document.getElementById('prog').style.background = p.acc;
+};
+
+function easeOut(t) { t = Math.max(0, Math.min(1, t)); return 1 - Math.pow(1 - t, 3); }
+
+window.renderAt = (t) => {
+  if (!SCRIPT) return;
+  const beats = SCRIPT.beats;
+  let bi = beats.length - 1;
+  for (let i = 0; i < beats.length; i++) {
+    if (t < beats[i].start + beats[i].dur) { bi = i; break; }
+  }
+  const bt = beats[bi];
+  const lt = t - bt.start;
+  const totalDur = beats[beats.length - 1].start + beats[beats.length - 1].dur;
+  const th = SCRIPT.theme || 'noir_gold';
+  const P = PAL[th];
+
+  const isEnd = bt.vis === 'end';
+  document.getElementById('stage').style.display = isEnd ? 'none' : 'flex';
+  document.getElementById('endScreen').style.display = isEnd ? 'flex' : 'none';
+
+  if (isEnd) {
+    const kw = beats.find(x => x.keyword || (x.data && x.data.keyword));
+    document.getElementById('endCta').textContent = `DM "${kw ? (kw.keyword || kw.data.keyword) : 'SCALE'}" ↓`;
+    return;
+  }
+
+  document.getElementById('prog').style.width = `${Math.min(100, (t / totalDur) * 100)}%`;
+  document.getElementById('brandLeft').textContent = (bt.tag || 'WEB WIZARD').toUpperCase();
+
+  const a = easeOut(lt / 0.30);
+  const fy = Math.sin(lt * 2.2) * 8;
+  const ty = Math.cos(lt * 1.3) * 4.5;
+  const d = bt.data || {};
+  const vis = bt.vis;
+  const c = document.getElementById('center');
+
+  if (vis === 'hero') {
+    c.innerHTML = `<div style="opacity:${a};transform:translateY(${(1-a)*34+fy}px);text-align:center;">
+      <div class="kicker" style="color:${P.acc}">${d.kicker || ''}</div>
+      <div class="hero-serif" style="color:${P.fg}">${d.serif || ''}</div>
+      <div class="hero-sans" style="color:${P.acc}">${d.sans || ''}</div>
+      ${d.sub ? `<div class="hero-sub" style="color:${P.sub}">${d.sub}</div>` : ''}
+    </div>`;
+  } else if (vis === 'pinned') {
+    const rows = (d.items || []).map((it, idx) => {
+      const ra = easeOut((lt - 0.1 - idx * 0.15) / 0.25);
+      return `<div style="display:flex;align-items:center;gap:20px;font-size:38px;font-weight:700;margin-bottom:24px;opacity:${ra};transform:translateX(${(1-ra)*24}px)">
+        <span style="width:48px;height:48px;border-radius:50%;background:rgba(0,0,0,0.25);display:inline-flex;align-items:center;justify-content:center;font-size:26px;">✕</span><span>${it}</span>
+      </div>`;
+    }).join('');
+    c.innerHTML = `<div class="pinned" style="opacity:${a};transform:translateY(${(1-a)*36+fy}px) rotateZ(-1.2deg)">
+      <div class="pushpin"></div>
+      <div style="font-size:68px;font-weight:800;text-align:center;padding-bottom:20px;border-bottom:6px solid #262626;margin-bottom:32px;">${d.title || ''}</div>
+      ${rows}
+    </div>`;
+  } else if (vis === 'list') {
+    const rows = (d.items || []).map((it, idx) => {
+      const ra = easeOut((lt - 0.08 - idx * 0.16) / 0.24);
+      return `<div class="list-row" style="background:${P.cardBg};border:2px solid ${P.cardBd};opacity:${ra};transform:translateY(${(1-ra)*26}px)">
+        <div class="list-num" style="color:${P.acc}">${idx + 1}.</div>
+        <div class="list-txt" style="color:${P.fg}">${it}</div>
+      </div>`;
+    }).join('');
+    c.innerHTML = `<div class="hero-serif" style="font-size:60px;color:${P.fg};margin-bottom:32px;opacity:${a}">${d.title || ''}</div><div class="list-box">${rows}</div>`;
+  } else if (vis === 'stat') {
+    c.innerHTML = `<div class="card" style="background:${P.cardBg};border:2.5px solid ${P.cardBd};opacity:${a};transform:translateY(${(1-a)*34+fy}px) rotateY(${ty}deg)">
+      <div class="kicker" style="color:${P.acc}">${d.kicker || ''}</div>
+      <div class="stat-big" style="color:${P.fg}">${d.value || ''}</div>
+      <div class="hero-sub" style="color:${P.sub};margin-top:12px;">${d.sub || ''}</div>
+    </div>`;
+  } else if (vis === 'chat') {
+    const ms = (d.messages || []).map(([side, txt], idx) => {
+      const ra = easeOut((lt - 0.1 - idx * 0.25) / 0.25);
+      return `<div class="bubble ${side === 'right' ? 'b-right' : 'b-left'}" style="opacity:${ra};transform:translateY(${(1-ra)*20}px)">${txt}</div>`;
+    }).join('');
+    c.innerHTML = `<div class="hero-serif" style="font-size:56px;color:${P.fg};margin-bottom:34px;opacity:${a}">${d.title || ''}</div><div class="chat-wrap">${ms}</div>`;
+  } else if (vis === 'cta') {
+    c.innerHTML = `<div class="card" style="background:#141417;border:2.5px solid ${P.acc};color:#fff;opacity:${a};transform:translateY(${(1-a)*30+fy}px) rotateY(${ty}deg)">
+      <img src="./ww_logo.png" style="width:320px;height:auto;margin:0 auto 22px;display:block;" />
+      <div class="kicker" style="color:${P.acc}">${d.kicker || 'WEB WIZARD'}</div>
+      <div class="hero-sans" style="color:#ffffff;font-size:62px;">DM “${d.keyword || 'SCALE'}”</div>
+      <div class="hero-sub" style="color:#d4d4d8;margin-top:18px;">${d.sub || ''}</div>
+    </div>`;
+  }
+
+  const words = (bt.vo || '').split(/\s+/).filter(Boolean);
+  const cap = document.getElementById('caption');
+  if (!words.length) { cap.style.display = 'none'; }
+  else {
+    cap.style.display = 'inline-block';
+    const p = Math.max(0, Math.min(1, lt / Math.max(0.4, bt.dur)));
+    const idx = Math.min(words.length - 1, Math.floor(p * words.length));
+    const start = Math.floor(idx / 6) * 6;
+    const chunk = words.slice(start, start + 6);
+    cap.innerHTML = chunk.map((w, i) => `<span class="${start + i === idx ? 'cap-hi' : ''}">${w}</span>`).join(' ');
+  }
+};
+</script>
+</body>
+</html>

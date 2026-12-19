@@ -1,0 +1,36 @@
+{
+  "name": "Aarav",
+  "age": 28,
+  "role": "Indian small-business tech founder & relatable explainer",
+  "face_structure": "warm medium-tan skin, sharp jawline, neat short beard, expressive dark brown eyes, warm confident smile",
+  "hair": "thick dark-black textured hair, neatly styled side part",
+  "wardrobe": "navy knit overshirt over a crisp charcoal crew-neck tee, brushed steel wristwatch on left wrist",
+  "accessories": "matte black thin-rim glasses (optional studio look), sleek dark-mode smartphone",
+  "color_palette": [
+    "deep navy #0F172A",
+    "warm amber #F59E0B",
+    "crisp white #F8FAFC"
+  ],
+  "voice_tone": "conversational Hinglish/Hindi, energetic 160 WPM, clear articulation",
+  "style_guide": "cinematic 35mm shallow depth of field, warm studio key light, subtle rim light, vertical 9:16 framing, no text or watermarks",
+  "handle": "@Aarav",
+  "language": "hi-en",
+  "personality": "Warm, sharp, relatable Indian tech founder explaining AI automation.",
+  "portrait_prompt": "Aarav, a 28-year-old Indian tech founder with warm medium-tan skin, neat short beard, thick dark-black textured hair, wearing a navy knit overshirt over a charcoal crew-neck tee and a brushed steel wristwatch, cinematic 35mm shallow depth of field, warm studio key light, vertical 9:16 portrait, no on-screen text.",
+  "full_body_prompt": "Full body studio shot of Aarav, 28-year-old Indian tech founder, navy knit overshirt, charcoal tee, dark chinos, white minimalist sneakers, confident relaxed posture, warm studio lighting, vertical 9:16, no text.",
+  "prompt_anchor": "Aarav, a 28-year-old Indian tech founder with warm medium-tan skin, neat short beard, thick dark-black textured hair, wearing a navy knit overshirt over a charcoal crew-neck tee and a brushed steel wristwatch, cinematic 35mm shallow depth of field, warm studio key light, vertical 9:16 portrait, no on-screen text.",
+  "portrait_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/aarav/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/aarav/full_body.png",
+  "flow_character_id": "c313f140-50ad-41a8-acfe-d987e1569eae",
+  "flow_character_url": "https://flow.google.com/project/51dfbdac-debd-4097-92d8-ee483a7e0bb3/character/c313f140-50ad-41a8-acfe-d987e1569eae",
+  "voice": {
+    "saved_name": "Aarav",
+    "base_voice": "Achird",
+    "tone": "warm, confident, energetic Hinglish",
+    "pitch": "mid",
+    "pacing": "crisp conversational",
+    "language": "hi-en",
+    "sample_dialogue": "Namaste! Aaj main aapko ek aisi cheez dikhaunga jo aapka kaam aasaan kar degi."
+  },
+  "locked": false
+}

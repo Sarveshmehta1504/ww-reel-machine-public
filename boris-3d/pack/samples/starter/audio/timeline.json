@@ -1,0 +1,9 @@
+[
+ {"text": "Every style starts somewhere.", "s": 0.3, "e": 1.8, "words": [
+  {"w": "Every", "s": 0.30, "e": 0.55}, {"w": "style", "s": 0.55, "e": 0.90}, {"w": "starts", "s": 0.90, "e": 1.25},
+  {"w": "somewhere.", "s": 1.25, "e": 1.80}]},
+ {"text": "This frame holds a palette, and simple shapes.", "s": 2.2, "e": 4.9, "words": [
+  {"w": "This", "s": 2.20, "e": 2.40}, {"w": "frame", "s": 2.40, "e": 2.75}, {"w": "holds", "s": 2.75, "e": 3.05},
+  {"w": "a", "s": 3.05, "e": 3.15}, {"w": "palette,", "s": 3.15, "e": 3.70}, {"w": "and", "s": 3.85, "e": 4.00},
+  {"w": "simple", "s": 4.00, "e": 4.35}, {"w": "shapes.", "s": 4.35, "e": 4.90}]}
+]

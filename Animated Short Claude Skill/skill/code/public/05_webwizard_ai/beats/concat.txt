@@ -1,0 +1,8 @@
+file '/path/to/ww-reel-machine/Animated Short Claude Skill/skill/code/public/05_webwizard_ai/beats/hook_clean.wav'
+file '/path/to/ww-reel-machine/Animated Short Claude Skill/skill/code/public/05_webwizard_ai/beats/gap.wav'
+file '/path/to/ww-reel-machine/Animated Short Claude Skill/skill/code/public/05_webwizard_ai/beats/rival_clean.wav'
+file '/path/to/ww-reel-machine/Animated Short Claude Skill/skill/code/public/05_webwizard_ai/beats/gap.wav'
+file '/path/to/ww-reel-machine/Animated Short Claude Skill/skill/code/public/05_webwizard_ai/beats/mech_clean.wav'
+file '/path/to/ww-reel-machine/Animated Short Claude Skill/skill/code/public/05_webwizard_ai/beats/gap.wav'
+file '/path/to/ww-reel-machine/Animated Short Claude Skill/skill/code/public/05_webwizard_ai/beats/payoff_clean.wav'
+file '/path/to/ww-reel-machine/Animated Short Claude Skill/skill/code/public/05_webwizard_ai/beats/tail.wav'

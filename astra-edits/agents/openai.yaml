@@ -1,0 +1,5 @@
+interface:
+  display_name: "Astra Edits"
+  short_description: "Make a beat-synced 3D film or edit your own clips"
+  default_prompt: "Use $astra-edits to turn my clips into a vertical edit with a clean loop, then render a preview and a finished MP4."
+  brand_color: "#A11326"

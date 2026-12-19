@@ -1,0 +1,8 @@
+[
+ {"text": "In Brellow, every clock ran eleven minutes late.", "s": 0.25, "e": 3.45, "words": [
+  {"w": "In", "s": 0.25, "e": 0.40}, {"w": "Brellow,", "s": 0.40, "e": 0.95}, {"w": "every", "s": 1.10, "e": 1.40},
+  {"w": "clock", "s": 1.40, "e": 1.80}, {"w": "ran", "s": 1.80, "e": 2.00}, {"w": "eleven", "s": 2.00, "e": 2.45},
+  {"w": "minutes", "s": 2.45, "e": 2.90}, {"w": "late.", "s": 2.90, "e": 3.45}]},
+ {"text": "On purpose.", "s": 3.85, "e": 4.60, "words": [
+  {"w": "On", "s": 3.85, "e": 4.00}, {"w": "purpose.", "s": 4.00, "e": 4.60}]}
+]

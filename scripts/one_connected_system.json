@@ -1,0 +1,172 @@
+{
+ "title": "1 Business, 4 Alag Teams?",
+ "caption": "4 alag vendors, 4 alag strategies — aur leads gayab. Web Wizard deta hai ek connected system: Website + Custom CRM + WhatsApp AI + Meta Ads. Comment SCALE!",
+ "beats": [
+  {
+   "vo": "एक बिज़नेस, और चार अलग वेंडर्स? ये कन्फ्यूज़न बंद कीजिए।",
+   "lines": [
+    [
+     ["1 business,", "ser"]
+    ],
+    [
+     ["4 ALAG", "hi"],
+     ["teams?", "md"]
+    ]
+   ],
+   "vis": "puzzle"
+  },
+  {
+   "vo": "कोई वेबसाइट बना रहा है, कोई एड्स चला रहा है, और लीड्स बीच में गायब हो रही हैं।",
+   "lines": [
+    [
+     ["Website, Ads, CRM...", "sm"]
+    ],
+    [
+     ["LEADS", "hi"],
+     ["gayab ho rahi hain.", "sm"]
+    ]
+   ],
+   "vis": "bars"
+  },
+  {
+   "vo": "कस्टमर व्हाट्सएप पर प्राइस पूछता है, और रिप्लाई दो घंटे बाद जाता है।",
+   "lines": [
+    [
+     ["Customer", "sm"],
+     ["DM", "him"],
+     ["karta hai,", "sm"]
+    ],
+    [
+     ["reply 2 ghante baad.", "ser"]
+    ]
+   ],
+   "vis": "chat"
+  },
+  {
+   "vo": "नतीजा? वही कस्टमर आपके कॉम्पिटिटर से ऑर्डर कर लेता है।",
+   "lines": [
+    [
+     ["Nateeja?", "ser"]
+    ],
+    [
+     ["COMPETITOR", "hi"],
+     ["le gaya order.", "md"]
+    ]
+   ],
+   "vis": "comp"
+  },
+  {
+   "vo": "वेब विज़ार्ड लाता है सब कुछ एक कनेक्टेड सिस्टम में।",
+   "lines": [
+    [
+     ["Web Wizard:", "ser"]
+    ],
+    [
+     ["ONE CONNECTED", "hi"]
+    ],
+    [
+     ["system.", "big"]
+    ]
+   ],
+   "vis": "grid"
+  },
+  {
+   "vo": "पहला, एक तेज़, प्रीमियम वेबसाइट जो गूगल पर रैंक करे।",
+   "lines": [
+    [
+     ["01 /", "ser"],
+     ["WEBSITE", "him"]
+    ],
+    [
+     ["Google par dikhe, fast khule.", "sm"]
+    ]
+   ],
+   "vis": "search"
+  },
+  {
+   "vo": "दूसरा, कस्टम सी आर एम और बिलिंग, जहाँ हर कस्टमर का डेटा सेफ रहे।",
+   "lines": [
+    [
+     ["02 /", "ser"],
+     ["CUSTOM CRM", "him"]
+    ],
+    [
+     ["Billing, stock, sab ek app mein.", "sm"]
+    ]
+   ],
+   "vis": "stack"
+  },
+  {
+   "vo": "तीसरा, व्हाट्सएप ए आई चैटबॉट, और मेटा एड्स जो चौबीस घंटे लीड्स लाएं।",
+   "lines": [
+    [
+     ["03 /", "ser"],
+     ["AI + ADS", "him"]
+    ],
+    [
+     ["24x7 auto-reply aur leads.", "sm"]
+    ]
+   ],
+   "vis": "list",
+   "data": {
+    "items": [
+     "Fast Website & SEO",
+     "Custom CRM + Billing",
+     "24x7 WhatsApp AI Bot",
+     "Meta Ads & Reels"
+    ]
+   }
+  },
+  {
+   "vo": "एक टीम, एक स्ट्रैटेजी। क्लाइंट्स की कॉस्ट पर लीड सत्तर प्रतिशत तक कम हुई।",
+   "lines": [
+    [
+     ["Ek team,", "ser"],
+     ["REAL", "hi"],
+     ["result.", "md"]
+    ]
+   ],
+   "vis": "stat",
+   "data": {
+    "label": "COST PER LEAD",
+    "value": "-70%",
+    "sub": "One team. One connected system."
+   }
+  },
+  {
+   "vo": "अलग-अलग टूल्स पर पैसे और टाइम बर्बाद करना अभी रोकें।",
+   "lines": [
+    [
+     ["Alag tools par", "sm"]
+    ],
+    [
+     ["PAISA BARBAAD", "hi"]
+    ],
+    [
+     ["band karein.", "md"]
+    ]
+   ],
+   "vis": "shock"
+  },
+  {
+   "vo": "नीचे कमेंट में स्केल लिखें, या अभी हमें कॉल करें।",
+   "lines": [
+    [
+     ["Comment mein", "sm"]
+    ],
+    [
+     ["“SCALE”", "hi"],
+     ["likhein.", "sm"]
+    ],
+    [
+     ["Hum batayenge.", "ser"]
+    ]
+   ],
+   "vis": "cta",
+   "keyword": "SCALE",
+   "data": {
+    "keyword": "SCALE"
+   }
+  }
+ ]
+}

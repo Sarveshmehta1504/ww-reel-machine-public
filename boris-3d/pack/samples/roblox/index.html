@@ -1,0 +1,18 @@
+<!doctype html>
+<!-- Runner for the rbx engine (it has its own boot / ready / renderAt contract, not the host page's).
+     Defines window.FILM and window.renderAt(t), the contract of preview.mjs / render.mjs. -->
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block;width:1080px;height:1920px}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head><body>
+<script type="module">
+const P = await (await fetch('./project.json', { cache: 'no-store' })).json();
+const E = await import('./engine.js');
+await E.boot(new URL('./', location.href).href);
+for (const m of P.scenes || []) await import(`./scenes/${m}.js`);
+const dur = await E.ready();
+window.FILM = { width: E.W, height: E.H, fps: 30, duration: +P.end || dur };
+window.renderAt = (t) => { E.renderAt(t); };
+window.__rbx = { state: E.state, poseAt: E.poseAt, collidables: E.collidables, THREE: E.THREE, CAMDEF: E.CAMDEF };
+</script>
+</body></html>

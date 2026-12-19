@@ -1,0 +1,7 @@
+GSAP is not bundled in this kit (its licence is the GreenSock standard licence, which we do not redistribute).
+It is free to use. Get it once:
+
+  npm install gsap
+  copy node_modules/gsap/dist/gsap.min.js into this folder (the file must be named gsap.min.js)
+
+The templates load it from this vendor folder; nothing is fetched from the internet at render time.

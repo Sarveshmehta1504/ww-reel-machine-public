@@ -1,0 +1,22 @@
+{
+  "name": "AARAV",
+  "chip": [
+    250,
+    204,
+    21
+  ],
+  "skin": [
+    229,
+    161,
+    119
+  ],
+  "sleeve": [
+    124,
+    58,
+    237
+  ],
+  "long_sleeve": false,
+  "head_h": 340,
+  "head_dy": 10,
+  "torso_w": 260
+}

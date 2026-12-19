@@ -1,0 +1,352 @@
+{
+ "title": "The Silent Lake",
+ "event": "Lake Nyos disaster, northwest Cameroon, 21 August 1986: a limnic eruption released a cloud of carbon dioxide that killed 1,746 people and 3,500 livestock in one night.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+  "https://www.britannica.com/place/Lake-Nyos",
+  "https://www.usgs.gov/volcanoes/lake-nyos (USGS: Lake Nyos, Cameroon)",
+  "Kling et al. 1987, 'The 1986 Lake Nyos gas disaster in Cameroon, West Africa', Science 236:169-175",
+  "https://en.wikipedia.org/wiki/Lake_Kivu (2,000x larger, ~2 million people in the basin)"
+ ],
+ "accent": "#F2B33D",
+ "voice": {
+  "provider": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_multilingual_v2"
+ },
+ "music": {
+  "key": "D",
+  "bpm": 78,
+  "mood": "eerie"
+ },
+ "hook": "In 1986, a lake killed 1,746 people in a single night.",
+ "hook_keys": [
+  "1986,",
+  "1,746"
+ ],
+ "card": {
+  "place": "LAKE NYOS, CAMEROON",
+  "year": "1986",
+  "seconds": 2.8
+ },
+ "end": {
+  "title": "THE SILENT LAKE",
+  "sub": "LAKE NYOS  \u00b7  1986",
+  "seconds": 3.2
+ },
+ "style": "Flat 2D vector animation still, like a modern animated dark-history short made in Moho or Adobe Character Animator: everything built from simple smooth vector shapes with clean soft gradients (a 2.5D cut-out puppet look), minimal texture, no brush strokes, no painterly detail, no black outlines. Characters have simplified rounded faces, large glossy expressive eyes with bright catch-lights, small simple noses and mouths, smooth gradient-shaded skin and clothes. Backgrounds are layered flat vector shapes with soft gradient skies, drifting mist, soft light rays and depth haze. Moody cinematic color, deep shadows, slightly desaturated. Vertical 9:16 frame. Absolutely no text, no letters, no numbers, no signs, no logos, no watermark, no captions.",
+ "cast": {
+  "GIRL": "a Cameroonian girl about 8 years old, dark brown skin, short black hair in small neat cornrow braids, round face, big dark eyes, a faded mustard-yellow cotton dress with a small blue pattern.",
+  "MOTHER": "a Cameroonian woman in her 30s, dark brown skin, a green and orange patterned headwrap and a matching loose patterned dress.",
+  "FATHER": "a Cameroonian farmer in his 40s, dark brown skin, short black hair with a little grey at the temples, a short beard, a faded light-blue button shirt with rolled sleeves and brown trousers.",
+  "SETTING": "Lake Nyos: a round, deep crater lake ringed by steep green grassy hills and a dark rock cliff, in the highlands of Cameroon; a small village of mud-brick houses with rusty tin and grass roofs in the green valley below it."
+ },
+ "cast_sheet": "Three characters standing in a row, full body, front three-quarter view, evenly spaced, not overlapping: GIRL on the left, MOTHER in the middle, FATHER on the right. Below them, a small separate landscape painting of the SETTING.",
+ "people": [
+  "GIRL",
+  "MOTHER",
+  "FATHER"
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "cast": [
+    "GIRL"
+   ],
+   "move": "push",
+   "fx": [
+    "fog",
+    "dust"
+   ],
+   "blink": true,
+   "image": "Extreme close-up portrait of GIRL at night, her face filling most of the frame, lit by cold blue moonlight, eyes wide and wet, tears on her cheeks, mouth slightly open in shock, looking straight at the camera. Behind her, out of focus, dark hills and a pale mist. Her head and shoulders are centered in the upper two thirds of the frame.",
+   "captions": "HOOK",
+   "tears": [
+    [
+     0.33,
+     0.405
+    ],
+    [
+     0.685,
+     0.405
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "cast": [
+    "SETTING"
+   ],
+   "move": "pan_down",
+   "fx": [
+    "rays",
+    "birds"
+   ],
+   "card": true,
+   "image": "Wide establishing shot from high above: the round blue crater lake of the SETTING in warm late-afternoon light, ringed by steep green hills and a rock cliff, a few small mud-brick houses and grazing cattle on the green slopes far below the rim, soft clouds, light rays. Peaceful and beautiful. No people visible up close.",
+   "captions": [
+    "Lake Nyos was calm and *blue*."
+   ]
+  },
+  {
+   "id": "s03",
+   "cast": [
+    "FATHER",
+    "MOTHER",
+    "GIRL",
+    "SETTING"
+   ],
+   "move": "drift",
+   "fx": [
+    "rays",
+    "dust"
+   ],
+   "image": "Medium-wide shot in golden hour: FATHER, MOTHER and GIRL stand smiling in front of their mud-brick house with a rusty tin roof in the green valley, a few long-horned brown cattle grazing beside them, the green hills of the crater rising behind. The family is in the lower middle of the frame.",
+   "captions": [
+    "Farmers and herders lived in the *valleys* below."
+   ]
+  },
+  {
+   "id": "s04",
+   "cast": [],
+   "world": false,
+   "move": "push",
+   "fx": [
+    "bubbles"
+   ],
+   "image": "Cutaway cross-section diagram-like illustration of a crater lake, cut flat like a slice of cake: a thin layer of blue water on top, then darker and darker blue water layers going down, and at the very bottom the dark deep water is packed with millions of tiny gas bubbles held down. Below the lake bed, in the rock, a glowing orange magma chamber with thin cracks leaking bubbles upward into the lake. Night sky above the lake, green hills on both sides cut open too. Painted, moody, no labels.",
+   "captions": [
+    "But deep down, the lake hid a *secret*.",
+    "For centuries, gas from the earth seeped into its *deep water*."
+   ]
+  },
+  {
+   "id": "s05",
+   "cast": [],
+   "world": false,
+   "move": "push",
+   "fx": [
+    "bubbles_small"
+   ],
+   "image": "Close-up of a hand holding a green glass soda bottle with a metal cap, the soda inside full of tight tiny bubbles pressing up under the cap, on a plain dark warm brown background with a soft spotlight. Painted 2D vector style, simple.",
+   "captions": [
+    "The cold water held it down, like a shaken *soda bottle*."
+   ]
+  },
+  {
+   "id": "s06",
+   "cast": [
+    "SETTING"
+   ],
+   "move": "pan_up",
+   "fx": [
+    "fireflies",
+    "flicker"
+   ],
+   "image": "Night in the village in the valley: mud-brick houses with tin roofs and small warm lamp-lit windows, a full moon, the dark crater rim on the hill above the village, a quiet dirt path, a sleeping dog by a door. Calm, blue moonlight with warm orange window glow. Nobody outside.",
+   "captions": [
+    "On August 21, after dark, villagers heard a *rumble*."
+   ],
+   "shake_at": 0
+  },
+  {
+   "id": "s07",
+   "cast": [
+    "SETTING"
+   ],
+   "move": "push",
+   "fx": [
+    "mist",
+    "spray"
+   ],
+   "shake": true,
+   "image": "Night, moonlight: the crater lake erupting. A huge white column of water and foam bursts straight up from the middle of the dark lake, hundreds of feet tall, a big wave crashing against the rock cliff, spray drifting, the moon behind. Dramatic and terrifying, seen from the hillside.",
+   "captions": [
+    "The lake *exploded*.",
+    "Water shot *100 meters* into the air."
+   ],
+   "cut": "flash",
+   "marker": "dark"
+  },
+  {
+   "id": "s08",
+   "cast": [
+    "SETTING"
+   ],
+   "move": "pan_down",
+   "fx": [
+    "fog_heavy"
+   ],
+   "image": "Night, moonlight: a thick, pale, ghostly white cloud spilling over the rim of the crater and pouring down the green hillside like a slow river, toward the small village with tiny warm windows far below in the valley. Eerie, silent, beautiful and scary.",
+   "captions": [
+    "A giant cloud of *gas* poured out.",
+    "Heavier than air, it *rolled* down the hills."
+   ]
+  },
+  {
+   "id": "s09",
+   "cast": [],
+   "move": "drift",
+   "fx": [
+    "fog_low",
+    "flicker"
+   ],
+   "image": "Night, a narrow dirt street between mud-brick houses with tin roofs, a low white mist flowing along the ground between the houses, curling under the wooden doors, a lamp glowing in one small window. Nobody outside. Quiet and eerie, blue moonlight.",
+   "captions": [
+    "It flowed into the villages in total *silence*."
+   ]
+  },
+  {
+   "id": "s10",
+   "cast": [
+    "MOTHER",
+    "GIRL"
+   ],
+   "move": "push",
+   "fx": [
+    "fog_low",
+    "flicker"
+   ],
+   "image": "Inside a small mud-brick house at night: MOTHER and GIRL asleep side by side on a woven mat under a patterned blanket, eyes closed, a small oil lamp burning low beside them, a thin white mist creeping in under the wooden door. Warm low lamplight and cold blue shadows. Peaceful, tender, ominous.",
+   "captions": [
+    "Most people were asleep. Many never *woke up*."
+   ]
+  },
+  {
+   "id": "s11",
+   "cast": [
+    "SETTING"
+   ],
+   "move": "pan_right",
+   "fx": [
+    "fog",
+    "dust"
+   ],
+   "image": "Moonlit green hillside pasture at night with thin mist: many long-horned brown cattle lying still on their sides in the grass, nothing moving, a lone tree, the dark crater rim behind. Sad and silent, painted, not gory.",
+   "captions": [
+    "*3,500* cattle died in the fields."
+   ]
+  },
+  {
+   "id": "s12",
+   "cast": [
+    "FATHER"
+   ],
+   "move": "push",
+   "fx": [
+    "rays",
+    "dust"
+   ],
+   "blink": true,
+   "image": "Dawn: FATHER lying on the dirt floor of his house by the open wooden door, just waking up, propped on one elbow, dazed, eyes half open, cold morning light coming through the doorway, mist outside. Medium close shot, his face clearly visible in the middle of the frame.",
+   "captions": [
+    "Survivors woke up the next *morning*, to a village gone *quiet*."
+   ],
+   "marker": "calm"
+  },
+  {
+   "id": "s13",
+   "cast": [
+    "SETTING"
+   ],
+   "move": "pull",
+   "fx": [
+    "mist"
+   ],
+   "image": "Morning, overcast pale light: the crater lake, its water now a deep rusty blood red, the shoreline trees knocked flat, foam and mud on the rocks, low haze over the water, the green hills around it. Ominous and still.",
+   "captions": [
+    "The blue lake had turned deep *red*."
+   ],
+   "stamp": "AUGUST 22"
+  },
+  {
+   "id": "s14",
+   "cast": [
+    "FATHER"
+   ],
+   "move": "push",
+   "fx": [
+    "dust"
+   ],
+   "blink": true,
+   "image": "Close-up portrait of FATHER outside at dawn, tears running down his cheeks, eyes red and wet, mouth trembling, looking just past the camera, the empty village and haze softly blurred behind him. His face fills the upper middle of the frame.",
+   "captions": [
+    "In one night, *1,746* people were gone."
+   ],
+   "tears": [
+    [
+     0.4,
+     0.318
+    ],
+    [
+     0.645,
+     0.318
+    ]
+   ]
+  },
+  {
+   "id": "s15",
+   "cast": [],
+   "world": false,
+   "move": "drift",
+   "fx": [
+    "mist"
+   ],
+   "image": "Two scientists in tan field clothes and hats in a small grey inflatable boat on the deep red crater lake, one lowering a sampling bottle on a rope into the water, the other writing in a notebook, steep green hills and the rock cliff behind, overcast light.",
+   "captions": [
+    "Scientists found the killer: *carbon dioxide*."
+   ]
+  },
+  {
+   "id": "s16",
+   "cast": [],
+   "world": false,
+   "move": "pull",
+   "fx": [
+    "spray",
+    "rays"
+   ],
+   "image": "Daytime, the crater lake blue again: a small floating raft in the middle of the lake with a tall white pipe sticking up from it, a narrow fountain of water and gas spraying high into the air from the pipe, green hills and rock cliff around, bright sky. Calm and hopeful.",
+   "captions": [
+    "Since *2001*, pipes let the gas out slowly."
+   ],
+   "stamp": "TODAY"
+  },
+  {
+   "id": "s17",
+   "cast": [],
+   "world": false,
+   "move": "pan_right",
+   "fx": [
+    "fireflies"
+   ],
+   "image": "Dusk over Lake Kivu in Rwanda, a huge lake that stretches to the horizon between green volcanic mountains: along the shore a big East African lakeside town of simple houses with red clay-tile and tin roofs, eucalyptus and palm trees, warm lit windows, wooden dugout fishing boats with lanterns on the water, the sky orange and purple. Vast and calm. No pagodas, no Asian architecture.",
+   "captions": [
+    "But Lake Nyos is not the *only* one.",
+    "Lake Kivu is *2,000 times* bigger.",
+    "And its deep water holds *gas* too."
+   ],
+   "stamp": "LAKE KIVU"
+  },
+  {
+   "id": "s18",
+   "cast": [],
+   "world": false,
+   "move": "push",
+   "fx": [
+    "fog",
+    "fireflies"
+   ],
+   "image": "Night on the shore of Lake Kivu in Rwanda: a Rwandan mother with dark brown skin in a colorful patterned wrap and headscarf, and her small daughter with short black hair, sitting on a wooden dock seen from behind and a little to the side, looking out over the black still water toward a long line of town lights along the far shore, mist on the water, a lantern beside them. Quiet and uneasy.",
+   "captions": [
+    "About *2 million* people live around it."
+   ]
+  }
+ ],
+ "refs": {
+  "GIRL": "refs/girl.png",
+  "MOTHER": "refs/mother.png",
+  "FATHER": "refs/father.png",
+  "SETTING": "refs/setting.png"
+ }
+}

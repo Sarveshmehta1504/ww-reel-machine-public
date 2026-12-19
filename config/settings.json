@@ -1,0 +1,9 @@
+{
+  "no_repeat_days": 14,
+  "min_duration_sec": 25,
+  "max_duration_sec": 45,
+  "max_words": 110,
+  "max_render_attempts": 3,
+  "research_stale_days": 7,
+  "brief_stale_days": 7
+}

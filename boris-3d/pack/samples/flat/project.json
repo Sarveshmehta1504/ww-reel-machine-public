@@ -1,0 +1,7 @@
+{
+  "engine": "flat",
+  "title": "Sample: tiny messengers",
+  "scenes": ["s01_intro"],
+  "end": 6,
+  "settings": { "format": "portrait" }
+}

@@ -1,0 +1,12 @@
+{
+  "theme": "blueprint",
+  "voice_id": "IKne3meq5aSn9XLyUdCD",
+  "title": "The 80,000 Rupee Ad Spend Sent to an 8-Second Website",
+  "caption": "53% of mobile visitors leave if your site takes longer than 3 seconds. Learn how site speed multiplies ad ROI. Comment SPEED.",
+  "beats": [
+    {"tag": "WEB ENGINEERING", "vo": "A founder spent eighty thousand rupees on Meta ads, and sent every click to an eight-second website.", "vis": "hero", "data": {"kicker": "PAID TRAFFIC LEAK", "serif": "80,000 Ads.", "sans": "8-SEC WEBSITE.", "sub": "More than half left before it loaded."}},
+    {"tag": "THE MATH", "vo": "Fifty-three percent of mobile buyers bounce after three seconds. That's forty-two thousand rupees burned before anyone reads your headline.", "vis": "stat", "data": {"kicker": "THE 3-SECOND RULE", "value": "53% LOST", "sub": "Every extra second cuts conversion by 20%"}},
+    {"tag": "CUSTOM CODE", "vo": "Zero bloated templates. Custom-coded pages load under two seconds and double leads from the exact same budget.", "vis": "list", "data": {"title": "Speed Checklist", "items": ["Sub-2s mobile load", "Clear above-fold offer", "1-tap WhatsApp/call"]}},
+    {"tag": "AUDIT YOUR SITE", "vo": "Before boosting your next post, test your load speed. Comment Speed for our free audit checklist.", "vis": "cta", "keyword": "SPEED", "data": {"kicker": "ZERO TEMPLATES", "keyword": "SPEED", "sub": "Comment SPEED for our web speed checklist."}}
+  ]
+}

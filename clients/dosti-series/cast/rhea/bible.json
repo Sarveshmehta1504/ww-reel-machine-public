@@ -1,0 +1,23 @@
+{
+  "name": "Rhea",
+  "handle": "@Rhea",
+  "language": "hi",
+  "personality": "Gorgeous deadpan-sharp Indian roommate with black glasses and effortless sarcasm",
+  "portrait_prompt": "Photorealistic close-up portrait of a gorgeous 24-year-old Indian woman with sleek long glossy dark hair, chic black-rimmed glasses, glowing skin, wearing a pastel blush-pink fitted tank top, deadpan confident expression, warm apartment lighting, studio quality",
+  "full_body_prompt": "Photorealistic full-body shot of a gorgeous 24-year-old Indian woman with sleek long glossy dark hair, chic black-rimmed glasses, wearing a pastel blush-pink fitted tank top and high-waisted grey striped lounge pants, holding a smartphone, warm Indian apartment",
+  "prompt_anchor": "Photorealistic close-up portrait of a gorgeous 24-year-old Indian woman with sleek long glossy dark hair, chic black-rimmed glasses, glowing skin, wearing a pastel blush-pink fitted tank top, deadpan confident expression, warm apartment lighting, studio quality",
+  "portrait_image": "/path/to/ww-reel-machine/clients/dosti-series/cast/rhea/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/dosti-series/cast/rhea/full_body.png",
+  "flow_character_id": "f1dc35f6-a47e-4bec-897b-d8c42753f0a8",
+  "flow_character_url": "https://flow.google.com/project/1779b921-bcf9-4b8c-9703-2c27860ec5c5/character/f1dc35f6-a47e-4bec-897b-d8c42753f0a8",
+  "voice": {
+    "saved_name": "Rhea",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi",
+    "sample_dialogue": "Yeh poori beizzati hai! Aur tu chalta-phirta joke hai!"
+  },
+  "locked": true
+}

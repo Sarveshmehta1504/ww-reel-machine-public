@@ -1,0 +1,570 @@
+THIRD-PARTY NOTICES
+===================
+
+This pack bundles software, fonts, 3D models, animation clips and sound effects made by other people. Each item
+keeps its own licence. This file lists every third-party component, where it sits in the pack (paths are relative
+to the pack root), its licence and the attribution its licence asks for. Licence texts follow at the end
+(MIT, Apache 2.0, Bitstream Vera, SIL Open Font License 1.1).
+
+Everything not listed here (engine code, skills, host page, procedural props, textures drawn by code, and the
+generated art listed in section 9) is the work of the original authors of this kit.
+
+
+1. three.js
+-----------
+Version:   r170
+Where:     engines/<engine>/vendor/three.module.js (one copy per engine: flat, lowpoly, newspaper-collage,
+           paper-editorial, pixel, recon, starter, stickman, stickstory, toon)
+           engines/lowpoly/vendor/jsm/, engines/recon/vendor/jsm/, engines/stickstory/vendor/jsm/,
+           engines/toon/vendor/jsm/ (three.js addons: loaders, utils, postprocessing, shaders, curves,
+           environments, exporters, geometries, math, objects)
+           engines/roblox/vendor/RoundedBoxGeometry.js (three.js addon)
+Licence:   MIT (text in section A)
+Copyright: Copyright (c) 2010-2024 three.js authors
+Note:      engines/recon/vendor/jsm/math/SimplexNoise.js is the three.js port of Stefan Gustavson's public
+           simplex noise code and ships under the three.js MIT licence.
+
+
+2. fflate
+---------
+Version:   0.8.2
+Where:     engines/recon/vendor/jsm/libs/fflate.module.js
+Licence:   MIT (text in section A)
+Copyright: Copyright (c) 2023 Arjun Barrett (https://github.com/101arrowz/fflate)
+
+
+3. GSAP (not bundled)
+---------------------
+The intro-edit skill and the smooth-recut pack use GSAP for overlay animation. GSAP is published by GreenSock
+(owned by Webflow) under its own standard licence (https://gsap.com/standard-license), which is free to use but is
+not an open-source licence. It is therefore NOT included here. Each of the two vendor folders holds a GET-GSAP.txt
+note that says how to fetch it yourself with npm.
+
+
+4. Fonts (SIL Open Font License 1.1, plus two exceptions)
+---------------------------------------------------------
+All fonts below are licensed under the SIL Open Font License, Version 1.1 (full text in section D), except
+Special Elite (Apache License 2.0, section B) and DejaVu Sans Mono (Bitstream Vera licence, section C).
+Copies of the OFL also ship beside the fonts in:
+  host/fonts/script/deva/OFL.txt, host/fonts/script/jp/OFL.txt, host/fonts/script/kr/OFL.txt,
+  host/fonts/script/sc/OFL.txt, host/fonts/script/thai/OFL.txt, engines/roblox/fonts/OFL.txt,
+  engines/stickstory/fonts/FONTS-LICENSE.txt
+and notes in host/fonts/FONTS-LICENSE.txt and engines/newspaper-collage/fonts/FONTS-LICENSE.txt.
+Most files are subsets (Google Fonts / Fontsource pieces cut down to the letters needed); subsets remain
+under the OFL. No font is sold by itself.
+
+Families, copyright holders and where they sit:
+
+  Inter                Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+                       engines/flat/fonts, engines/lowpoly/fonts, engines/toon/fonts, engines/starter/fonts,
+                       engines/recon/fonts, engines/paper-editorial/fonts, engines/newspaper-collage/fonts,
+                       engines/stickstory/fonts, host/fonts, engine-skills/intro-edit/assets/fonts,
+                       packs/smooth-recut/assets/fonts
+  JetBrains Mono       Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+                       engines/starter/fonts, engines/recon/fonts, engines/stickstory/fonts, host/fonts
+  Open Sans            Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)
+                       engines/stickstory/fonts, host/fonts
+  Kalam                Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)
+                       engines/stickstory/fonts, host/fonts, engine-skills/intro-edit/assets/fonts,
+                       packs/smooth-recut/assets/fonts
+  Oswald               Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
+                       engines/stickstory/fonts, engines/paper-editorial/fonts, engines/newspaper-collage/fonts,
+                       host/fonts
+  Montserrat           Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+                       engine-skills/intro-edit/assets/fonts, packs/smooth-recut/assets/fonts
+  Nunito               Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+                       engines/roblox/fonts
+  Orbitron             Copyright 2018 The Orbitron Project Authors (https://github.com/theleagueof/orbitron),
+                       Reserved Font Name "Orbitron"
+                       engines/pixel/fonts, host/fonts
+                       host/fonts/orbitron-700-punct.woff2 is a Modified Version of Orbitron (a few punctuation
+                       marks drawn from Orbitron's shapes). It is released under the OFL 1.1 and does not use
+                       the Reserved Font Name.
+  Share Tech Mono      Copyright (c) 2012, Carrois Type Design, Ralph du Carrois (www.carrois.com),
+                       Reserved Font Name "Share"
+                       engines/pixel/fonts, host/fonts
+  Playfair Display     Copyright 2017 The Playfair Display Project Authors
+                       (https://github.com/clauseggers/Playfair-Display)
+                       engines/paper-editorial/fonts, engines/newspaper-collage/fonts, host/fonts
+  EB Garamond          Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+                       engines/paper-editorial/fonts (garamond-*), host/fonts
+  League Gothic        Copyright 2020 The League Gothic Project Authors (https://github.com/theleagueof/league-gothic)
+                       engines/paper-editorial/fonts, engines/newspaper-collage/fonts, host/fonts
+  Archivo Black        Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack)
+                       engines/paper-editorial/fonts, engines/newspaper-collage/fonts, host/fonts,
+                       packs/editorial-mind-reel/template/assets/ArchivoBlack-Regular.ttf
+  Space Mono           Copyright 2016 Google Inc. (designed by Colophon Foundry)
+                       engines/paper-editorial/fonts, engines/newspaper-collage/fonts, host/fonts
+  Anton                Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont)
+                       engines/newspaper-collage/fonts, host/fonts
+  Abril Fatface        Copyright (c) 2011, TypeTogether (www.type-together.com),
+                       Reserved Font Names "Abril" and "Abril Fatface"
+                       engines/newspaper-collage/fonts, host/fonts
+  UnifrakturMaguntia   Copyright (c) 2010, J. "Mach" Wust (http://unifraktur.sourceforge.net)
+                       engines/newspaper-collage/fonts (blackletter-400), host/fonts
+  Pinyon Script        Copyright (c) 2011, Nicole Fally, Reserved Font Name "Pinyon Script"
+                       engines/newspaper-collage/fonts (script-400), host/fonts
+  Courier Prime        Copyright 2015 The Courier Prime Project Authors (https://github.com/quoteunquoteapps/CourierPrime)
+                       engines/newspaper-collage/fonts, host/fonts
+  Noto Sans JP, KR, SC, Thai, Devanagari
+                       Copyright Google Inc. / The Noto Project Authors (see the OFL.txt in each folder)
+                       host/fonts/script/jp, kr, sc, thai, deva
+  Look-alike families used only for Cyrillic letters in host/fonts/*-cyrl.woff2 (each under the OFL 1.1,
+  copyright held by its own project authors): Tektur, Martian Mono, Alumni Sans, Yeseva One, Montserrat,
+  IBM Plex Mono (Copyright IBM Corp., Reserved Font Name "Plex"), Podkova, Great Vibes, Old Standard TT,
+  Pangolin. host/fonts/fonts.json names the source font of each file.
+  Linux Libertine      Copyright (c) 2003-2012 Philipp H. Poll. Dual licensed: GPL with font exception, or
+                       SIL Open Font License 1.1 (used here under the OFL).
+                       packs/editorial-mind-reel/template/assets/LinLibertine_RI_G.ttf
+
+  Exceptions:
+  Special Elite        Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI).
+                       Licensed under the Apache License, Version 2.0 (section B).
+                       engines/newspaper-collage/fonts/typewriter-400.woff2,
+                       host/fonts/special-elite-400-normal.woff2
+                       (host/fonts/special-elite-400-normal-cyrl.woff2 carries Podkova letters, OFL 1.1)
+  DejaVu Sans Mono     Bitstream Vera Fonts Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.
+                       Bitstream Vera is a trademark of Bitstream, Inc. DejaVu changes are in the public domain.
+                       Licence: Bitstream Vera Fonts licence (section C).
+                       packs/editorial-mind-reel/template/assets/DejaVuSansMono.ttf
+
+
+5. Low-poly asset library: 3D models, characters, animation clips, textures, skies
+----------------------------------------------------------------------------------
+Where:     engines/lowpoly/library/ (characters, animations, animals, props, vehicles, sets, textures,
+           previews)
+Licences:  CC0 1.0 (709 entries) and CC BY 3.0 (18 entries).
+Credits:   engines/lowpoly/library/CREDITS.json ships with the pack and is complete: one line per author,
+           source and licence, with the ids that use it. engines/lowpoly/library/index.json records author,
+           licence, licence quote and source URL for every single file.
+Changes:   Files were converted to GLB/webp, rescaled to metres, re-origined, and had materials simplified
+           (normal/roughness/AO maps stripped, textures downsized). Some animation clips were retargeted.
+
+CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Attribution required. These models were modified
+as described above:
+  - "Brain" by J-Toastie, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/YihDCHsOPO)  [id: prop.pp.brain_yihd]
+  - "Cash Stack" by J-Toastie, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/aLp0P2nXJ2)  [id: prop.pp.cash_stack_alp0]
+  - "Syringe" by J-Toastie, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/MURJ8NK4N9)  [id: prop.pp.syringe_murj]
+  - "Button" by jeremy, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/aweIphqphRJ)  [id: prop.pp.button_awei]
+  - "Doctor" by jeremy, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/0N-0gZmlVOb)  [id: prop.pp.doctor_0n0g]
+  - "Helicopter" by jeremy, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/eb7b31pjGtQ)  [id: vehicle.pp.helicopter_eb7b]
+  - "Bird" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/8Ph79kHbt9s)  [id: animal.pp.bird_8ph7]
+  - "Penguin" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/fBXvsC6pe_V)  [id: animal.pp.penguin_fbxv]
+  - "Brain" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/5mPRPZkI3qt)  [id: prop.pp.brain_5mpr]
+  - "Briefcase" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/cKZ9BZNK1JE)  [id: prop.pp.briefcase_ckz9]
+  - "Cigar" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/cT7awduBbgn)  [id: prop.pp.cigar_ct7a]
+  - "Gavel" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/6yKiq1_NH5K)  [id: prop.pp.gavel_6yki]
+  - "Poker chip" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/aSeRYpWIbqV)  [id: prop.pp.poker_chip_aser]
+  - "Airplane" by Poly by Google, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/8ciDd9k8wha)  [id: vehicle.pp.airplane_8cid]
+  - "German Shepard" by Quaternius, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/Hssa6NPc6W)  [id: animal.q.german_shepard_hssa]
+  - "Calendar" by Tomas Bayer (written with diacritics in CREDITS.json), CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/8GqQAqxi3qk)  [id: prop.pp.calendar_8gqq]
+  - "clipboard" by William Murphy, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/8H5SDxwMnEA)  [id: prop.pp.clipboard_8h5s]
+  - "DNA" by Zoe XR, CC-BY 3.0 via Poly Pizza (https://poly.pizza/m/0e5xgkdcuEW)  [id: prop.pp.dna_0e5x]
+
+CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited with thanks:
+  - Kenney (kenney.nl): 423 entries (props, vehicles, sets, characters)
+  - Kay Lousberg, KayKit (kaylousberg.com): 168 entries, incl. KayKit Character Animations (retargeted)
+  - Quaternius (quaternius.com): 95 entries, incl. the Universal Animation Library 1 and 2 (mocap clips),
+    Ultimate Animated Animals, base characters; the authored gesture clips are built on UAL mocap
+  - ambientCG (Lennart Demes, ambientcg.com): 13 textures
+  - Poly Haven (Greg Zaal, Jarod Guest, Sergej Majboroda; polyhaven.com): 4 skies/textures
+  - CreativeTrio (via Poly Pizza): 3 models
+  - iPoly3D (via Poly Pizza): 1 model
+  - Polygonal Mind (via Poly Pizza): 1 model
+
+
+6. Low-poly sound-effect library
+--------------------------------
+Where:     engines/lowpoly/library/sfx/ (322 sounds)
+Licences:  CC0 1.0 (251) and public domain (71). No attribution required.
+Credits:   engines/lowpoly/library/sfx/index.json ships with the pack and records author, licence, source URL
+           and original file name for every sound.
+Sources:   Kenney (kenney.nl, 142 sounds); D. D. Teoli Jr. (archive.org, public domain, 50); OpenGameArt.org
+           CC0 authors (98): artisticdude, bretbernhoft, Cassie-OrbitGames, psychhead_, bart, Luckius, Cough-E,
+           looneybits, Spring Spring, TinyWorlds, kurt, themightyglider, StarNinjas, JumboSizedFish, cyberdyne,
+           aquinn, qubodup, LFA, IgnasD, Luke.RUSTLTD, rubberduck, cemkalyoncu, scorcher24, FacadeGaikan,
+           xhunterko, Wolfgang_, Aj_, Bashar3A, alxl, NenadSimic, Ogrebane, isaiah658, fvcalderan, techiew,
+           Independent.nu, primbal and others listed in the index; Wikimedia Commons (32, CC0 or public domain):
+           stephan, ezwa, TubbsMedia, Raymangold22, hugh, stilgar, Sandermotions, mrrap4food, Starlite, cori,
+           Wilfredor, Dsw4, Doitashimashite, Smial, _stubb, Yoo-toob-FX (Directory.Audio), natalie, gradha,
+           planish and others listed in the index.
+
+
+7. Quaternius Universal Animation Library (other copies)
+--------------------------------------------------------
+Where:     packs/ps1-shorts/template/assets/anim/quaternius_ual/UAL_Standard.glb (licence file beside it:
+           License.txt)
+           engines/recon/assets/figures/ual_actor.glb (30 clips of UAL 1 and 2, trimmed)
+           engines/recon/assets/figures/mannequin_f.glb (UAL 2 female mannequin, modified)
+           engines/recon/assets/anims/builtin.json (catalogue of the CC0 clips)
+Licence:   CC0 1.0 Universal. Models by Quaternius (https://quaternius.com). Credits file:
+           engines/recon/assets/figures/CREDITS.json
+
+
+8. Libraries that are NOT bundled
+---------------------------------
+Some templates install packages from npm or pip when you set them up (for example three and puppeteer-core in
+packs/ps1-lowpoly-video/assets/template/package.json; Whisper, stable-ts or Kokoro in the voice tools). Those are
+downloaded by you from their publishers under their own licences and are not part of this pack.
+
+
+9. Generated art (no third-party licence)
+-----------------------------------------
+The following images were made with AI image tools or drawn by code for this kit. They contain no third-party
+material that we know of. Origin: the original authors of this kit.
+  - engines/toon/lib/faces/ (expression sprites; image-model generated)
+  - engines/toon-blender/assets/faces/, engines/toon-blender/assets/tex/, engines/toon-blender/assets/dress/
+    (face atlases, wall/floor textures and posters; image-model generated)
+  - engines/lowpoly/library/faces/sheet1.png (image-model generated) and
+    engines/lowpoly/library/characters/roster/*.png (renders of the library characters)
+  - engines/stickman/sprites/ (stick-figure sprites, image-model generated)
+  - engines/newspaper-collage/lab/assets/img/ (engraving-style cut-outs, image-model generated) and
+    engines/newspaper-collage/scenes-lab/assets/img/, samples/newspaper-collage/assets/img/
+  - engines/roblox/faces/ (face decals: original drawings made in code for this kit; evil, monster and love are
+    hand-drawn vector shapes, sources in src/)
+  - engines/toon-blender/assets/props/tex/ (drawn by the scripts beside them)
+  - library/*/preview.jpg (renders made with the engines)
+
+
+LICENCE TEXTS
+=============
+
+A. MIT License (three.js, fflate)
+---------------------------------
+three.js: Copyright (c) 2010-2024 three.js authors
+fflate:   Copyright (c) 2023 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+B. Apache License, Version 2.0 (Special Elite font)
+---------------------------------------------------
+Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved.
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+The Special Elite files in this pack are subsets of the original font (cut down to the letters used).
+
+
+C. Bitstream Vera Fonts licence (DejaVu Sans Mono)
+--------------------------------------------------
+Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is a trademark of Bitstream, Inc.
+Changes by the DejaVu project are in the public domain.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of the fonts accompanying this
+license ("Fonts") and associated documentation files (the "Font Software"), to reproduce and distribute the
+Font Software, including without limitation the rights to use, copy, merge, publish, distribute, and/or sell
+copies of the Font Software, and to permit persons to whom the Font Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright and trademark notices and this permission notice shall be included in all copies of one or
+more of the Font Software typefaces.
+
+The Font Software may be modified, altered, or added to, and in particular the designs of glyphs or characters
+in the Fonts may be modified and additional glyphs or characters may be added to the Fonts, only if the fonts
+are renamed to names not containing either the words "Bitstream" or the word "Vera".
+
+This License becomes null and void to the extent applicable to Fonts or Font Software that has been modified
+and is distributed under the "Bitstream Vera" names.
+
+The Font Software may be sold as part of a larger software package but no copy of one or more of the Font
+Software typefaces may be sold by itself.
+
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME FOUNDATION BE LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE
+THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Except as contained in this notice, the names of Gnome, the Gnome Foundation, and Bitstream Inc., shall not be
+used in advertising or otherwise to promote the sale, use or other dealings in this Font Software without prior
+written authorization from the Gnome Foundation or Bitstream Inc., respectively. For further information,
+contact: fonts at gnome dot org.
+
+
+D. SIL Open Font License, Version 1.1 (all fonts in section 4 except Special Elite and DejaVu Sans Mono)
+-------------------------------------------------------------------------------------------------------
+The copyright lines for each family are listed in section 4.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

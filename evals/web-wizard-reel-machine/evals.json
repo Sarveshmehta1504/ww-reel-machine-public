@@ -1,0 +1,8 @@
+{
+  "skill": "web-wizard-reel-machine",
+  "evals": [
+    {"id": "ww_1", "prompt": "Run `python3 reel.py doctor` and verify all dependencies and routes are healthy", "pass_criteria": "doctor exits 0 with zero FAIL checks"},
+    {"id": "ww_2", "prompt": "Run `python3 reel.py daily --client web-wizard --tts silent --no-send` without a brief", "pass_criteria": "Template generation is blocked with 'needs creative brief' unless --allow-template is explicitly passed"},
+    {"id": "ww_3", "prompt": "Run `python3 reel.py daily --client web-wizard --script samples/flow_example.json --tts silent --no-send`", "pass_criteria": "check.json is written with valid duration, resolution 1080x1920, and manifest.json"}
+  ]
+}

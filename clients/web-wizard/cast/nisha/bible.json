@@ -1,0 +1,23 @@
+{
+  "name": "Nisha",
+  "handle": "@Nisha",
+  "language": "hi-en",
+  "personality": "Playful amused roommate who teases her friends, natural sitcom laugh and timing",
+  "portrait_prompt": "Photorealistic close-up portrait of a 24-year-old woman with wavy blonde hair, wearing a relaxed dark charcoal grey t-shirt, amused playful grin, warm indoor tungsten apartment lighting, shallow depth of field, neutral studio backdrop",
+  "full_body_prompt": "Photorealistic full-body shot of a 24-year-old woman with wavy blonde hair, wearing a relaxed dark charcoal grey t-shirt and grey star-patterned lounge pants, standing in a warmly lit apartment",
+  "prompt_anchor": "Photorealistic close-up portrait of a 24-year-old woman with wavy blonde hair, wearing a relaxed dark charcoal grey t-shirt, amused playful grin, warm indoor tungsten apartment lighting, shallow depth of field, neutral studio backdrop",
+  "portrait_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/nisha/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/web-wizard/cast/nisha/full_body.png",
+  "flow_character_id": "8ea7ff29-2aed-4ba9-a881-586b4077b54d",
+  "flow_character_url": "https://flow.google.com/project/c9e5dd13-775a-4ab9-b02e-e4d491a9dc4f/character/8ea7ff29-2aed-4ba9-a881-586b4077b54d",
+  "voice": {
+    "saved_name": "Nisha",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi-en",
+    "sample_dialogue": "Wait, kya yeh sach mein sote-sote teen deals close kar gaya?"
+  },
+  "locked": false
+}

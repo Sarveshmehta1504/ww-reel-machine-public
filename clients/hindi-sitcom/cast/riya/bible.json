@@ -1,0 +1,23 @@
+{
+  "name": "Riya",
+  "handle": "@Riya",
+  "language": "hi",
+  "personality": "Cheeky amused Hindi sitcom roommate, effortless deadpan roast",
+  "portrait_prompt": "Photorealistic close-up portrait of a 23-year-old Indian woman with dark hair in a high messy ponytail, wearing an oversized light blue denim shirt over a white tee, amused cheeky smirk, warm indoor apartment lighting, neutral backdrop",
+  "full_body_prompt": "Photorealistic full-body shot of a 23-year-old Indian woman with dark hair in a high messy ponytail, wearing an oversized light blue denim shirt over a white tee and black leggings, holding a ceramic chai mug, standing in a warm apartment",
+  "prompt_anchor": "Photorealistic close-up portrait of a 23-year-old Indian woman with dark hair in a high messy ponytail, wearing an oversized light blue denim shirt over a white tee, amused cheeky smirk, warm indoor apartment lighting, neutral backdrop",
+  "portrait_image": "/path/to/ww-reel-machine/clients/hindi-sitcom/cast/riya/portrait.png",
+  "full_body_image": "/path/to/ww-reel-machine/clients/hindi-sitcom/cast/riya/full_body.png",
+  "flow_character_id": "81215f50-c24f-465b-aa24-d3589fa11c3e",
+  "flow_character_url": "https://flow.google.com/project/c9e5dd13-775a-4ab9-b02e-e4d491a9dc4f/character/81215f50-c24f-465b-aa24-d3589fa11c3e",
+  "voice": {
+    "saved_name": "Riya",
+    "base_voice": "auto",
+    "tone": "warm, confident",
+    "pitch": "medium",
+    "pacing": "conversational",
+    "language": "hi",
+    "sample_dialogue": "Darwaza toh khula tha, gadhe!"
+  },
+  "locked": false
+}

@@ -1,0 +1,23 @@
+{
+  "pillars": {"education": 0.35, "proof": 0.2, "offer": 0.2, "problem": 0.25},
+  "topics": [
+    {"topic": "Restaurant CRM: parchi se kitchen screen tak", "pillar": "education"},
+    {"topic": "Retail shop billing aur stock ek app mein", "pillar": "education"},
+    {"topic": "Jewellery shop CRM aur billing", "pillar": "education"},
+    {"topic": "WhatsApp AI chatbot jo 24x7 order leta hai", "pillar": "offer"},
+    {"topic": "Instagram reels se customers kaise aate hain", "pillar": "problem"},
+    {"topic": "Meta ads se lead generation", "pillar": "offer"},
+    {"topic": "Offline shop ko online kaise le jayein", "pillar": "problem"},
+    {"topic": "Google Maps par shop ka ranking", "pillar": "problem"},
+    {"topic": "Custom software vs ready-made software", "pillar": "education"},
+    {"topic": "Influencer marketing: local business ke liye", "pillar": "education"},
+    {"topic": "School/institute management software: fees, ID card, complaints", "pillar": "proof"},
+    {"topic": "Ek hi system: website + CRM + chatbot + ads", "pillar": "offer"},
+    {"topic": "Clinic aur pharmacy appointment + billing automation", "pillar": "education"},
+    {"topic": "Real estate broker lead tracking on WhatsApp", "pillar": "problem"},
+    {"topic": "D2C brand ke liye automated order tracking bot", "pillar": "offer"},
+    {"topic": "Gym membership renewal reminders automatically", "pillar": "proof"},
+    {"topic": "Salon booking system jo no-shows kam kare", "pillar": "problem"},
+    {"topic": "B2B factory quotation aur follow-up CRM", "pillar": "proof"}
+  ]
+}

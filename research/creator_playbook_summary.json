@@ -1,0 +1,2482 @@
+{
+  "saved:All Posts": {
+    "count": 24,
+    "wpm_range": [
+      29.6,
+      236.5
+    ],
+    "cuts_range": [
+      0.0,
+      32.3
+    ],
+    "dur_range": [
+      27.3,
+      297.4
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Dg2vGyIv-8Y",
+        "url": "https://www.instagram.com/p/Dg2vGyIv-8Y/",
+        "dur": 53.1,
+        "wpm": 175.1,
+        "cuts_pm": 0,
+        "hook_type": "number-proof",
+        "method": "talking_head_or_live_action",
+        "hook": "Claude, most people don't know this. The Gemini plan comes with a 96 gig NVIDIA GPU.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='Claude, most people don't know this. The Gemini plan comes with a 96 gig NVIDIA ' within first 3s; WPM=175.14"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=53.1s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg2r7i0AR-5",
+        "url": "https://www.instagram.com/p/Dg2r7i0AR-5/",
+        "dur": 50.5,
+        "wpm": 236.5,
+        "cuts_pm": 2.4,
+        "hook_type": "curiosity-gap",
+        "method": "talking_head_or_live_action",
+        "hook": "What the fuck I just found this random average dude who was getting 2,000 views per video then all of a sudden got",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "medium"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='What the fuck I just found this random average dude who was getting 2,000 views ' within first 3s; WPM=236.53"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=50.48s, cut_rate=2.38 cuts/min (~25.2s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgzDlhhCsQD",
+        "url": "https://www.instagram.com/p/DgzDlhhCsQD/",
+        "dur": 40.7,
+        "wpm": 138.6,
+        "cuts_pm": 4.4,
+        "hook_type": "curiosity-gap",
+        "method": "screen_recording_or_static_ui",
+        "hook": "प्लाँईट ने पुचा लाँच के बाद सरवर का बिल कितना आगा?",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='प्लाँईट ने पुचा लाँच के बाद सरवर का बिल कितना आगा?' within first 3s; WPM=138.64"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=40.68s, cut_rate=4.42 cuts/min (~13.6s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg2R--zTsMA",
+        "url": "https://www.instagram.com/p/Dg2R--zTsMA/",
+        "dur": 81.1,
+        "wpm": 179.0,
+        "cuts_pm": 5.9,
+        "hook_type": "curiosity-gap",
+        "method": "talking_head_or_live_action",
+        "hook": "So how much did it cost to make this? Now all the images here were made with mid-journey.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='So how much did it cost to make this? Now all the images here were made with mid' within first 3s; WPM=179.02"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=81.11s, cut_rate=5.92 cuts/min (~10.1s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dgz5Zg6ygwe",
+        "url": "https://www.instagram.com/p/Dgz5Zg6ygwe/",
+        "dur": 47.4,
+        "wpm": 182.4,
+        "cuts_pm": 0,
+        "hook_type": "curiosity-gap",
+        "method": "screen_recording_or_static_ui",
+        "hook": "You think I'm lucky? You think I just woke up one day and found this power?",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='You think I'm lucky? You think I just woke up one day and found this power?' within first 3s; WPM=182.39"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=47.37s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "saved_or_local": {
+    "count": 9,
+    "wpm_range": [
+      79.3,
+      79.3
+    ],
+    "cuts_range": [
+      0.0,
+      34.0
+    ],
+    "dur_range": [
+      35.6,
+      148.9
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Df18w_AAKLw",
+        "url": null,
+        "dur": 35.6,
+        "wpm": 79.3,
+        "cuts_pm": 0,
+        "hook_type": "story-open",
+        "method": "screen_recording_or_static_ui",
+        "hook": "अंस्तर्गाम, वेप्साइत, एस्टेएो, कातलोग, सब लग,",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='अंस्तर्गाम, वेप्साइत, एस्टेएो, कातलोग, सब लग,' within first 3s; WPM=79.3"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=35.56s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Df6i_ZyT_eT",
+        "url": null,
+        "dur": 77.5,
+        "wpm": 0,
+        "cuts_pm": 16.3,
+        "hook_type": "visual-hook",
+        "method": "talking_head_or_live_action",
+        "hook": "",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s visual-hook hook stops scroll immediately",
+            "evidence": "Hook='' within first 3s; WPM=0.0"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=77.47s, cut_rate=16.26 cuts/min (~3.7s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgG4xi0D02P",
+        "url": null,
+        "dur": 148.9,
+        "wpm": 0,
+        "cuts_pm": 20.1,
+        "hook_type": "visual-hook",
+        "method": "mixed (talking_head_or_live_action)",
+        "hook": "",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s visual-hook hook stops scroll immediately",
+            "evidence": "Hook='' within first 3s; WPM=0.0"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=148.93s, cut_rate=20.14 cuts/min (~3.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgGZSF9o3Bp",
+        "url": null,
+        "dur": 44.1,
+        "wpm": 0,
+        "cuts_pm": 34.0,
+        "hook_type": "visual-hook",
+        "method": "mixed (talking_head_or_live_action)",
+        "hook": "",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s visual-hook hook stops scroll immediately",
+            "evidence": "Hook='' within first 3s; WPM=0.0"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=44.1s, cut_rate=34.01 cuts/min (~1.8s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgH9VsIyjBI",
+        "url": null,
+        "dur": 84.3,
+        "wpm": 0,
+        "cuts_pm": 0,
+        "hook_type": "visual-hook",
+        "method": "screen_recording_or_static_ui",
+        "hook": "",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s visual-hook hook stops scroll immediately",
+            "evidence": "Hook='' within first 3s; WPM=0.0"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=84.33s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "ashutoshwithclaude": {
+    "count": 4,
+    "wpm_range": [
+      127.6,
+      154.6
+    ],
+    "cuts_range": [
+      3.4,
+      8.6
+    ],
+    "dur_range": [
+      52.4,
+      79.5
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Dfmp-V4hDF1",
+        "url": "https://www.instagram.com/ashutoshwithclaude/reel/Dfmp-V4hDF1/",
+        "dur": 52.4,
+        "wpm": 154.6,
+        "cuts_pm": 3.4,
+        "hook_type": "curiosity-gap",
+        "method": "talking_head_or_live_action",
+        "hook": "Clod, GTA 6 comes out next week. People say you can make money from it. Is that true?",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='Clod, GTA 6 comes out next week. People say you can make money from it. Is that ' within first 3s; WPM=154.64"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=52.38s, cut_rate=3.44 cuts/min (~17.4s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DeYL3wXs5gd",
+        "url": "https://www.instagram.com/ashutoshwithclaude/reel/DeYL3wXs5gd/",
+        "dur": 70.0,
+        "wpm": 133.8,
+        "cuts_pm": 8.6,
+        "hook_type": "number-proof",
+        "method": "talking_head_or_live_action",
+        "hook": "Claude, I applied to 200 jobs on LinkedIn.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='Claude, I applied to 200 jobs on LinkedIn.' within first 3s; WPM=133.75"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=69.98s, cut_rate=8.57 cuts/min (~7.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DeC0AOVJjbl",
+        "url": "https://www.instagram.com/ashutoshwithclaude/reel/DeC0AOVJjbl/",
+        "dur": 79.5,
+        "wpm": 127.6,
+        "cuts_pm": 8.3,
+        "hook_type": "story-open",
+        "method": "screen_recording_or_static_ui",
+        "hook": "Claude, I have a girlfriend now, so I need a job.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "medium"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='Claude, I have a girlfriend now, so I need a job.' within first 3s; WPM=127.58"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=79.48s, cut_rate=8.3 cuts/min (~7.2s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg3h1OvOj5Q",
+        "url": "https://www.instagram.com/ashutoshwithclaude/reel/Dg3h1OvOj5Q/",
+        "dur": 58.9,
+        "wpm": 137.4,
+        "cuts_pm": 4.1,
+        "hook_type": "stakes-warning",
+        "method": "talking_head_or_live_action",
+        "hook": "Stop installing every Claude skill you see. Most of them just slow me down.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s stakes-warning hook stops scroll immediately",
+            "evidence": "Hook='Stop installing every Claude skill you see. Most of them just slow me down.' within first 3s; WPM=137.45"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=58.93s, cut_rate=4.07 cuts/min (~14.7s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "backto2010story": {
+    "count": 4,
+    "wpm_range": [
+      82.3,
+      108.6
+    ],
+    "cuts_range": [
+      3.7,
+      5.5
+    ],
+    "dur_range": [
+      66.0,
+      94.0
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Dg2W_ULJW7m",
+        "url": "https://www.instagram.com/backto2010story/reel/Dg2W_ULJW7m/",
+        "dur": 94.0,
+        "wpm": 82.3,
+        "cuts_pm": 5.1,
+        "hook_type": "number-proof",
+        "method": "screen_recording_or_static_ui",
+        "hook": "I went to sleep in 2026 and woke up in 2010.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "medium"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='I went to sleep in 2026 and woke up in 2010.' within first 3s; WPM=82.32"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=94.02s, cut_rate=5.11 cuts/min (~11.7s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dgz1qZiJf1l",
+        "url": "https://www.instagram.com/backto2010story/reel/Dgz1qZiJf1l/",
+        "dur": 82.0,
+        "wpm": 100.2,
+        "cuts_pm": 3.7,
+        "hook_type": "number-proof",
+        "method": "screen_recording_or_static_ui",
+        "hook": "I went to sleep in 2026 and woke up in 2010!",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='I went to sleep in 2026 and woke up in 2010!' within first 3s; WPM=100.23"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=82.01s, cut_rate=3.66 cuts/min (~16.4s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgxNhLWpl00",
+        "url": "https://www.instagram.com/backto2010story/reel/DgxNhLWpl00/",
+        "dur": 66.0,
+        "wpm": 87.3,
+        "cuts_pm": 5.5,
+        "hook_type": "number-proof",
+        "method": "screen_recording_or_static_ui",
+        "hook": "I went to sleep in 2026 and woke up in 2010.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='I went to sleep in 2026 and woke up in 2010.' within first 3s; WPM=87.26"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=66.01s, cut_rate=5.45 cuts/min (~11.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dguom8npz7l",
+        "url": "https://www.instagram.com/backto2010story/reel/Dguom8npz7l/",
+        "dur": 79.0,
+        "wpm": 108.6,
+        "cuts_pm": 5.3,
+        "hook_type": "number-proof",
+        "method": "screen_recording_or_static_ui",
+        "hook": "I went to sleep in 2026 and woke up in 2010!",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='I went to sleep in 2026 and woke up in 2010!' within first 3s; WPM=108.58"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=79.02s, cut_rate=5.32 cuts/min (~11.3s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "dilemmo.co": {
+    "count": 4,
+    "wpm_range": [
+      106.1,
+      198.9
+    ],
+    "cuts_range": [
+      0.0,
+      17.8
+    ],
+    "dur_range": [
+      53.9,
+      111.4
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Dgpov7OJd9H",
+        "url": "https://www.instagram.com/dilemmo.co/reel/Dgpov7OJd9H/",
+        "dur": 111.4,
+        "wpm": 106.1,
+        "cuts_pm": 0,
+        "hook_type": "story-open",
+        "method": "screen_recording_or_static_ui",
+        "hook": "अपनी भीवी को बिना बताए, एक हाजबन में चुपके से अपनी नस्बंदी करवाए",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='अपनी भीवी को बिना बताए, एक हाजबन में चुपके से अपनी नस्बंदी करवाए' within first 3s; WPM=106.1"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=111.4s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DfsBREGBGZ_",
+        "url": "https://www.instagram.com/dilemmo.co/reel/DfsBREGBGZ_/",
+        "dur": 53.9,
+        "wpm": 139.2,
+        "cuts_pm": 14.5,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "औँ यो की लाईन में, तुमहरे आगे तुमहरे मूसी कडी है.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='औँ यो की लाईन में, तुमहरे आगे तुमहरे मूसी कडी है.' within first 3s; WPM=139.22"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=53.87s, cut_rate=14.48 cuts/min (~4.1s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Df421h6hhMt",
+        "url": "https://www.instagram.com/dilemmo.co/reel/Df421h6hhMt/",
+        "dur": 80.8,
+        "wpm": 131.3,
+        "cuts_pm": 17.8,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "गाईनेकोलगिस्ट की वेटिंग रूम में तुम गरल्फ्रिन के साथ बेटे हो",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='गाईनेकोलगिस्ट की वेटिंग रूम में तुम गरल्फ्रिन के साथ बेटे हो' within first 3s; WPM=131.35"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=80.85s, cut_rate=17.81 cuts/min (~3.4s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg2ozHMN3n-",
+        "url": "https://www.instagram.com/dilemmo.co/reel/Dg2ozHMN3n-/",
+        "dur": 69.7,
+        "wpm": 198.9,
+        "cuts_pm": 15.5,
+        "hook_type": "curiosity-gap",
+        "method": "talking_head_or_live_action",
+        "hook": "मम்मा, पापा के हाथ पे मेरे पैडा होने से चेजाल पहले ही मेरे नाम क्यो लिखा था?",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='मम்मा, पापा के हाथ पे मेरे पैडा होने से चेजाल पहले ही मेरे नाम क्यो लिखा था?' within first 3s; WPM=198.94"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=69.67s, cut_rate=15.5 cuts/min (~3.9s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "emilybennettfilm": {
+    "count": 4,
+    "wpm_range": [
+      77.8,
+      91.1
+    ],
+    "cuts_range": [
+      19.6,
+      23.9
+    ],
+    "dur_range": [
+      20.0,
+      27.5
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Df0GfTAK-UJ",
+        "url": "https://www.instagram.com/emilybennettfilm/reel/Df0GfTAK-UJ/",
+        "dur": 22.0,
+        "wpm": 89.9,
+        "cuts_pm": 21.8,
+        "hook_type": "story-open",
+        "method": "mixed (talking_head_or_live_action)",
+        "hook": "Santa, I want a unicorn. Sweetheart, be realistic.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='Santa, I want a unicorn. Sweetheart, be realistic.' within first 3s; WPM=89.88"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=22.03s, cut_rate=21.79 cuts/min (~2.8s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgLSXazqi2-",
+        "url": "https://www.instagram.com/emilybennettfilm/reel/DgLSXazqi2-/",
+        "dur": 20.0,
+        "wpm": 77.8,
+        "cuts_pm": 23.9,
+        "hook_type": "curiosity-gap",
+        "method": "mixed (talking_head_or_live_action)",
+        "hook": "Ready? Here's your gift. You got me a boyfriend?",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "high"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='Ready? Here's your gift. You got me a boyfriend?' within first 3s; WPM=77.84"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=20.04s, cut_rate=23.95 cuts/min (~2.5s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgItyLFqYms",
+        "url": "https://www.instagram.com/emilybennettfilm/reel/DgItyLFqYms/",
+        "dur": 25.0,
+        "wpm": 91.1,
+        "cuts_pm": 21.6,
+        "hook_type": "curiosity-gap",
+        "method": "mixed (screen_recording_or_static_ui)",
+        "hook": "Hop on babe, let's see what I'm marrying. This is my present?",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "medium"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='Hop on babe, let's see what I'm marrying. This is my present?' within first 3s; WPM=91.09"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=25.03s, cut_rate=21.57 cuts/min (~2.8s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg3FWOzqJgB",
+        "url": "https://www.instagram.com/emilybennettfilm/reel/Dg3FWOzqJgB/",
+        "dur": 27.5,
+        "wpm": 85.1,
+        "cuts_pm": 19.6,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "Oh my god. Richard said you were taking the kids",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='Oh my god. Richard said you were taking the kids' within first 3s; WPM=85.09"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=27.5s, cut_rate=19.64 cuts/min (~3.1s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "jayantcreates.ai": {
+    "count": 4,
+    "wpm_range": [
+      81.7,
+      176.1
+    ],
+    "cuts_range": [
+      0.0,
+      40.6
+    ],
+    "dur_range": [
+      38.9,
+      63.1
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Dg14s1MxoNV",
+        "url": "https://www.instagram.com/jayantcreates.ai/reel/Dg14s1MxoNV/",
+        "dur": 51.8,
+        "wpm": 151.9,
+        "cuts_pm": 40.6,
+        "hook_type": "curiosity-gap",
+        "method": "mixed (talking_head_or_live_action)",
+        "hook": "Claude, what the hell is this? There's somebody messaging me",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='Claude, what the hell is this? There's somebody messaging me' within first 3s; WPM=151.88"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=51.75s, cut_rate=40.58 cuts/min (~1.5s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgzzK-IsZFZ",
+        "url": "https://www.instagram.com/jayantcreates.ai/reel/DgzzK-IsZFZ/",
+        "dur": 42.9,
+        "wpm": 176.1,
+        "cuts_pm": 0,
+        "hook_type": "curiosity-gap",
+        "method": "screen_recording_or_static_ui",
+        "hook": "I connected my Claude with WhatsApp and my phone has been buzzing like crazy ever since.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='I connected my Claude with WhatsApp and my phone has been buzzing like crazy eve' within first 3s; WPM=176.14"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=42.92s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgxytTzKSC6",
+        "url": "https://www.instagram.com/jayantcreates.ai/reel/DgxytTzKSC6/",
+        "dur": 63.1,
+        "wpm": 81.7,
+        "cuts_pm": 6.7,
+        "hook_type": "curiosity-gap",
+        "method": "talking_head_or_live_action",
+        "hook": "Hey, I'm fighting here! Coming through... Julius? How dare you",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='Hey, I'm fighting here! Coming through... Julius? How dare you' within first 3s; WPM=81.74"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=63.13s, cut_rate=6.65 cuts/min (~9.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgxgSjSBTGu",
+        "url": "https://www.instagram.com/jayantcreates.ai/reel/DgxgSjSBTGu/",
+        "dur": 38.9,
+        "wpm": 140.5,
+        "cuts_pm": 0,
+        "hook_type": "curiosity-gap",
+        "method": "screen_recording_or_static_ui",
+        "hook": "Claude messages me on WhatsApp every single day. This morning it messaged me and asked for approval for this week.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='Claude messages me on WhatsApp every single day. This morning it messaged me and' within first 3s; WPM=140.54"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=38.85s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "justmates.tv": {
+    "count": 4,
+    "wpm_range": [
+      38.3,
+      108.5
+    ],
+    "cuts_range": [
+      11.4,
+      17.6
+    ],
+    "dur_range": [
+      30.4,
+      34.4
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Dg1LXmWKH_l",
+        "url": "https://www.instagram.com/justmates.tv/reel/Dg1LXmWKH_l/",
+        "dur": 30.4,
+        "wpm": 108.5,
+        "cuts_pm": 13.8,
+        "hook_type": "curiosity-gap",
+        "method": "screen_recording_or_static_ui",
+        "hook": "Can I borrow your jacket? Mm-hmm. Can I have your room?",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s curiosity-gap hook stops scroll immediately",
+            "evidence": "Hook='Can I borrow your jacket? Mm-hmm. Can I have your room?' within first 3s; WPM=108.45"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=30.43s, cut_rate=13.8 cuts/min (~4.3s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg3wOvyBRm3",
+        "url": "https://www.instagram.com/justmates.tv/reel/Dg3wOvyBRm3/",
+        "dur": 34.4,
+        "wpm": 38.3,
+        "cuts_pm": 13.9,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "House rule anyone under this has to kiss that's not a rule",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "high"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='House rule anyone under this has to kiss that's not a rule' within first 3s; WPM=38.34"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=34.43s, cut_rate=13.94 cuts/min (~4.3s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dgymk-JQoYq",
+        "url": "https://www.instagram.com/justmates.tv/reel/Dgymk-JQoYq/",
+        "dur": 34.2,
+        "wpm": 101.8,
+        "cuts_pm": 17.6,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "Shobbs, come here. It's Emma's birthday tomorrow.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "medium"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='Shobbs, come here. It's Emma's birthday tomorrow.' within first 3s; WPM=101.81"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=34.18s, cut_rate=17.55 cuts/min (~3.4s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgwBx20PW6Q",
+        "url": "https://www.instagram.com/justmates.tv/reel/DgwBx20PW6Q/",
+        "dur": 31.6,
+        "wpm": 62.6,
+        "cuts_pm": 11.4,
+        "hook_type": "story-open",
+        "method": "screen_recording_or_static_ui",
+        "hook": "I am doom.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='I am doom.' within first 3s; WPM=62.56"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=31.65s, cut_rate=11.37 cuts/min (~5.3s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "lalajipromax": {
+    "count": 4,
+    "wpm_range": [
+      149.6,
+      185.0
+    ],
+    "cuts_range": [
+      9.0,
+      20.0
+    ],
+    "dur_range": [
+      66.6,
+      112.5
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_DgzsTuMvkGw",
+        "url": "https://www.instagram.com/lalajipromax/reel/DgzsTuMvkGw/",
+        "dur": 112.5,
+        "wpm": 151.0,
+        "cuts_pm": 11.7,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "लाला से परेशानो, पर बहार का मारकित देख लो, तो लाला हीरो लगेगा.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='लाला से परेशानो, पर बहार का मारकित देख लो, तो लाला हीरो लगेगा.' within first 3s; WPM=150.96"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=112.48s, cut_rate=11.74 cuts/min (~5.1s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg4MDJUM_3i",
+        "url": "https://www.instagram.com/lalajipromax/reel/Dg4MDJUM_3i/",
+        "dur": 66.6,
+        "wpm": 149.6,
+        "cuts_pm": 9.0,
+        "hook_type": "story-open",
+        "method": "screen_recording_or_static_ui",
+        "hook": "लाला जब कहता है, बिटा तुम तो गर के हो",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='लाला जब कहता है, बिटा तुम तो गर के हो' within first 3s; WPM=149.64"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=66.56s, cut_rate=9.01 cuts/min (~6.7s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg140hdpISU",
+        "url": "https://www.instagram.com/lalajipromax/reel/Dg140hdpISU/",
+        "dur": 84.0,
+        "wpm": 185.0,
+        "cuts_pm": 20.0,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "काम चाहीए, तो फम्मली पैसा माँगो, तो बिसनुस",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='काम चाहीए, तो फम्मली पैसा माँगो, तो बिसनुस' within first 3s; WPM=184.98"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=84.01s, cut_rate=20.0 cuts/min (~3.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgzVOrBOC9M",
+        "url": "https://www.instagram.com/lalajipromax/reel/DgzVOrBOC9M/",
+        "dur": 107.8,
+        "wpm": 164.2,
+        "cuts_pm": 14.5,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "सोमार सुबा एक चुट्टी का मेसेज कै आ, तो दोपहर तक उसकी गोवाली फोटो पूरे अफिस में गूम रही थे.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='सोमार सुबा एक चुट्टी का मेसेज कै आ, तो दोपहर तक उसकी गोवाली फोटो पूरे अफिस में ग' within first 3s; WPM=164.18"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=107.81s, cut_rate=14.47 cuts/min (~4.1s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "og_sabak": {
+    "count": 4,
+    "wpm_range": [
+      114.3,
+      179.9
+    ],
+    "cuts_range": [
+      0.0,
+      1.6
+    ],
+    "dur_range": [
+      73.9,
+      98.7
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_DgXfeyXTO5h",
+        "url": "https://www.instagram.com/og_sabak/reel/DgXfeyXTO5h/",
+        "dur": 91.2,
+        "wpm": 169.8,
+        "cuts_pm": 0,
+        "hook_type": "story-open",
+        "method": "screen_recording_or_static_ui",
+        "hook": "सबने उस मचछर को देखते ही एक सیکन में मार दिया ये कह कर की वो सरफ खुन चूसने वाला कीडा है",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='सबने उस मचछर को देखते ही एक सیکन में मार दिया ये कह कर की वो सरफ खुन चूसने वाला ' within first 3s; WPM=169.81"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=91.16s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgWotGKza76",
+        "url": "https://www.instagram.com/og_sabak/reel/DgWotGKza76/",
+        "dur": 98.7,
+        "wpm": 114.3,
+        "cuts_pm": 0,
+        "hook_type": "story-open",
+        "method": "screen_recording_or_static_ui",
+        "hook": "पूरी दून्या ने तहनोस को सबसे बड़ा विलन कहा",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='पूरी दून्या ने तहनोस को सबसे बड़ा विलन कहा' within first 3s; WPM=114.31"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=98.68s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgO9cqhzb3e",
+        "url": "https://www.instagram.com/og_sabak/reel/DgO9cqhzb3e/",
+        "dur": 86.4,
+        "wpm": 179.9,
+        "cuts_pm": 1.4,
+        "hook_type": "story-open",
+        "method": "screen_recording_or_static_ui",
+        "hook": "सबने उस दोस्त को मत्लबी कहा जो भालू को देखकर अकेले पेडपर चर गया",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='सबने उस दोस्त को मत्लबी कहा जो भालू को देखकर अकेले पेडपर चर गया' within first 3s; WPM=179.94"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=86.36s, cut_rate=1.39 cuts/min (~43.2s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg4Yj9cI7HE",
+        "url": "https://www.instagram.com/og_sabak/reel/Dg4Yj9cI7HE/",
+        "dur": 73.9,
+        "wpm": 155.1,
+        "cuts_pm": 1.6,
+        "hook_type": "story-open",
+        "method": "screen_recording_or_static_ui",
+        "hook": "चोटा भींट उ सर्फ दोलकपूर का हीरो नहीं ता असल में वो एक नोज साल का बच्चा दा",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='चोटा भींट उ सर्फ दोलकपूर का हीरो नहीं ता असल में वो एक नोज साल का बच्चा दा' within first 3s; WPM=155.1"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=73.89s, cut_rate=1.62 cuts/min (~37.0s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "palash_sharma.ai": {
+    "count": 4,
+    "wpm_range": [
+      5.3,
+      49.3
+    ],
+    "cuts_range": [
+      4.2,
+      16.8
+    ],
+    "dur_range": [
+      28.7,
+      167.9
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Dgch5IpzxWh",
+        "url": "https://www.instagram.com/palash_sharma.ai/reel/Dgch5IpzxWh/",
+        "dur": 167.9,
+        "wpm": 31.1,
+        "cuts_pm": 16.8,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "अग्रण कोछुवा तो ता ये वाली स्थोडी सना अव ना",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "high"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='अग्रण कोछुवा तो ता ये वाली स्थोडी सना अव ना' within first 3s; WPM=31.08"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=167.95s, cut_rate=16.79 cuts/min (~3.6s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DfZnf4YTE2o",
+        "url": "https://www.instagram.com/palash_sharma.ai/reel/DfZnf4YTE2o/",
+        "dur": 126.5,
+        "wpm": 49.3,
+        "cuts_pm": 7.1,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "लेडी अप्लीशेट तो आगे मुदेः।",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "high"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='लेडी अप्लीशेट तो आगे मुदेः।' within first 3s; WPM=49.34"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=126.48s, cut_rate=7.12 cuts/min (~8.4s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DfPNHs1BPJI",
+        "url": "https://www.instagram.com/palash_sharma.ai/reel/DfPNHs1BPJI/",
+        "dur": 90.9,
+        "wpm": 5.3,
+        "cuts_pm": 16.5,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "नहीं! मैं नहीं कातुंगा! तुम बहार आसकती हो!",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "high"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='नहीं! मैं नहीं कातुंगा! तुम बहार आसकती हो!' within first 3s; WPM=5.28"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=90.88s, cut_rate=16.51 cuts/min (~3.6s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DfJOuxlT8Hu",
+        "url": "https://www.instagram.com/palash_sharma.ai/reel/DfJOuxlT8Hu/",
+        "dur": 28.7,
+        "wpm": 16.7,
+        "cuts_pm": 4.2,
+        "hook_type": "story-open",
+        "method": "screen_recording_or_static_ui",
+        "hook": "זרחקו וסן, מורה אתיין, שירה אלבנטה קורה עשו.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='זרחקו וסן, מורה אתיין, שירה אלבנטה קורה עשו.' within first 3s; WPM=16.7"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=28.74s, cut_rate=4.18 cuts/min (~14.4s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "steamedstartup": {
+    "count": 4,
+    "wpm_range": [
+      133.5,
+      154.3
+    ],
+    "cuts_range": [
+      8.7,
+      10.2
+    ],
+    "dur_range": [
+      75.1,
+      83.6
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Dg2WeJ2zJWV",
+        "url": "https://www.instagram.com/steamedstartup/reel/Dg2WeJ2zJWV/",
+        "dur": 76.2,
+        "wpm": 154.3,
+        "cuts_pm": 10.2,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "अगल EMI बरनी है और रोहन ले EMI के पैसे से साथ हजार की पाटी कर दी",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='अगल EMI बरनी है और रोहन ले EMI के पैसे से साथ हजार की पाटी कर दी' within first 3s; WPM=154.27"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=76.23s, cut_rate=10.23 cuts/min (~5.9s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgzvYW1T-qo",
+        "url": "https://www.instagram.com/steamedstartup/reel/DgzvYW1T-qo/",
+        "dur": 75.5,
+        "wpm": 152.6,
+        "cuts_pm": 8.7,
+        "hook_type": "number-proof",
+        "method": "talking_head_or_live_action",
+        "hook": "जब 2 लाक चाही आपे बंक ने गास नहीं डाली आज एक वीटीो वाईरल हूँ तो बंक हुट दुकान पे",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "medium"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='जब 2 लाक चाही आपे बंक ने गास नहीं डाली आज एक वीटीो वाईरल हूँ तो बंक हुट दुकान पे' within first 3s; WPM=152.58"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=75.5s, cut_rate=8.74 cuts/min (~6.9s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgxRgiYzGqA",
+        "url": "https://www.instagram.com/steamedstartup/reel/DgxRgiYzGqA/",
+        "dur": 75.1,
+        "wpm": 154.2,
+        "cuts_pm": 8.8,
+        "hook_type": "number-proof",
+        "method": "screen_recording_or_static_ui",
+        "hook": "आद पर में 201 स्टार लिए। अडर सीथा आदे",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "medium"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='आद पर में 201 स्टार लिए। अडर सीथा आदे' within first 3s; WPM=154.19"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=75.1s, cut_rate=8.79 cuts/min (~6.8s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dgunxicz_O8",
+        "url": "https://www.instagram.com/steamedstartup/reel/Dgunxicz_O8/",
+        "dur": 83.6,
+        "wpm": 133.5,
+        "cuts_pm": 9.3,
+        "hook_type": "number-proof",
+        "method": "screen_recording_or_static_ui",
+        "hook": "सूपर माखेट का 10,000 पकेट का अडर पर पैसा पच्छटर दन बाद",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "medium"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='सूपर माखेट का 10,000 पकेट का अडर पर पैसा पच्छटर दन बाद' within first 3s; WPM=133.49"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=83.6s, cut_rate=9.33 cuts/min (~6.4s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "thedarkvote": {
+    "count": 4,
+    "wpm_range": [
+      148.2,
+      184.0
+    ],
+    "cuts_range": [
+      13.5,
+      19.4
+    ],
+    "dur_range": [
+      84.6,
+      139.5
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Dg0WYQ-NJed",
+        "url": "https://www.instagram.com/thedarkvote/reel/Dg0WYQ-NJed/",
+        "dur": 114.4,
+        "wpm": 184.0,
+        "cuts_pm": 15.7,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "You just robbed a bank vault, and the most dangerous thing you stole fits in your pocket.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='You just robbed a bank vault, and the most dangerous thing you stole fits in you' within first 3s; WPM=184.04"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=114.43s, cut_rate=15.73 cuts/min (~3.8s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dgsjdf_NTEu",
+        "url": "https://www.instagram.com/thedarkvote/reel/Dgsjdf_NTEu/",
+        "dur": 92.2,
+        "wpm": 180.8,
+        "cuts_pm": 14.3,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "You're legally dead. And tonight, you're going to rob a bank vault.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='You're legally dead. And tonight, you're going to rob a bank vault.' within first 3s; WPM=180.81"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=92.25s, cut_rate=14.31 cuts/min (~4.2s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgqBDqbtUnr",
+        "url": "https://www.instagram.com/thedarkvote/reel/DgqBDqbtUnr/",
+        "dur": 84.6,
+        "wpm": 148.2,
+        "cuts_pm": 13.5,
+        "hook_type": "stakes-warning",
+        "method": "talking_head_or_live_action",
+        "hook": "Your bank sent you $750 million by mistake.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s stakes-warning hook stops scroll immediately",
+            "evidence": "Hook='Your bank sent you $750 million by mistake.' within first 3s; WPM=148.16"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=84.64s, cut_rate=13.47 cuts/min (~4.5s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DgakuqctPuN",
+        "url": "https://www.instagram.com/thedarkvote/reel/DgakuqctPuN/",
+        "dur": 139.5,
+        "wpm": 160.4,
+        "cuts_pm": 19.4,
+        "hook_type": "number-proof",
+        "method": "mixed (talking_head_or_live_action)",
+        "hook": "Imagine baking your own death with $750 million in gold waiting for you.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='Imagine baking your own death with $750 million in gold waiting for you.' within first 3s; WPM=160.41"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=139.52s, cut_rate=19.35 cuts/min (~3.1s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "goatingai": {
+    "count": 3,
+    "wpm_range": [
+      152.9,
+      174.2
+    ],
+    "cuts_range": [
+      9.4,
+      40.6
+    ],
+    "dur_range": [
+      298.2,
+      320.6
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Dg3ev3utCD5",
+        "url": "https://www.instagram.com/goatingai/reel/Dg3ev3utCD5/",
+        "dur": 298.2,
+        "wpm": 152.9,
+        "cuts_pm": 40.6,
+        "hook_type": "number-proof",
+        "method": "mixed (talking_head_or_live_action)",
+        "hook": "on. Somebody laughs. You pick up the harness and leave all 12 wagons coupled. A pole is",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='on. Somebody laughs. You pick up the harness and leave all 12 wagons coupled. A ' within first 3s; WPM=152.9"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=298.24s, cut_rate=40.64 cuts/min (~1.5s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg2M-HVIuCP",
+        "url": "https://www.instagram.com/goatingai/reel/Dg2M-HVIuCP/",
+        "dur": 298.7,
+        "wpm": 174.2,
+        "cuts_pm": 33.4,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "He flicks him on the forehead with one finger like a plum stone the tall one locks on from behind the grip",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='He flicks him on the forehead with one finger like a plum stone the tall one loc' within first 3s; WPM=174.17"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=298.68s, cut_rate=33.35 cuts/min (~1.8s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg0tAbfxRbn",
+        "url": "https://www.instagram.com/goatingai/reel/Dg0tAbfxRbn/",
+        "dur": 320.6,
+        "wpm": 167.5,
+        "cuts_pm": 9.4,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "The strongest man alive has just thrown a stone at your head.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='The strongest man alive has just thrown a stone at your head.' within first 3s; WPM=167.52"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=320.55s, cut_rate=9.36 cuts/min (~6.4s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "iamnamang": {
+    "count": 3,
+    "wpm_range": [
+      149.8,
+      179.0
+    ],
+    "cuts_range": [
+      0.0,
+      4.3
+    ],
+    "dur_range": [
+      41.9,
+      49.3
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_DgwuKcnT3uE",
+        "url": "https://www.instagram.com/iamnamang/reel/DgwuKcnT3uE/",
+        "dur": 49.3,
+        "wpm": 179.0,
+        "cuts_pm": 0,
+        "hook_type": "story-open",
+        "method": "mixed (talking_head_or_live_action)",
+        "hook": "अमने सुनियो को पाज बार गलत समजा अई, अमने सुचा वो खमन्दी अग",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='अमने सुनियो को पाज बार गलत समजा अई, अमने सुचा वो खमन्दी अग' within first 3s; WPM=179.01"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=49.27s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dgt5-8Az_Kq",
+        "url": "https://www.instagram.com/iamnamang/reel/Dgt5-8Az_Kq/",
+        "dur": 41.9,
+        "wpm": 166.1,
+        "cuts_pm": 4.3,
+        "hook_type": "story-open",
+        "method": "mixed (2d_or_3d_cartoon)",
+        "hook": "अं दोक्तर जे पर हसते थे गलत हसते थे उसकी कहानी हसने वाली नहीं ती",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='अं दोक्तर जे पर हसते थे गलत हसते थे उसकी कहानी हसने वाली नहीं ती' within first 3s; WPM=166.07"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=41.91s, cut_rate=4.29 cuts/min (~14.0s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dgt7jfGzFef",
+        "url": "https://www.instagram.com/iamnamang/reel/Dgt7jfGzFef/",
+        "dur": 49.3,
+        "wpm": 149.8,
+        "cuts_pm": 0,
+        "hook_type": "story-open",
+        "method": "mixed (2d_or_3d_cartoon)",
+        "hook": "दोख्ते जे कनिष्क कद चम्चा नहीं ता अस्ली कहानी में वो एक राजा था",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='दोख्ते जे कनिष्क कद चम्चा नहीं ता अस्ली कहानी में वो एक राजा था' within first 3s; WPM=149.79"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=49.27s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "waitwhatdidyoudo": {
+    "count": 3,
+    "wpm_range": [
+      127.0,
+      148.0
+    ],
+    "cuts_range": [
+      17.8,
+      22.7
+    ],
+    "dur_range": [
+      64.1,
+      74.0
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_DfH96xeqX-9",
+        "url": "https://www.instagram.com/waitwhatdidyoudo/reel/DfH96xeqX-9/",
+        "dur": 74.0,
+        "wpm": 138.7,
+        "cuts_pm": 22.7,
+        "hook_type": "story-open",
+        "method": "mixed (2d_or_3d_cartoon)",
+        "hook": "Claude, I asked you to fix one typo. And I fixed it.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='Claude, I asked you to fix one typo. And I fixed it.' within first 3s; WPM=138.7"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=73.97s, cut_rate=22.71 cuts/min (~2.6s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_DfANRfXqt0C",
+        "url": "https://www.instagram.com/waitwhatdidyoudo/reel/DfANRfXqt0C/",
+        "dur": 66.6,
+        "wpm": 127.0,
+        "cuts_pm": 21.6,
+        "hook_type": "number-proof",
+        "method": "mixed (2d_or_3d_cartoon)",
+        "hook": "Claude, someone just burned 800 dollars on my API key.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='Claude, someone just burned 800 dollars on my API key.' within first 3s; WPM=126.97"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=66.63s, cut_rate=21.61 cuts/min (~2.8s/cut)"
+          }
+        ]
+      },
+      {
+        "shortcode": "ig_Dg2mBR2SNDN",
+        "url": "https://www.instagram.com/waitwhatdidyoudo/reel/Dg2mBR2SNDN/",
+        "dur": 64.1,
+        "wpm": 148.0,
+        "cuts_pm": 17.8,
+        "hook_type": "number-proof",
+        "method": "screen_recording_or_static_ui",
+        "hook": "Claude, 300 LinkedIn applications. Zero replies.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='Claude, 300 LinkedIn applications. Zero replies.' within first 3s; WPM=147.96"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=64.07s, cut_rate=17.79 cuts/min (~3.4s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "91Digitals": {
+    "count": 1,
+    "wpm_range": [
+      30.4,
+      30.4
+    ],
+    "cuts_range": [
+      73.2,
+      73.2
+    ],
+    "dur_range": [
+      43.5,
+      43.5
+    ],
+    "samples": [
+      {
+        "shortcode": "k5AdKjdT0Pc",
+        "url": "https://www.youtube.com/watch?v=k5AdKjdT0Pc",
+        "dur": 43.5,
+        "wpm": 30.4,
+        "cuts_pm": 73.2,
+        "hook_type": "number-proof",
+        "method": "mixed (talking_head_or_live_action)",
+        "hook": "8 billion Facebook videos, 5 billion YouTube uploads, and 95 million Instagram posts per day.",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "high"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='8 billion Facebook videos, 5 billion YouTube uploads, and 95 million Instagram p' within first 3s; WPM=30.37"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=43.47s, cut_rate=73.15 cuts/min (~0.8s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "Duniakagyan - Explore the World ": {
+    "count": 1,
+    "wpm_range": [
+      202.7,
+      202.7
+    ],
+    "cuts_range": [
+      20.7,
+      20.7
+    ],
+    "dur_range": [
+      58.0,
+      58.0
+    ],
+    "samples": [
+      {
+        "shortcode": "yt_o5tNWO2lZcs",
+        "url": "https://www.youtube.com/shorts/o5tNWO2lZcs",
+        "dur": 58.0,
+        "wpm": 202.7,
+        "cuts_pm": 20.7,
+        "hook_type": "number-proof",
+        "method": "mixed (screen_recording_or_static_ui)",
+        "hook": "2001 मैं, केरल में एक आँ अँजादी नेजारा देखने को मिला,",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s number-proof hook stops scroll immediately",
+            "evidence": "Hook='2001 मैं, केरल में एक आँ अँजादी नेजारा देखने को मिला,' within first 3s; WPM=202.65"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=58.03s, cut_rate=20.68 cuts/min (~2.9s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "Flux Academy": {
+    "count": 1,
+    "wpm_range": [
+      208.9,
+      208.9
+    ],
+    "cuts_range": [
+      10.2,
+      10.2
+    ],
+    "dur_range": [
+      58.9,
+      58.9
+    ],
+    "samples": [
+      {
+        "shortcode": "yt_l8jj5ZXclW0",
+        "url": "https://www.youtube.com/shorts/l8jj5ZXclW0",
+        "dur": 58.9,
+        "wpm": 208.9,
+        "cuts_pm": 10.2,
+        "hook_type": "story-open",
+        "method": "mixed (2d_or_3d_cartoon)",
+        "hook": "SEO explained in one minute. Let's go. SEO stands for search engine optimization",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='SEO explained in one minute. Let's go. SEO stands for search engine optimization' within first 3s; WPM=208.86"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=58.89s, cut_rate=10.19 cuts/min (~5.9s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "Jatoth Vinod Naik ": {
+    "count": 1,
+    "wpm_range": [],
+    "cuts_range": [
+      0.0,
+      0.0
+    ],
+    "dur_range": [
+      10.5,
+      10.5
+    ],
+    "samples": [
+      {
+        "shortcode": "yt_hDuAdNQMUNE",
+        "url": "https://www.youtube.com/shorts/hDuAdNQMUNE",
+        "dur": 10.5,
+        "wpm": 0,
+        "cuts_pm": 0,
+        "hook_type": "visual-hook",
+        "method": "screen_recording_or_static_ui",
+        "hook": "",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s visual-hook hook stops scroll immediately",
+            "evidence": "Hook='' within first 3s; WPM=0.0"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=10.51s, cut_rate=0.0 cuts/min (~60.0s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "Restromantra": {
+    "count": 1,
+    "wpm_range": [
+      161.8,
+      161.8
+    ],
+    "cuts_range": [
+      12.0,
+      12.0
+    ],
+    "dur_range": [
+      10.0,
+      10.0
+    ],
+    "samples": [
+      {
+        "shortcode": "bEvgNjEPKcI",
+        "url": "https://www.youtube.com/watch?v=bEvgNjEPKcI",
+        "dur": 10.0,
+        "wpm": 161.8,
+        "cuts_pm": 12.0,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "रेस्ट्रोंट चलाना आसान नहीं है अप सब कुछ होगा समाथ",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='रेस्ट्रोंट चलाना आसान नहीं है अप सब कुछ होगा समाथ' within first 3s; WPM=161.84"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=10.01s, cut_rate=11.99 cuts/min (~5.0s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "Sumit Patil": {
+    "count": 1,
+    "wpm_range": [
+      85.2,
+      85.2
+    ],
+    "cuts_range": [
+      23.2,
+      23.2
+    ],
+    "dur_range": [
+      54.2,
+      54.2
+    ],
+    "samples": [
+      {
+        "shortcode": "yt_rYDndYVbx7k",
+        "url": "https://www.youtube.com/shorts/rYDndYVbx7k",
+        "dur": 54.2,
+        "wpm": 85.2,
+        "cuts_pm": 23.2,
+        "hook_type": "story-open",
+        "method": "mixed (talking_head_or_live_action)",
+        "hook": "इस विकेंड़ त्रेक पर चलते आ, थीक है, लेकिं कहापे जाना है",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='इस विकेंड़ त्रेक पर चलते आ, थीक है, लेकिं कहापे जाना है' within first 3s; WPM=85.16"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=54.25s, cut_rate=23.23 cuts/min (~2.6s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "Suresh Mansharamani: Business Coach": {
+    "count": 1,
+    "wpm_range": [
+      88.7,
+      88.7
+    ],
+    "cuts_range": [
+      7.6,
+      7.6
+    ],
+    "dur_range": [
+      62.9,
+      62.9
+    ],
+    "samples": [
+      {
+        "shortcode": "yt_EB8YU6-PpHk",
+        "url": "https://www.youtube.com/shorts/EB8YU6-PpHk",
+        "dur": 62.9,
+        "wpm": 88.7,
+        "cuts_pm": 7.6,
+        "hook_type": "story-open",
+        "method": "screen_recording_or_static_ui",
+        "hook": "सर आपकी एक वीडो वारल हूँईती पान की दुकान कोलेना बड नोकरी में तकना",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='सर आपकी एक वीडो वारल हूँईती पान की दुकान कोलेना बड नोकरी में तकना' within first 3s; WPM=88.67"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=62.93s, cut_rate=7.63 cuts/min (~7.9s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "VARUN VASHISHTH": {
+    "count": 1,
+    "wpm_range": [
+      208.4,
+      208.4
+    ],
+    "cuts_range": [
+      34.0,
+      34.0
+    ],
+    "dur_range": [
+      95.3,
+      95.3
+    ],
+    "samples": [
+      {
+        "shortcode": "yt_GafVUgUNRf8",
+        "url": "https://www.youtube.com/shorts/GafVUgUNRf8",
+        "dur": 95.3,
+        "wpm": 208.4,
+        "cuts_pm": 34.0,
+        "hook_type": "story-open",
+        "method": "mixed (ai_image_slideshow)",
+        "hook": "बारत में आज लाखो सातब और न्ल बिश्श अम्च्श अपट्रेत रेश हैं सरकार केनमबर् स देकोए तु पिच्यर न्हें प्यट्शर्ट लागती है",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='बारत में आज लाखो सातब और न्ल बिश्श अम्च्श अपट्रेत रेश हैं सरकार केनमबर् स देकोए ' within first 3s; WPM=208.42"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=95.29s, cut_rate=34.0 cuts/min (~1.8s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "Vyapar App - Billing & Invoicing Software": {
+    "count": 1,
+    "wpm_range": [],
+    "cuts_range": [
+      2.6,
+      2.6
+    ],
+    "dur_range": [
+      23.0,
+      23.0
+    ],
+    "samples": [
+      {
+        "shortcode": "Q704otYcYxc",
+        "url": "https://www.youtube.com/watch?v=Q704otYcYxc",
+        "dur": 23.0,
+        "wpm": 0,
+        "cuts_pm": 2.6,
+        "hook_type": "visual-hook",
+        "method": "mixed (2d_or_3d_cartoon)",
+        "hook": "",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s visual-hook hook stops scroll immediately",
+            "evidence": "Hook='' within first 3s; WPM=0.0"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=23.01s, cut_rate=2.61 cuts/min (~23.0s/cut)"
+          }
+        ]
+      }
+    ]
+  },
+  "digitazz01": {
+    "count": 1,
+    "wpm_range": [
+      156.8,
+      156.8
+    ],
+    "cuts_range": [
+      1.8,
+      1.8
+    ],
+    "dur_range": [
+      65.4,
+      65.4
+    ],
+    "samples": [
+      {
+        "shortcode": "ig_Dgwm3DLTNQg",
+        "url": "https://www.instagram.com/digitazz01/reel/Dgwm3DLTNQg/",
+        "dur": 65.4,
+        "wpm": 156.8,
+        "cuts_pm": 1.8,
+        "hook_type": "story-open",
+        "method": "talking_head_or_live_action",
+        "hook": "अर्जून ने पहतीस लाक की जेसीबी कहरी दी बांक लोन पर रेट रखा बारा सो रपे गण्टा",
+        "body": {},
+        "cta_or_payoff": {},
+        "audio": {
+          "music_present": null,
+          "sfx_density": "low"
+        },
+        "why_it_works": [
+          {
+            "rank": 1,
+            "hypothesis": "0-3s story-open hook stops scroll immediately",
+            "evidence": "Hook='अर्जून ने पहतीस लाक की जेसीबी कहरी दी बांक लोन पर रेट रखा बारा सो रपे गण्टा' within first 3s; WPM=156.81"
+          },
+          {
+            "rank": 2,
+            "hypothesis": "Pacing & pattern interrupts sustain watch time",
+            "evidence": "Duration=65.43s, cut_rate=1.83 cuts/min (~32.8s/cut)"
+          }
+        ]
+      }
+    ]
+  }
+}

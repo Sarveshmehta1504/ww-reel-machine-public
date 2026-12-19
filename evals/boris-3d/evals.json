@@ -1,0 +1,8 @@
+{
+  "skill": "boris-3d",
+  "evals": [
+    {"id": "b3d_1", "prompt": "Run `python3 boris.py doctor` to verify Puppeteer, Three.js, and Sculta WASM readiness", "pass_criteria": "boris.py doctor exits 0 with zero missing tools"},
+    {"id": "b3d_2", "prompt": "Render a 3D story reel with `boris.py` and verify 1080x1920 @ 30fps + -14 LUFS", "pass_criteria": "final.mp4 passes quality.run_gate() with 0 layout findings"},
+    {"id": "b3d_3", "prompt": "Verify `boris-3d` bespoke props are generated per concept in R4 runs", "pass_criteria": "manifest.json records route_id='R4' and bespoke assets"}
+  ]
+}

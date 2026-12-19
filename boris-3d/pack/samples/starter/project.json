@@ -1,0 +1,7 @@
+{
+  "engine": "starter",
+  "title": "Sample: every style starts somewhere",
+  "scenes": ["s01_palette"],
+  "end": 5.5,
+  "settings": { "format": "vertical", "dim": "2d", "theme": "base" }
+}

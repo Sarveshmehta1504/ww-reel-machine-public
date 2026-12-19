@@ -1,0 +1,130 @@
+{
+  "title": "Why I Checked My Client's Phone at 2:14 AM",
+  "caption": "He thought his ads stopped working. Then we opened his WhatsApp at 2:14 AM. Comment FLOW and I'll send you the exact 4-second reply setup.",
+  "beats": [
+    {
+      "tag": "2:14 AM • CASE LOG",
+      "vo": "Last Tuesday at 2:14 AM, a jewellery founder called me panicking: 'We spent sixty thousand on ads today, and got zero sales.'",
+      "lines": [
+        [
+          ["2:14 AM:", "ser"],
+          ["ZERO SALES FROM ADS?", "hi"]
+        ]
+      ],
+      "vis": "phone_alert",
+      "data": {
+        "clock": "2:14 AM",
+        "sub": "Rs. 60,000 AD SPEND • 0 SALES",
+        "notifs": [
+          ["11:42 PM", "Client Call", "\"We spent 60k today, zero sales!\"", [248, 113, 113]],
+          ["11:45 PM", "Meta Ads", "43 Conversations Started", [56, 189, 248]],
+          ["2:14 AM", "Status", "Opened his WhatsApp Business...", [245, 196, 81]]
+        ]
+      }
+    },
+    {
+      "tag": "THE REAL PROBLEM",
+      "vo": "I opened his WhatsApp Business app. Forty-three unread messages sitting since 9 PM. Every single one said: 'Price?' or 'Is this available?'",
+      "lines": [
+        [
+          ["43 UNREAD DMs", "hi"],
+          ["SITTING SINCE 9 PM", "md"]
+        ]
+      ],
+      "vis": "chat_dialogue",
+      "data": {
+        "header": "WhatsApp Business • 43 Unread",
+        "messages": [
+          ["left", "9:12 PM", "Hi, price for this bridal necklace?"],
+          ["left", "9:28 PM", "Is this available in gold?"],
+          ["left", "10:04 PM", "Hello? Need it for Friday..."]
+        ]
+      }
+    },
+    {
+      "tag": "WHAT HAPPENED NEXT",
+      "vo": "By the time his team replied at 11 the next morning, thirty-eight of those buyers had already ordered from another store.",
+      "lines": [
+        [
+          ["38 OF 43 BUYERS", "hi"],
+          ["ALREADY BOUGHT ELSEWHERE", "md"]
+        ]
+      ],
+      "vis": "split_compare",
+      "data": {
+        "left": ["11:00 AM REPLY", "38 / 43", "Bought from competitor"],
+        "right": ["4-SECOND REPLY", "19 Visits", "Booked automatically"]
+      }
+    },
+    {
+      "tag": "THE DROP-OFF MATH",
+      "vo": "Look at the drop-off curve. Wait five minutes to reply, and your conversion rate drops eighty percent. Wait overnight, and it's literally zero.",
+      "lines": [
+        [
+          ["5 MIN DELAY =", "md"],
+          ["-80% CONVERSION", "hi"]
+        ]
+      ],
+      "vis": "dropoff_graph",
+      "data": {
+        "title": "Lead Conversion vs Reply Speed",
+        "good": "4s reply -> Booked",
+        "bad": "5+ min delay -> -80% drop",
+        "foot": "Every minute of silence burns your ad budget"
+      }
+    },
+    {
+      "tag": "THE 4-SECOND FIX",
+      "vo": "So we didn't touch his ad budget. We plugged in an automated four-second reply flow that answers pricing, sends photos, and books store visits while he sleeps.",
+      "lines": [
+        [
+          ["SAME AD BUDGET.", "md"],
+          ["4-SECOND AI REPLY.", "hi"]
+        ]
+      ],
+      "vis": "chat_dialogue",
+      "data": {
+        "header": "Automated Flow • Active 24x7",
+        "messages": [
+          ["left", "11:42 PM", "Price for the bridal set?"],
+          ["right", "11:42 PM • 4s", "Rs. 48,500! Sent 3 HD photos."],
+          ["right", "11:43 PM", "Book tomorrow 4 PM visit? -> Confirmed"]
+        ]
+      }
+    },
+    {
+      "tag": "7 DAYS LATER",
+      "vo": "Same ad spend. Next seven days: nineteen booked showroom visits and four point two lakhs in closed orders — mostly between 10 PM and 2 AM.",
+      "lines": [
+        [
+          ["19 VISITS +", "md"],
+          ["Rs. 4.2L IN 7 DAYS", "hi"]
+        ]
+      ],
+      "vis": "dashboard_burst",
+      "data": {
+        "label": "7-DAY RESULT • SAME AD SPEND",
+        "value": "Rs. 4.2L",
+        "sub": "19 Showroom Visits Booked",
+        "note": "Most orders came between 10 PM & 2 AM"
+      }
+    },
+    {
+      "tag": "PART 1 COMPLETE",
+      "vo": "Before you blame your ads, check your unread DMs at midnight. Comment FLOW and I'll send you the exact setup.",
+      "lines": [
+        [
+          ["Comment", "md"],
+          ["“FLOW”", "hi"]
+        ]
+      ],
+      "vis": "story_cta",
+      "keyword": "FLOW",
+      "data": {
+        "top": "CHECK YOUR UNREAD DMs TONIGHT",
+        "keyword": "FLOW",
+        "sub": "I'll send the exact 4-second reply setup"
+      }
+    }
+  ]
+}

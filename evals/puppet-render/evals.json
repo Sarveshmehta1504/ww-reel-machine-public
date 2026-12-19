@@ -1,0 +1,8 @@
+{
+  "skill": "puppet-render",
+  "evals": [
+    {"id": "pr_1", "prompt": "Render a 2-character shop dialogue reel with render_puppet.py using 3-layer parallax and animated UI cards", "pass_criteria": "1080x1920 30fps MP4 with manifest.json and cut_count >= 3"},
+    {"id": "pr_2", "prompt": "Verify audio loudness and Whisper word-aligned lip-sync in manifest.json", "pass_criteria": "quality.run_gate passes and manifest.json records word_alignment"},
+    {"id": "pr_3", "prompt": "Run novelty gate against prior reels", "pass_criteria": "reel.py novelty exits 0 when asset_overlap_pct <= 25%"}
+  ]
+}

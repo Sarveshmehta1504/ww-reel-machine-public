@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>PS1 Engine Player</title>
+<script type="importmap">
+{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }
+</script>
+<style>
+  :root { --bg:#0b0b0d; --fg:#d6d6d6; --dim:#777; --acc:#ffe14a; }
+  html,body { margin:0; background:var(--bg); color:var(--fg); font:13px/1.4 ui-monospace,Consolas,monospace; }
+  #wrap { display:flex; gap:16px; padding:12px; align-items:flex-start; }
+  #view { image-rendering:pixelated; height:calc(100vh - 90px); background:#000; }
+  #side { flex:1; min-width:260px; max-height:calc(100vh - 24px); overflow:auto; }
+  #bar { display:flex; gap:8px; align-items:center; padding:0 12px; }
+  #scrub { flex:1; }
+  button { background:#222; color:var(--fg); border:1px solid #444; padding:4px 10px; cursor:pointer; }
+  .shot { padding:2px 4px; cursor:pointer; } .shot.on { background:#332; color:var(--acc); }
+  .err { color:#ff6b6b } .warn { color:#f0b44a }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="view"></canvas><div id="side"><div id="title"></div><div id="shots"></div><pre id="qa"></pre></div></div>
+<div id="bar"><button id="play">▶</button><input id="scrub" type="range" min="0" max="1000" value="0"><span id="tc">0.00</span><button id="qab">QA</button></div>
+<audio id="aud"></audio>
+<script type="module">
+import '/engine/engine.js';
+const q = new URLSearchParams(location.search);
+const E = new window.Engine();
+window.E = E;
+const headless = q.get('mode') === 'render';
+const info = await E.init('/' + q.get('v'), { canvasEl: document.getElementById('view') });
+window.INFO = info;
+window.READY = true;
+if (!headless) {
+  const view = document.getElementById('view'), scrub = document.getElementById('scrub'), tc = document.getElementById('tc'), aud = document.getElementById('aud');
+  document.getElementById('title').textContent = `${info.title} - ${info.duration.toFixed(1)}s @ ${info.fps}fps, ${info.W}x${info.H}`;
+  if (info.audio) aud.src = E.base + info.audio;
+  const shotsEl = document.getElementById('shots');
+  info.shots.forEach((s, i) => { const d = document.createElement('div'); d.className = 'shot'; d.textContent = `${s.t0.toFixed(1)}-${s.t1.toFixed(1)}  [${s.set}] ${s.name}`; d.onclick = () => seek(s.t0 + 0.01); shotsEl.appendChild(d); });
+  let t = +(q.get('t') || 0), playing = false, last = 0;
+  const draw = () => { E.renderAt(Math.min(t, info.duration - 1 / info.fps)); tc.textContent = t.toFixed(2); scrub.value = (t / info.duration) * 1000;
+    [...shotsEl.children].forEach((c, i) => c.classList.toggle('on', t >= info.shots[i].t0 && t < info.shots[i].t1)); };
+  const seek = (x) => { t = x; aud.currentTime = t; draw(); };
+  scrub.oninput = () => seek((scrub.value / 1000) * info.duration);
+  document.getElementById('play').onclick = () => { playing = !playing; if (playing) { aud.currentTime = t; aud.play().catch(() => {}); last = performance.now(); } else aud.pause(); };
+  document.getElementById('qab').onclick = () => { const r = E.validate(0.25); document.getElementById('qa').innerHTML = r.map((i) => `<div class="${i.level === 'error' ? 'err' : 'warn'}">${i.t ?? '-'}s ${i.code} [${i.shot || i.set}] ${i.msg}</div>`).join('') || 'clean'; draw(); };
+  const loop = (now) => { if (playing) { t = info.audio && !aud.paused ? aud.currentTime : t + (now - last) / 1000; last = now; if (t >= info.duration) { playing = false; aud.pause(); } draw(); } requestAnimationFrame(loop); };
+  draw(); requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>

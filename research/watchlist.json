@@ -1,0 +1,96 @@
+{
+  "updated_at": "2026-12-15",
+  "purpose": "15 target viral creator accounts for Phase 1 ReelDNA research",
+  "accounts": [
+    {
+      "handle": "justmates.tv",
+      "url": "https://www.instagram.com/justmates.tv/",
+      "reels_url": "https://www.instagram.com/justmates.tv/reels/",
+      "niche": "comedy-skit-ensemble"
+    },
+    {
+      "handle": "ashutoshwithclaude",
+      "url": "https://www.instagram.com/ashutoshwithclaude/reels/",
+      "reels_url": "https://www.instagram.com/ashutoshwithclaude/reels/",
+      "niche": "ai-dev-storytelling"
+    },
+    {
+      "handle": "goatingai",
+      "url": "https://www.instagram.com/goatingai/reels/",
+      "reels_url": "https://www.instagram.com/goatingai/reels/",
+      "niche": "ai-automation-tutorials"
+    },
+    {
+      "handle": "iamnamang",
+      "url": "https://www.instagram.com/iamnamang/reels/",
+      "reels_url": "https://www.instagram.com/iamnamang/reels/",
+      "niche": "tech-business-storytelling"
+    },
+    {
+      "handle": "thedarkvote",
+      "url": "https://www.instagram.com/thedarkvote/reels/",
+      "reels_url": "https://www.instagram.com/thedarkvote/reels/",
+      "niche": "dark-history-politics-explainer"
+    },
+    {
+      "handle": "jayantcreates.ai",
+      "url": "https://www.instagram.com/jayantcreates.ai/reels/",
+      "reels_url": "https://www.instagram.com/jayantcreates.ai/reels/",
+      "niche": "ai-workflow-demos"
+    },
+    {
+      "handle": "og_sabak",
+      "url": "https://www.instagram.com/og_sabak/reels/",
+      "reels_url": "https://www.instagram.com/og_sabak/reels/",
+      "niche": "hindi-story-explainer"
+    },
+    {
+      "handle": "lalajipromax",
+      "url": "https://www.instagram.com/lalajipromax/reels/",
+      "reels_url": "https://www.instagram.com/lalajipromax/reels/",
+      "niche": "indian-business-comedy"
+    },
+    {
+      "handle": "backto2010story",
+      "url": "https://www.instagram.com/backto2010story/reels/",
+      "reels_url": "https://www.instagram.com/backto2010story/reels/",
+      "niche": "nostalgia-time-travel-series"
+    },
+    {
+      "handle": "dilemmo.co",
+      "url": "https://www.instagram.com/dilemmo.co/reels/",
+      "reels_url": "https://www.instagram.com/dilemmo.co/reels/",
+      "niche": "hindi-moral-dilemma-scenarios"
+    },
+    {
+      "handle": "digitazz01",
+      "url": "https://www.instagram.com/digitazz01/reels/",
+      "reels_url": "https://www.instagram.com/digitazz01/reels/",
+      "niche": "digital-marketing-tech"
+    },
+    {
+      "handle": "waitwhatdidyoudo",
+      "url": "https://www.instagram.com/waitwhatdidyoudo/reels/",
+      "reels_url": "https://www.instagram.com/waitwhatdidyoudo/reels/",
+      "niche": "shock-story-explainer"
+    },
+    {
+      "handle": "palash_sharma.ai",
+      "url": "https://www.instagram.com/palash_sharma.ai/reels/",
+      "reels_url": "https://www.instagram.com/palash_sharma.ai/reels/",
+      "niche": "ai-tools-creator"
+    },
+    {
+      "handle": "emilybennettfilm",
+      "url": "https://www.instagram.com/emilybennettfilm/reels/",
+      "reels_url": "https://www.instagram.com/emilybennettfilm/reels/",
+      "niche": "cinematic-short-skit"
+    },
+    {
+      "handle": "steamedstartup",
+      "url": "https://www.instagram.com/steamedstartup/reels/",
+      "reels_url": "https://www.instagram.com/steamedstartup/reels/",
+      "niche": "startup-animated-comedy"
+    }
+  ]
+}

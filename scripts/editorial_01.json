@@ -1,0 +1,67 @@
+{
+  "theme": "mono",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "title": "We Don't Work With Everyone — Why Most Brands Stay Stuck",
+  "caption": "Posting without strategy. Copying competitors. Ignoring the system behind your brand. Build it right, scale it smart. DM STRATEGY.",
+  "beats": [
+    {
+      "tag": "BRAND TRUTH",
+      "vo": "We don't work with everyone. And that's intentional.",
+      "vis": "ed_hero",
+      "data": {
+        "kicker": "AN HONEST TRUTH",
+        "serif": "We don't work",
+        "sans": "WITH EVERYONE.",
+        "sub": "And that is completely intentional.",
+        "clock": true
+      }
+    },
+    {
+      "tag": "THE NOISE TRAP",
+      "vo": "Most brands have ideas and effort, yet growth stays stuck. Because content without strategy is just noise.",
+      "vis": "ed_pinned",
+      "data": {
+        "title": "No Strategy",
+        "items": [
+          "No eyeballs",
+          "No real trust",
+          "No conversions"
+        ]
+      }
+    },
+    {
+      "tag": "WHY IT STALLS",
+      "vo": "Your brand stalls from posting without a plan, copying competitors, and sending traffic to a slow website.",
+      "vis": "ed_list",
+      "data": {
+        "title": "Why Growth Stalls",
+        "items": [
+          "Posting without strategy",
+          "Copying competitors",
+          "Broken web & lead flow"
+        ]
+      }
+    },
+    {
+      "tag": "THE SYSTEM",
+      "vo": "Marketing only works when the system behind it is ready. Attract attention, build trust, and convert it automatically.",
+      "vis": "ed_card",
+      "data": {
+        "kicker": "THE REAL SHIFT",
+        "big": "Strategy + Craft.",
+        "sub": "Attract eyes. Build trust. Convert attention into revenue."
+      }
+    },
+    {
+      "tag": "BUILD IT RIGHT",
+      "vo": "Your brand is working hard, just not smart. Build it right, scale it smart. Hit DM with Strategy to fix that.",
+      "vis": "ed_cta",
+      "keyword": "STRATEGY",
+      "data": {
+        "kicker": "SCALE SMART",
+        "keyword": "STRATEGY",
+        "sub": "Hit DM and let's fix the system behind your brand."
+      }
+    }
+  ]
+}

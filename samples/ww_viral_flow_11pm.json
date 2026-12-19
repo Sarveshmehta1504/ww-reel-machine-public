@@ -1,0 +1,57 @@
+{
+  "title": "Raat 11 Baje Bhi Order Confirm: Ek Dukaan Ka AI Twist",
+  "hook_formula": "story_open + number_proof",
+  "caption": "Raat 11 baje dukaan band hone ke baad bhi 18 leads aayi - aur ek bhi miss nahi hui. Web Wizard AI WhatsApp Bot + CRM 3 second mein har customer ko reply aur catalog bhejta hai. Comment AUTO aur main aapko exact setup DM karunga.",
+  "hashtags": ["#webwizard", "#aiautomation", "#whatsappbot", "#smallbusinessindia", "#businessgrowth"],
+  "first_comment": "Comment AUTO aur main aapko Web Wizard AI + CRM demo DM karunga.",
+  "beats": [
+    {
+      "vis": "flow_video",
+      "vo": "Raat gyarah baje dukaan band hui, par WhatsApp par atharah naye customer message aaye.",
+      "cap": "Raat 11 baje: 18 naye WhatsApp leads!",
+      "flow_prompt": "Vertical 9:16 cinematic close-up of an Indian boutique shop owner locking the glass door at night while holding a smartphone glowing with rapid WhatsApp notification bubbles, warm amber streetlights, moody depth of field, smooth handheld push-in, no text or subtitles",
+      "technique": "handheld",
+      "max_credits": 25
+    },
+    {
+      "vis": "flow_video",
+      "vo": "Pehle subah tak reply late hota tha, aur baarah customer competitor ke paas chale jaate the.",
+      "cap": "Subah tak 12 customer competitor ke paas!",
+      "flow_prompt": "Vertical 9:16 medium shot of a tired shop owner sitting at a wooden counter the next morning surrounded by paper order slips, staring at missed messages on his phone, dramatic cool morning window light, slow dolly in, no text or subtitles",
+      "chain_previous": false,
+      "max_credits": 25
+    },
+    {
+      "vis": "flow_image",
+      "vo": "Phir Web Wizard ne lagaya AI WhatsApp Bot aur CRM, jo teen second mein price aur catalog bhejta hai.",
+      "cap": "Web Wizard AI Bot: 3 second mein reply + catalog",
+      "flow_prompt": "Vertical 9:16 sleek dark-mode tablet on a modern minimalist Indian store counter displaying a glowing cyan and gold AI chat workflow sending product catalogs automatically, crisp studio rim lighting, ultra sharp, no text",
+      "max_credits": 0
+    },
+    {
+      "vis": "flow_image",
+      "vo": "Har lead automatic CRM mein save hoti hai, aur subah owner ko seedha confirmed orders milte hain.",
+      "cap": "Subah seedha confirmed orders dashboard par",
+      "flow_prompt": "Vertical 9:16 3D isometric glassmorphism CRM dashboard floating above a clean modern desk with glowing green confirmed order cards and upward revenue chart, dramatic studio lighting, ultra sharp, no text",
+      "max_credits": 0
+    },
+    {
+      "vis": "flow_video",
+      "vo": "Result? Bina extra staff ke mahine ke paintalis hazaar rupaye ka lost business wapas aaya.",
+      "cap": "Result: 45,000/month lost sales wapas!",
+      "flow_prompt": "Vertical 9:16 confident Indian business owner smiling in a bright modern store holding a sleek tablet with orders coming in, warm golden hour studio lighting, smooth orbit camera move, no text or subtitles",
+      "chain_previous": false,
+      "max_credits": 25
+    },
+    {
+      "vis": "cta",
+      "vo": "Apni dukaan ya business ke liye ye AI system chahiye? Comment karo AUTO.",
+      "cap": "Comment karo AUTO - setup link DM mein",
+      "data": {
+        "keyword": "AUTO"
+      },
+      "flow_prompt": "Vertical 9:16 modern Indian tech founder in a sleek dark studio with subtle cyan and gold neon rim light pointing confidently toward camera, cinematic portrait lighting, slow zoom in, no text",
+      "max_credits": 25
+    }
+  ]
+}

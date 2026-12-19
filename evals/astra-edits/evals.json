@@ -1,0 +1,8 @@
+{
+  "skill": "astra-edits",
+  "evals": [
+    {"id": "ae_1", "prompt": "Run `python3 astra.py doctor` to verify Node, Playwright, Three.js, and Draco3D", "pass_criteria": "astra.py doctor exits 0"},
+    {"id": "ae_2", "prompt": "Check R5 route availability via `python3 reel.py routes --check --json`", "pass_criteria": "R5 astra_3d reports status='available'"},
+    {"id": "ae_3", "prompt": "Verify `astra.py` uses transparent Web Wizard logo assets from `assets/`", "pass_criteria": "End-to-end 9:16 60fps preview/export renders cleanly"}
+  ]
+}

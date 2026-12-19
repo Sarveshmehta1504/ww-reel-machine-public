@@ -1,0 +1,9 @@
+[
+ {"text": "You walk into the kitchen and spot the mess.", "s": 0.3, "e": 2.5, "words": [
+  {"w": "You", "s": 0.30, "e": 0.45}, {"w": "walk", "s": 0.45, "e": 0.72}, {"w": "into", "s": 0.72, "e": 0.92},
+  {"w": "the", "s": 0.92, "e": 1.02}, {"w": "kitchen", "s": 1.02, "e": 1.45}, {"w": "and", "s": 1.50, "e": 1.62},
+  {"w": "spot", "s": 1.62, "e": 1.95}, {"w": "the", "s": 1.95, "e": 2.05}, {"w": "mess.", "s": 2.05, "e": 2.50}]},
+ {"text": "Your roommate Juno just shrugs.", "s": 3.0, "e": 4.9, "words": [
+  {"w": "Your", "s": 3.00, "e": 3.15}, {"w": "roommate", "s": 3.15, "e": 3.60}, {"w": "Juno", "s": 3.60, "e": 3.95},
+  {"w": "just", "s": 3.95, "e": 4.20}, {"w": "shrugs.", "s": 4.20, "e": 4.90}]}
+]

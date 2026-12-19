@@ -1,0 +1,12 @@
+{
+  "theme": "cobalt_3d",
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+  "title": "Nobody Buys a 2 Crore Property From a Blurry PDF",
+  "caption": "High-ticket real estate & luxury brands need 3D motion & interactive web experiences that match their price tag. Comment 3D.",
+  "beats": [
+    {"tag": "3D & LUXURY WEB", "vo": "Why do luxury developers spend crores on architecture, and then send buyers a blurry PDF on WhatsApp?", "vis": "hero", "data": {"kicker": "HIGH-TICKET UX", "serif": "2 Crore Offer.", "sans": "BLURRY PDF?", "sub": "Your digital experience sets your credibility."}},
+    {"tag": "THE 3D DIFFERENCE", "vo": "Interactive 3D visuals, smooth motion, and private buyer portals let prospects feel the quality before visiting.", "vis": "list", "data": {"title": "Luxury Digital Stack", "items": ["3D architectural motion", "Interactive floorplans", "Instant VIP tour booking"]}},
+    {"tag": "HIGHER CLOSE RATE", "vo": "When your online presence matches your physical craft, buyers show up pre-sold and ready to close.", "vis": "stat", "data": {"kicker": "AUTHORITY LIFT", "value": "PRE-SOLD", "sub": "Prospects trust you before the first call."}},
+    {"tag": "BUILD IN 3D", "vo": "Selling high-ticket products or real estate? Comment 3D and let's elevate your showcase.", "vis": "cta", "keyword": "3D", "data": {"kicker": "3D + WEB DESIGN", "keyword": "3D", "sub": "Comment 3D to view our interactive work."}}
+  ]
+}

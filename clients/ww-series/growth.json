@@ -1,0 +1,14 @@
+{
+  "pillars": {"problem": 0.35, "education": 0.35, "offer": 0.15, "proof": 0.15},
+  "topics": [
+    {"topic": "Part 1: Pehla ₹2.5L order aaya, par bank mein ₹0", "pillar": "problem"},
+    {"topic": "Part 2: Client ne ₹2.5L payment 90 din atka diya", "pillar": "problem"},
+    {"topic": "Part 3: Delivery app bola har order ka 28% humara", "pillar": "education"},
+    {"topic": "Part 4: Landlord ne bina agreement rent double kar diya", "pillar": "problem"},
+    {"topic": "Part 5: Copycat ne same naam se ₹20 sasta bechna shuru kiya", "pillar": "education"},
+    {"topic": "Part 6: 1-star fake review se sales aadhi ho gayi", "pillar": "proof"},
+    {"topic": "Web Wizard: Kal subah Website + Bot + CRM live chahiye", "pillar": "offer"},
+    {"topic": "Web Wizard: 3 alag agencies vs 1 AI system", "pillar": "education"},
+    {"topic": "Web Wizard: Raat 2 baje ki 14 leads auto-booked", "pillar": "proof"}
+  ]
+}

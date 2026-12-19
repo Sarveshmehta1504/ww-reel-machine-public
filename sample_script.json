@@ -1,0 +1,341 @@
+{
+ "title": "Website mehngi hai?",
+ "caption": "Website na hona zyada mehnga padta hai. Comment WEBSITE.",
+ "beats": [
+  {
+   "vo": "आपको लगता है वेबसाइट महंगी है?",
+   "lines": [
+    [
+     [
+      "Aapko lagta hai",
+      "sm"
+     ]
+    ],
+    [
+     [
+      "website",
+      "sm"
+     ]
+    ],
+    [
+     [
+      "MEHNGI HAI?",
+      "hi"
+     ]
+    ]
+   ],
+   "vis": "tag"
+  },
+  {
+   "vo": "सच तो ये है, वेबसाइट न होना,",
+   "lines": [
+    [
+     [
+      "sach toh ye hai,",
+      "ser"
+     ]
+    ],
+    [
+     [
+      "website na hona",
+      "big"
+     ]
+    ]
+   ],
+   "vis": "under"
+  },
+  {
+   "vo": "ज़्यादा महंगा पड़ता है।",
+   "lines": [
+    [
+     [
+      "zyada",
+      "ser"
+     ]
+    ],
+    [
+     [
+      "MEHNGA",
+      "hi"
+     ],
+     [
+      "padta hai.",
+      "md"
+     ]
+    ]
+   ],
+   "vis": "bars"
+  },
+  {
+   "vo": "कस्टमर आपका नाम सुनता है, गूगल करता है, कुछ नहीं मिलता।",
+   "lines": [
+    [
+     [
+      "Customer aapka naam",
+      "sm"
+     ]
+    ],
+    [
+     [
+      "sunta hai,",
+      "sm"
+     ],
+     [
+      "GOOGLE",
+      "him"
+     ],
+     [
+      "karta hai",
+      "sm"
+     ]
+    ]
+   ],
+   "vis": "search"
+  },
+  {
+   "vo": "फिर इंस्टाग्राम देखता है, प्रोफाइल खाली।",
+   "lines": [
+    [
+     [
+      "Kuch nahi milta.",
+      "sm"
+     ]
+    ],
+    [
+     [
+      "Phir",
+      "sm"
+     ],
+     [
+      "INSTAGRAM",
+      "him"
+     ],
+     [
+      "dekhta hai,",
+      "sm"
+     ]
+    ]
+   ],
+   "vis": "profile"
+  },
+  {
+   "vo": "प्राइस के लिए डी एम करता है, और फिर, रिप्लाई नहीं आता।",
+   "lines": [
+    [
+     [
+      "Price ke liye",
+      "sm"
+     ],
+     [
+      "DM",
+      "hi"
+     ]
+    ],
+    [
+     [
+      "karta hai,",
+      "sm"
+     ]
+    ],
+    [
+     [
+      "aur phir...",
+      "ser"
+     ]
+    ]
+   ],
+   "vis": "chat"
+  },
+  {
+   "vo": "क्यों? क्योंकि साथ वाले की वेबसाइट ज़्यादा प्रोफेशनल लगी।",
+   "lines": [
+    [
+     [
+      "KYUN?",
+      "hi"
+     ]
+    ],
+    [
+     [
+      "kyunki saath wale",
+      "sm"
+     ],
+     [
+      "competitor",
+      "md"
+     ]
+    ],
+    [
+     [
+      "ki website zyada",
+      "sm"
+     ]
+    ],
+    [
+     [
+      "PROFESSIONAL",
+      "him"
+     ],
+     [
+      "lagi.",
+      "sm"
+     ]
+    ]
+   ],
+   "vis": "comp"
+  },
+  {
+   "vo": "और सबसे बुरा? आपको पता भी नहीं चलता।",
+   "lines": [
+    [
+     [
+      "aur sabse",
+      "ser"
+     ]
+    ],
+    [
+     [
+      "BURA?",
+      "hi"
+     ]
+    ],
+    [
+     [
+      "aapko pata bhi",
+      "sm"
+     ],
+     [
+      "nahi",
+      "md"
+     ]
+    ]
+   ],
+   "vis": "puzzle"
+  },
+  {
+   "vo": "एक मिनट, हिसाब लगाओ।",
+   "lines": [
+    [
+     [
+      "ek minute,",
+      "ser"
+     ]
+    ],
+    [
+     [
+      "HISAAB",
+      "hi"
+     ],
+     [
+      "lagao.",
+      "md"
+     ]
+    ]
+   ],
+   "vis": "calc"
+  },
+  {
+   "vo": "मान लो, सिर्फ़ पाँच कस्टमर, दस हज़ार रुपये हर महीने।",
+   "lines": [
+    [
+     [
+      "maan lo, sirf",
+      "ser"
+     ]
+    ],
+    [
+     [
+      "5 customer",
+      "md"
+     ],
+     [
+      "×",
+      "sm"
+     ]
+    ],
+    [
+     [
+      "₹10,000",
+      "big"
+     ],
+     [
+      "har mahine",
+      "ser"
+     ]
+    ]
+   ],
+   "vis": "stack"
+  },
+  {
+   "vo": "साल का, छह लाख रुपये!",
+   "lines": [
+    [
+     [
+      "saal ka",
+      "ser"
+     ]
+    ],
+    [
+     [
+      "₹6 LAKH.",
+      "hi"
+     ]
+    ]
+   ],
+   "vis": "shock"
+  },
+  {
+   "vo": "वेब विज़ार्ड। वेबसाइट, कस्टम सॉफ्टवेयर, ए आई ऑटोमेशन, मार्केटिंग। सब कुछ, एक ही जगह।",
+   "lines": [
+    [
+     [
+      "Web Wizard:",
+      "ser"
+     ]
+    ],
+    [
+     [
+      "sab kuch,",
+      "big"
+     ]
+    ],
+    [
+     [
+      "ek hi jagah.",
+      "hi"
+     ]
+    ]
+   ],
+   "vis": "grid"
+  },
+  {
+   "vo": "कमेंट में वेबसाइट लिखो। हम बताएंगे।",
+   "lines": [
+    [
+     [
+      "Comment mein",
+      "sm"
+     ]
+    ],
+    [
+     [
+      "“WEBSITE”",
+      "hi"
+     ],
+     [
+      "likho.",
+      "sm"
+     ]
+    ],
+    [
+     [
+      "Hum batayenge.",
+      "ser"
+     ]
+    ]
+   ],
+   "vis": "cta",
+   "keyword": "WEBSITE"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ps1-video-project",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "snap": "node render.mjs snap",
+    "render": "node render.mjs full"
+  },
+  "dependencies": {
+    "puppeteer-core": "^25.0.0",
+    "three": "^0.186.0"
+  }
+}

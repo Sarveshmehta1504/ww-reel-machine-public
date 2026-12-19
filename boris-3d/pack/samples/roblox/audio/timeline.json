@@ -1,0 +1,7 @@
+[
+ {"text": "Every time Kip sneezes, his neighbour Bea finds a gold coin.", "s": 0.15, "e": 3.9, "words": [
+  {"w": "Every", "s": 0.15, "e": 0.40}, {"w": "time", "s": 0.40, "e": 0.62}, {"w": "Kip", "s": 0.62, "e": 0.90},
+  {"w": "sneezes,", "s": 0.90, "e": 1.55}, {"w": "his", "s": 1.75, "e": 1.90}, {"w": "neighbour", "s": 1.90, "e": 2.30},
+  {"w": "Bea", "s": 2.30, "e": 2.65}, {"w": "finds", "s": 2.65, "e": 3.00}, {"w": "a", "s": 3.00, "e": 3.08},
+  {"w": "gold", "s": 3.08, "e": 3.40}, {"w": "coin.", "s": 3.40, "e": 3.90}]}
+]

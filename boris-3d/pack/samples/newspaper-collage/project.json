@@ -1,0 +1,13 @@
+{
+  "engine": "newspaper-collage",
+  "title": "Sample: the late town",
+  "scenes": ["s01_late_town"],
+  "end": 6,
+  "images": { "watch": "img/watch.png" },
+  "settings": {
+    "format": "landscape",
+    "theme": "press",
+    "post": { "grain": 0.035, "paper": 0.4, "halftone": 0.07, "vignette": 0.16, "warmth": 0.15, "tone": 0 },
+    "look": { "torn": true, "texture": true, "masthead": true }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "theme": "pinned",
+  "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+  "title": "Why Effort Alone Never Grows Your Instagram",
+  "caption": "Instagram doesn't reward effort — it rewards strategy. Content without an audience is just noise. DM GROWTH to fix that.",
+  "beats": [
+    {
+      "tag": "CONTENT REALITY",
+      "vo": "You have the ideas and the content. Yet your growth is still stuck.",
+      "vis": "ed_hero",
+      "data": {
+        "kicker": "THE HARD TRUTH",
+        "serif": "Great ideas,",
+        "sans": "STUCK GROWTH.",
+        "sub": "Because content without an audience is just noise."
+      }
+    },
+    {
+      "tag": "THE REAL MONEY",
+      "vo": "And the audience is the real asset. No eyeballs, no impact, no earnings.",
+      "vis": "ed_pinned",
+      "data": {
+        "title": "No Audience",
+        "items": [
+          "No eyeballs",
+          "No impact",
+          "No earnings"
+        ]
+      }
+    },
+    {
+      "tag": "THE ALGORITHM",
+      "vo": "Instagram does not reward effort. It rewards strategy, clarity, and retention.",
+      "vis": "ed_card",
+      "data": {
+        "kicker": "THE RULE",
+        "big": "Strategy > Effort.",
+        "sub": "Your content is working hard — just not smart."
+      }
+    },
+    {
+      "tag": "FIX THE SYSTEM",
+      "vo": "We deliver that strategy. Hit the DM button with Growth to fix that.",
+      "vis": "ed_cta",
+      "keyword": "GROWTH",
+      "data": {
+        "kicker": "STOP GUESSING",
+        "keyword": "GROWTH",
+        "sub": "Hit DM and let's turn attention into revenue."
+      }
+    }
+  ]
+}

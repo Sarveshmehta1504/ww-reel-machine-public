@@ -1,0 +1,22 @@
+{
+  "name": "ww-creative-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Node 3D, physics, Gaussian splats, and programmatic video studio for ww-reel-machine",
+  "dependencies": {
+    "@babylonjs/core": "^9.40.0",
+    "@babylonjs/loaders": "^9.40.0",
+    "@dimforge/rapier2d-compat": "^0.19.3",
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/renderer": "^4.0.550",
+    "@sparkjsdev/spark": "^2.4.0",
+    "esbuild": "^0.25.0",
+    "hyperframes": "^0.10.49",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.550",
+    "three": "^0.180.0"
+  }
+}

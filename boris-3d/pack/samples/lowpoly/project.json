@@ -1,0 +1,7 @@
+{
+  "engine": "lowpoly",
+  "title": "Sample: the night walker",
+  "scenes": ["s01_nap"],
+  "end": 5.5,
+  "settings": { "format": "vertical", "look": "bright" }
+}

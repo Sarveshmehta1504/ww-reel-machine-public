@@ -1,0 +1,52 @@
+{
+  "theme": "minimal",
+  "voice_id": "pNInz6obpgDQGcFmaJgB",
+  "title": "3 Reasons Your Brand Isn't Scaling",
+  "caption": "Posting without strategy, copying competitors, ignoring video + AI systems. Growth needs strategy plus creativity. DM SCALE.",
+  "beats": [
+    {
+      "tag": "BRAND AUDIT",
+      "vo": "Your brand is not growing. And it comes down to three exact mistakes.",
+      "vis": "ed_hero",
+      "data": {
+        "kicker": "REALITY CHECK",
+        "serif": "Why your brand",
+        "sans": "ISN'T SCALING.",
+        "sub": "Three mistakes keeping you invisible."
+      }
+    },
+    {
+      "tag": "THE 3 MISTAKES",
+      "vo": "Posting without strategy, copying your competitors, and ignoring short-form video.",
+      "vis": "ed_list",
+      "data": {
+        "title": "3 Growth Killers",
+        "items": [
+          "Posting without strategy",
+          "Copying competitors",
+          "Ignoring video systems"
+        ]
+      }
+    },
+    {
+      "tag": "THE FORMULA",
+      "vo": "Real growth needs strategy plus creativity — backed by one connected digital system.",
+      "vis": "ed_luxury",
+      "data": {
+        "title": "PRECISION",
+        "sub": "Strategy + Creativity + Custom Tech. Everything working under one roof."
+      }
+    },
+    {
+      "tag": "SCALE SMART",
+      "vo": "Build it right, scale it smart. DM Scale to build your system.",
+      "vis": "ed_cta",
+      "keyword": "SCALE",
+      "data": {
+        "kicker": "BUILD IT RIGHT",
+        "keyword": "SCALE",
+        "sub": "DM SCALE to partner with Web Wizard."
+      }
+    }
+  ]
+}

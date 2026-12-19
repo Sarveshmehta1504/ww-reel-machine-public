@@ -1,0 +1,16 @@
+# Keeps the Telegram Approve / Redo / Change-topic buttons working.
+# sudo cp deploy/ww-reel-listener.service /etc/systemd/system/ && sudo systemctl enable --now ww-reel-listener
+[Unit]
+Description=Web Wizard Reel Machine - Telegram listener
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/ww-reel-machine
+Environment=REEL_ENV=prod
+ExecStart=/usr/bin/python3 reel.py listen
+Restart=always
+RestartSec=5
+User=ubuntu
+
+[Install]
+WantedBy=multi-user.target
