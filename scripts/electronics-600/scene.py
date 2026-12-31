@@ -316,34 +316,35 @@ def make_char(name: str, sprite_file: str, loc, height=1.78, yaw=0.0):
 
 
 def set_vis(o, f_start, f_end, show=True):
-    """Show object strictly within [f_start, f_end] (safe in Blender 5.x layered actions!)."""
+    """Show object + all children strictly within [f_start, f_end] (safe in Blender 5.x!)."""
+    targets = [o] + list(getattr(o, "children_recursive", []))
     f0 = max(1, int(f_start))
     f1 = min(TOTAL_F, int(f_end))
-    if f0 > 1:
-        o.hide_render = show
-        o.keyframe_insert("hide_render", frame=1)
-        if f0 - 1 > 1:
-            o.hide_render = show
-            o.keyframe_insert("hide_render", frame=f0 - 1)
-    o.hide_render = not show
-    o.keyframe_insert("hide_render", frame=f0)
-    if f1 < TOTAL_F:
-        o.hide_render = not show
-        o.keyframe_insert("hide_render", frame=f1)
-        o.hide_render = show
-        o.keyframe_insert("hide_render", frame=f1 + 1)
-    # Apply CONSTANT interpolation across both legacy & Blender 5.x layered actions
-    if o.animation_data and o.animation_data.action:
-        act = o.animation_data.action
-        fcs = list(getattr(act, "fcurves", []))
-        for layer in getattr(act, "layers", []):
-            for strip in getattr(layer, "strips", []):
-                for cb in getattr(strip, "channelbags", []):
-                    fcs.extend(getattr(cb, "fcurves", []))
-        for fc in fcs:
-            if fc.data_path == "hide_render":
-                for kp in fc.keyframe_points:
-                    kp.interpolation = "CONSTANT"
+    for tgt in targets:
+        if f0 > 1:
+            tgt.hide_render = show
+            tgt.keyframe_insert("hide_render", frame=1)
+            if f0 - 1 > 1:
+                tgt.hide_render = show
+                tgt.keyframe_insert("hide_render", frame=f0 - 1)
+        tgt.hide_render = not show
+        tgt.keyframe_insert("hide_render", frame=f0)
+        if f1 < TOTAL_F:
+            tgt.hide_render = not show
+            tgt.keyframe_insert("hide_render", frame=f1)
+            tgt.hide_render = show
+            tgt.keyframe_insert("hide_render", frame=f1 + 1)
+        if tgt.animation_data and tgt.animation_data.action:
+            act = tgt.animation_data.action
+            fcs = list(getattr(act, "fcurves", []))
+            for layer in getattr(act, "layers", []):
+                for strip in getattr(layer, "strips", []):
+                    for cb in getattr(strip, "channelbags", []):
+                        fcs.extend(getattr(cb, "fcurves", []))
+            for fc in fcs:
+                if fc.data_path == "hide_render":
+                    for kp in fc.keyframe_points:
+                        kp.interpolation = "CONSTANT"
 
 
 def key_loc(o, f, loc):
@@ -471,8 +472,8 @@ def build_street():
     box_obj("Karan_SideR", (0.4, 6.2, 6.8), (ox + 7.5, 5.2, 3.4), k_wall)
     box_obj("Karan_Roof", (6.2, 6.8, 0.5), (ox + 4.7, 5.0, 6.4), k_wall)
     make_floor_plane("Karan_FloorTile", 5.4, 5.8, (ox + 4.7, 5.2, 0.215), TEX / "floor_rival.png", repeat=(4, 4), emit=0.28)
-    card_plane("Karan_Sign", 5.2, 1.62, (ox + 4.7, 2.08, 4.35), mat_image("SignKaran", TEX / "sign_karan.png", emit=1.55))
-    card_plane("Karan_Discount", 5.0, 2.05, (ox + 4.7, 2.05, 6.25), mat_image("SignDisc", TEX / "sign_discount.png", emit=1.45))
+    card_plane("Karan_Sign", 5.2, 1.62, (ox + 4.7, 1.52, 4.35), mat_image("SignKaran", TEX / "sign_karan.png", emit=1.25))
+    card_plane("Karan_Discount", 5.0, 2.05, (ox + 4.7, 1.50, 6.25), mat_image("SignDisc", TEX / "sign_discount.png", emit=1.15))
     # Neon vertical tubes!
     cyan_m = mat_pbr("NeonCyan", "00ecff", 0.1, 0.0, 14.0)
     pink_m = mat_pbr("NeonPink", "ff38b8", 0.1, 0.0, 14.0)
@@ -631,7 +632,7 @@ def build_workshop():
     # Stack of 3 velvet trays + ₹600 price tag!
     for i in range(3):
         build_velvet_tray(f"W_Tray_{i}", (ox - 0.55, 2.1, 1.11 + i * 0.16), scale=0.88, with_phone=(i == 2), with_card=False)
-    card_plane("W_Tag600", 1.15, 0.76, (ox + 1.05, 1.85, 1.62), mat_image("Card600", TEX / "card_600.png", emit=1.05))
+    card_plane("W_Tag600", 0.96, 0.64, (ox + 0.08, 1.62, 1.48), mat_image("Card600", TEX / "card_600.png", emit=0.78))
     add_light("W_Warm", "AREA", (ox, -1.8, 4.2), "ffefd2", 520, size=4.5, rot=(math.radians(52), 0, 0))
 
 
@@ -748,106 +749,106 @@ def main():
     s0, e0 = seg(0)
     m0 = (s0 + e0) // 2
     reg_shot(1, e0 + 4, "Stage_Suresh")
-    aim_cam(1, (OX_SURESH - 0.6, -2.5, 2.2), (OX_SURESH, 1.75, 1.45), 32)
-    aim_cam(m0 - 2, (OX_SURESH + 0.1, -0.35, 1.68), (OX_SURESH, 1.72, 1.42), 42)
-    aim_cam(e0 + 4, (OX_SURESH, -2.2, 2.3), (OX_SURESH, 1.75, 1.85), 28)
-    actor("Suresh_Hook", "suresh_hold_tray_smile", (OX_SURESH, 2.65, 0.05), 1, m0 - 2, height=2.15)
-    actor("Suresh_HookCash", "suresh_hold_cash_happy", (OX_SURESH, 2.65, 0.05), m0 - 1, e0 + 4, height=2.18)
-    tag600_h = card_plane("Hook_600", 0.92, 0.60, (OX_SURESH, 1.45, 2.02), mat_image("Card600", TEX / "card_600.png", emit=1.2))
-    set_vis(tag600_h, m0 - 16, m0 + 6, True)
-    card3x_h = card_plane("Hook_3x", 1.15, 0.66, (OX_SURESH + 0.85, 1.65, 2.25), mat_image("Card3x", TEX / "card_3x.png", emit=1.25))
-    set_vis(card3x_h, m0 + 4, e0 + 4, True)
+    aim_cam(1, (OX_SURESH - 0.5, -3.2, 2.25), (OX_SURESH, 1.85, 1.65), 26)
+    aim_cam(m0 - 2, (OX_SURESH + 0.05, -1.85, 2.02), (OX_SURESH, 1.78, 1.75), 28)
+    aim_cam(e0 + 4, (OX_SURESH, -2.9, 2.25), (OX_SURESH, 1.85, 1.82), 26)
+    actor("Suresh_Hook", "suresh_hold_tray_smile", (OX_SURESH + 0.95, 2.65, 0.25), 1, m0 - 2, height=2.22)
+    actor("Suresh_HookCash", "suresh_hold_cash_happy", (OX_SURESH + 0.95, 2.65, 0.25), m0 - 1, e0 + 4, height=2.24)
+    tag600_h = card_plane("Hook_600", 0.88, 0.58, (OX_SURESH - 0.82, 1.48, 2.48), mat_image("Card600", TEX / "card_600.png", emit=0.72))
+    set_vis(tag600_h, m0 - 18, m0 + 6, True)
+    card3x_h = card_plane("Hook_3x", 0.96, 0.55, (OX_SURESH + 0.78, 1.52, 2.48), mat_image("Card3x", TEX / "card_3x.png", emit=0.78))
+    set_vis(card3x_h, m0 + 2, e0 + 4, True)
 
-    # --- ACT 1: TWO RIVALS WET NIGHT STREET ---
+    # --- ACT 1: TWO RIVALS WET NIGHT STREET (WIDE so BOTH full signs show!) ---
     s1, e1 = seg(1)
     reg_shot(s1, e1 + 4, "Stage_Street")
-    aim_cam(s1, (OX_STREET, -9.8, 3.6), (OX_STREET, 4.8, 2.55), 24)
-    aim_cam(e1 + 4, (OX_STREET, -6.2, 2.9), (OX_STREET, 4.8, 2.45), 26)
-    actor("St_Suresh", "suresh_idle_smile", (OX_STREET - 3.6, 2.9, 0.2), s1, e1 + 4, height=2.1)
-    actor("St_Karan", "karan_idle_smirk", (OX_STREET + 3.6, 2.9, 0.2), s1, e1 + 4, height=2.1)
+    aim_cam(s1, (OX_STREET, -14.2, 4.1), (OX_STREET, 4.2, 2.85), 19)
+    aim_cam(e1 + 4, (OX_STREET, -10.8, 3.3), (OX_STREET, 4.2, 2.65), 20)
+    actor("St_Suresh", "suresh_idle_smile", (OX_STREET - 3.6, 2.9, 0.2), s1, e1 + 4, height=2.15)
+    actor("St_Karan", "karan_idle_smirk", (OX_STREET + 3.6, 2.9, 0.2), s1, e1 + 4, height=2.15)
 
-    # --- ACT 2: KARAN ₹8 LAKH NEON SHOWROOM ---
+    # --- ACT 2: KARAN ₹8 LAKH NEON SHOWROOM (Karan cleanly IN FRONT of locked glass!) ---
     s2, e2 = seg(2)
     reg_shot(s2, e2 + 4, "Stage_Karan")
-    aim_cam(s2, (OX_KARAN - 0.8, -4.6, 2.3), (OX_KARAN, 3.0, 2.15), 26)
-    aim_cam(e2 + 4, (OX_KARAN + 0.5, -3.4, 2.05), (OX_KARAN, 2.6, 1.95), 29)
-    actor("K_Flex", "karan_point_mock", (OX_KARAN + 0.9, 3.25, 0.05), s2, e2 + 4, height=2.25, talk_speaker="NARRATOR")
+    aim_cam(s2, (OX_KARAN - 0.6, -5.2, 2.35), (OX_KARAN, 3.0, 2.25), 24)
+    aim_cam(e2 + 4, (OX_KARAN + 0.3, -4.0, 2.15), (OX_KARAN, 2.8, 2.1), 26)
+    actor("K_Flex", "karan_point_mock", (OX_KARAN + 0.35, 1.45, 0.05), s2, e2 + 4, height=2.18, talk_speaker="NARRATOR")
 
-    # --- ACT 3: ₹600 VELVET TRAY WORKSHOP ---
+    # --- ACT 3: ₹600 VELVET TRAY WORKSHOP (WIDE so Uncle + Suresh + ₹600 tag all fit!) ---
     s3, e3 = seg(3)
     reg_shot(s3, e3 + 4, "Stage_Shop")
-    aim_cam(s3, (OX_SHOP, -2.5, 2.15), (OX_SHOP, 2.4, 1.75), 30)
-    aim_cam(e3 + 4, (OX_SHOP + 0.2, -1.1, 1.82), (OX_SHOP + 0.15, 2.1, 1.50), 34)
-    actor("W_Uncle", "uncle_hold_tray_smile", (OX_SHOP + 1.0, 3.1, 0.05), s3, e3 + 4, height=2.25)
-    actor("W_Suresh", "suresh_hold_tray_smile", (OX_SHOP - 1.1, 2.75, 0.05), s3, e3 + 4, height=2.25)
+    aim_cam(s3, (OX_SHOP, -4.4, 2.25), (OX_SHOP, 2.2, 1.78), 22)
+    aim_cam(e3 + 4, (OX_SHOP + 0.1, -3.2, 2.05), (OX_SHOP, 2.1, 1.68), 24)
+    actor("W_Uncle", "uncle_hold_tray_smile", (OX_SHOP + 1.25, 2.95, 0.42), s3, e3 + 4, height=2.25)
+    actor("W_Suresh", "suresh_hold_tray_smile", (OX_SHOP - 1.25, 2.95, 0.42), s3, e3 + 4, height=2.25)
 
     # --- ACT 4 & 5: KARAN MOCKERY -> CALM SURESH ---
     s4, e4 = seg(4)
     s5, e5 = seg(5)
     reg_shot(s4, e5 + 4, "Stage_Suresh")
-    aim_cam(s4, (OX_SURESH - 0.5, -2.8, 2.15), (OX_SURESH, 2.4, 1.75), 28)
-    aim_cam(e4, (OX_SURESH + 0.6, -2.0, 2.05), (OX_SURESH + 0.6, 2.5, 1.85), 32)
-    aim_cam(s5, (OX_SURESH - 0.6, -1.4, 1.95), (OX_SURESH - 0.65, 2.55, 1.85), 36)
-    aim_cam(e5 + 4, (OX_SURESH - 0.6, -1.1, 1.95), (OX_SURESH - 0.65, 2.55, 1.85), 38)
-    actor("Mock_Karan", "karan_point_talk_open", (OX_SURESH + 1.15, 2.65, 0.05), s4, e5 + 4, height=2.18, talk_speaker="KARAN")
-    actor("Mock_Suresh", "suresh_hold_tray_smirk", (OX_SURESH - 0.75, 2.65, 0.05), s4, e5 + 4, height=2.18, talk_speaker="SURESH")
-    actor("Mock_Sunita", "sunita_idle_worry", (OX_SURESH - 1.95, 2.95, 0.05), s4, e5 + 4, height=2.05)
+    aim_cam(s4, (OX_SURESH - 0.3, -4.2, 2.25), (OX_SURESH, 2.4, 1.85), 24)
+    aim_cam(e4, (OX_SURESH + 0.4, -3.4, 2.15), (OX_SURESH + 0.3, 2.4, 1.85), 26)
+    aim_cam(s5, (OX_SURESH - 0.4, -2.5, 2.05), (OX_SURESH - 0.55, 2.55, 1.88), 30)
+    aim_cam(e5 + 4, (OX_SURESH - 0.4, -2.1, 2.05), (OX_SURESH - 0.55, 2.55, 1.88), 32)
+    actor("Mock_Karan", "karan_point_talk_open", (OX_SURESH + 1.18, 2.65, 0.18), s4, e5 + 4, height=2.18, talk_speaker="KARAN")
+    actor("Mock_Suresh", "suresh_hold_tray_smirk", (OX_SURESH - 0.65, 2.65, 0.18), s4, e5 + 4, height=2.18, talk_speaker="SURESH")
+    actor("Mock_Sunita", "sunita_idle_worry", (OX_SURESH - 1.78, 2.9, 0.18), s4, e5 + 4, height=2.05)
 
     # --- ACT 6 & 7: COUPLE AT KARAN'S LOCKED GLASS -> "ONLINE DEKH LENGE" ---
     s6, e6 = seg(6)
     s7, e7 = seg(7)
     reg_shot(s6, e7 + 4, "Stage_Karan")
-    aim_cam(s6, (OX_KARAN - 0.5, -4.0, 2.0), (OX_KARAN, 2.0, 1.65), 29)
-    aim_cam(e7 + 4, (OX_KARAN + 0.4, -2.8, 1.88), (OX_KARAN, 1.4, 1.62), 32)
-    actor("C_Rahul_K", "rahul_idle_worry", (OX_KARAN - 0.55, 1.15, 0.05), s6, e7 + 4, height=1.98)
-    actor("C_Priya_K", "priya_idle_talk_open", (OX_KARAN + 0.55, 1.15, 0.05), s6, e7 + 4, height=1.94, talk_speaker="PRIYA")
+    aim_cam(s6, (OX_KARAN - 0.4, -4.6, 2.1), (OX_KARAN, 2.2, 1.8), 25)
+    aim_cam(e7 + 4, (OX_KARAN + 0.3, -3.4, 1.98), (OX_KARAN, 1.6, 1.72), 28)
+    actor("C_Rahul_K", "rahul_idle_worry", (OX_KARAN - 0.58, 1.35, 0.05), s6, e7 + 4, height=2.02)
+    actor("C_Priya_K", "priya_idle_talk_open", (OX_KARAN + 0.58, 1.35, 0.05), s6, e7 + 4, height=1.98, talk_speaker="PRIYA")
 
     # --- ACT 8 & 9: COUPLE TRIES OPEN TRAY AT SURESH -> BUYS PHONE + SAFE-KIT! ---
     s8, e8 = seg(8)
     s9, e9 = seg(9)
     reg_shot(s8, e9 + 4, "Stage_Suresh")
-    aim_cam(s8, (OX_SURESH + 0.2, -2.4, 2.0), (OX_SURESH, 2.0, 1.62), 30)
-    aim_cam(e9 + 4, (OX_SURESH - 0.2, -1.6, 1.92), (OX_SURESH, 1.85, 1.68), 33)
-    actor("C_Rahul_S", "rahul_hold_phone_happy", (OX_SURESH - 0.55, 2.65, 0.05), s8, e9 + 4, height=2.12, talk_speaker="RAHUL")
-    actor("C_Priya_S", "priya_cheer_happy", (OX_SURESH + 0.65, 2.65, 0.05), s8, e9 + 4, height=2.06)
-    actor("C_Suresh_S", "suresh_idle_smile", (OX_SURESH - 1.75, 2.95, 0.05), s8, e9 + 4, height=2.1)
+    aim_cam(s8, (OX_SURESH + 0.1, -3.6, 2.15), (OX_SURESH, 2.1, 1.78), 25)
+    aim_cam(e9 + 4, (OX_SURESH - 0.15, -2.8, 2.08), (OX_SURESH, 2.0, 1.8), 27)
+    actor("C_Rahul_S", "rahul_hold_phone_happy", (OX_SURESH - 0.62, 2.65, 0.18), s8, e9 + 4, height=2.14, talk_speaker="RAHUL")
+    actor("C_Priya_S", "priya_cheer_happy", (OX_SURESH + 0.72, 2.65, 0.18), s8, e9 + 4, height=2.08)
+    actor("C_Suresh_S", "suresh_idle_smile", (OX_SURESH - 1.75, 2.95, 0.18), s8, e9 + 4, height=2.12)
 
     # --- ACT 10: LINE OUTSIDE SURESH'S SHOP! ---
     s10, e10 = seg(10)
     reg_shot(s10, e10 + 4, "Stage_Street")
-    aim_cam(s10, (OX_STREET - 3.6, -5.2, 2.65), (OX_STREET - 3.8, 3.0, 1.75), 28)
-    aim_cam(e10 + 4, (OX_STREET - 1.2, -4.4, 2.45), (OX_STREET - 3.2, 2.8, 1.75), 30)
+    aim_cam(s10, (OX_STREET - 3.6, -7.2, 2.8), (OX_STREET - 3.6, 3.0, 1.85), 24)
+    aim_cam(e10 + 4, (OX_STREET - 1.8, -6.2, 2.65), (OX_STREET - 2.6, 2.8, 1.85), 24)
     crowd_sp = ["extra_1_idle_happy", "extra_2_idle_smile", "extra_3_walk_smile", "extra_4_idle_happy", "extra_5_walk_happy"]
     for i, sp in enumerate(crowd_sp):
         actor(f"Crowd_{i}", sp, (OX_STREET - 5.4 + i * 0.85, 2.2 + (i % 2) * 0.4, 0.2), s10, e10 + 4, height=1.82)
-    actor("Crowd_KaranShock", "karan_idle_shock", (OX_STREET + 3.2, 2.5, 0.2), s10, e10 + 4, height=2.08)
+    actor("Crowd_KaranShock", "karan_idle_shock", (OX_STREET + 2.8, 2.5, 0.2), s10, e10 + 4, height=2.08)
 
     # --- ACT 11 & 12: BILL BOOK REVEAL ("₹0 DISCOUNT") ---
     s11, e11 = seg(11)
     s12, e12 = seg(12)
     reg_shot(s11, e12 + 4, "Stage_Suresh")
-    aim_cam(s11, (OX_SURESH, -2.5, 2.08), (OX_SURESH, 2.45, 1.72), 30)
-    aim_cam(s12, (OX_SURESH - 0.65, -1.5, 1.95), (OX_SURESH - 0.65, 2.2, 1.62), 35)
-    aim_cam(e12 + 4, (OX_SURESH + 0.65, -1.65, 1.95), (OX_SURESH + 0.75, 2.45, 1.75), 35)
-    actor("Rev_Suresh", "suresh_hold_book_smile", (OX_SURESH - 0.82, 2.65, 0.05), s11, e12 + 4, height=2.16, talk_speaker="SURESH")
-    actor("Rev_Karan", "karan_shrug_shock", (OX_SURESH + 0.92, 2.65, 0.05), s11, e12 + 4, height=2.16, talk_speaker="KARAN")
+    aim_cam(s11, (OX_SURESH - 0.1, -3.7, 2.2), (OX_SURESH - 0.05, 2.4, 1.8), 25)
+    aim_cam(s12, (OX_SURESH - 0.55, -2.5, 2.02), (OX_SURESH - 0.55, 2.15, 1.72), 29)
+    aim_cam(e12 + 4, (OX_SURESH + 0.45, -2.8, 2.05), (OX_SURESH + 0.5, 2.35, 1.78), 29)
+    actor("Rev_Suresh", "suresh_hold_book_smile", (OX_SURESH - 0.85, 2.65, 0.18), s11, e12 + 4, height=2.18, talk_speaker="SURESH")
+    actor("Rev_Karan", "karan_shrug_shock", (OX_SURESH + 0.88, 2.65, 0.18), s11, e12 + 4, height=2.18, talk_speaker="KARAN")
 
     # --- ACT 13: ENDOWMENT EFFECT ANALOGY (HERO CLOSE-UP) ---
     s13, e13 = seg(13)
     reg_shot(s13, e13 + 4, "Stage_Suresh")
-    aim_cam(s13, (OX_SURESH, -1.0, 1.88), (OX_SURESH, 1.75, 1.48), 38)
-    aim_cam(e13 + 4, (OX_SURESH + 0.25, -2.4, 2.15), (OX_SURESH, 1.95, 1.65), 30)
-    actor("Eff_Rahul", "rahul_hold_phone_happy", (OX_SURESH + 0.85, 2.55, 0.05), s13, e13 + 4, height=2.12)
-    actor("Eff_Suresh", "suresh_hold_tray_smile", (OX_SURESH - 0.95, 2.55, 0.05), s13, e13 + 4, height=2.12)
+    aim_cam(s13, (OX_SURESH, -2.6, 2.05), (OX_SURESH, 1.85, 1.75), 29)
+    aim_cam(e13 + 4, (OX_SURESH + 0.2, -3.4, 2.18), (OX_SURESH, 2.05, 1.82), 26)
+    actor("Eff_Rahul", "rahul_hold_phone_happy", (OX_SURESH + 0.88, 2.55, 0.18), s13, e13 + 4, height=2.15)
+    actor("Eff_Suresh", "suresh_hold_tray_smile", (OX_SURESH - 0.92, 2.55, 0.18), s13, e13 + 4, height=2.15)
 
     # --- ACT 14: MATHS PART 1 (3 -> 9 BUYERS, ₹20,000, ₹1,80,000/day!) ---
     s14, e14 = seg(14)
     m14 = (s14 + e14) // 2
     reg_shot(s14, e14 + 2, "Stage_Math")
-    aim_cam(s14, (OX_MATH, -3.4, 2.35), (OX_MATH, 1.8, 1.68), 30)
-    aim_cam(m14, (OX_MATH, -2.7, 2.2), (OX_MATH, 1.7, 1.75), 33)
-    aim_cam(e14 + 2, (OX_MATH + 0.2, -3.0, 2.25), (OX_MATH, 1.6, 1.78), 32)
-    actor("M_Suresh1", "suresh_idle_smile", (OX_MATH, 3.1, 0.05), s14, e14 + 2, height=2.15)
+    aim_cam(s14, (OX_MATH, -4.4, 2.45), (OX_MATH, 1.8, 1.98), 24)
+    aim_cam(m14, (OX_MATH, -3.8, 2.38), (OX_MATH, 1.7, 2.02), 26)
+    aim_cam(e14 + 2, (OX_MATH + 0.15, -4.0, 2.42), (OX_MATH, 1.6, 2.04), 26)
+    actor("M_Suresh1", "suresh_idle_smile", (OX_MATH + 1.55, 2.95, 0.58), s14, e14 + 2, height=2.25)
     for i, mm in enumerate(minis):
         show_f = s14 + (0 if i < 3 else 18 + (i - 3) * 5)
         set_vis(mm, show_f, m14 + 14, True)
@@ -862,9 +863,9 @@ def main():
     s15, e15 = seg(15)
     m15 = (s15 + e15) // 2
     reg_shot(s15, e15 + 4, "Stage_Math")
-    aim_cam(s15, (OX_MATH - 0.15, -2.8, 2.15), (OX_MATH, 1.5, 1.75), 32)
-    aim_cam(e15 + 4, (OX_MATH + 0.15, -3.2, 2.25), (OX_MATH, 1.5, 1.85), 30)
-    actor("M_Suresh2", "suresh_cheer_happy", (OX_MATH, 3.1, 0.05), s15, e15 + 4, height=2.18)
+    aim_cam(s15, (OX_MATH, -4.1, 2.38), (OX_MATH, 1.6, 2.05), 25)
+    aim_cam(e15 + 4, (OX_MATH, -4.5, 2.45), (OX_MATH, 1.6, 2.1), 24)
+    actor("M_Suresh2", "suresh_cheer_happy", (OX_MATH + 1.55, 2.95, 0.62), s15, e15 + 4, height=2.28)
     for k, b in enumerate(bundles):
         set_vis(b, s15 + k * 4, e15 + 4, True)
     set_vis(c_9k, s15 + 10, m15 + 12, True)
@@ -879,12 +880,12 @@ def main():
     s16, e16 = seg(16)
     m16 = (s16 + e16) // 2
     reg_shot(s16, TOTAL_F, "Stage_Street")
-    aim_cam(s16, (OX_STREET, -9.2, 3.3), (OX_STREET, 4.0, 2.2), 25)
-    aim_cam(m16, (OX_STREET - 1.5, -5.2, 2.3), (OX_STREET, 2.8, 1.75), 30)
-    aim_cam(TOTAL_F, (OX_STREET, -4.6, 2.25), (OX_STREET, 2.8, 1.80), 31)
-    actor("End_Suresh", "suresh_hold_tray_smile", (OX_STREET - 1.2, 2.8, 0.2), s16, TOTAL_F, height=2.12)
-    actor("End_Karan", "karan_hold_tray_smile", (OX_STREET + 1.2, 2.8, 0.2), s16, TOTAL_F, height=2.12)
-    actor("End_Sunita", "sunita_idle_happy", (OX_STREET - 2.6, 3.0, 0.2), s16, TOTAL_F, height=2.02)
+    aim_cam(s16, (OX_STREET, -12.8, 3.8), (OX_STREET, 3.8, 2.55), 20)
+    aim_cam(m16, (OX_STREET - 0.6, -7.2, 2.55), (OX_STREET - 0.2, 2.8, 1.85), 24)
+    aim_cam(TOTAL_F, (OX_STREET, -6.4, 2.45), (OX_STREET, 2.8, 1.85), 25)
+    actor("End_Suresh", "suresh_hold_tray_smile", (OX_STREET - 1.1, 2.8, 0.2), s16, TOTAL_F, height=2.12)
+    actor("End_Karan", "karan_hold_tray_smile", (OX_STREET + 1.1, 2.8, 0.2), s16, TOTAL_F, height=2.12)
+    actor("End_Sunita", "sunita_idle_happy", (OX_STREET - 2.35, 3.0, 0.2), s16, TOTAL_F, height=2.02)
     for i, sp in enumerate(["extra_1_idle_happy", "extra_2_idle_smile", "extra_4_idle_happy"]):
         actor(f"End_C_{i}", sp, (OX_STREET - 4.4 + i * 0.85, 3.6, 0.2), s16, TOTAL_F, height=1.78)
 

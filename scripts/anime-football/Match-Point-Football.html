@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Match Point Football · Anime Screening Room</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#120f14;color:#f9f0db;font:15px/1.45 system-ui}main{max-width:1150px;margin:auto;display:grid;grid-template-columns:minmax(275px,38%) 1fr;gap:4vw;padding:4vh 4vw}video{width:100%;max-height:92vh;aspect-ratio:9/16;object-fit:contain;background:black;box-shadow:0 20px 60px #0007;align-self:start;position:sticky;top:4vh}h1{font:italic 56px/1.05 Georgia;margin:13px 0 18px;letter-spacing:-2px}small,output,footer{font:12px/1.6 monospace;color:#fa975e;letter-spacing:1px}header,section{display:flex;justify-content:space-between;align-items:center;gap:10px}h2{font:24px Georgia;margin:18px 0}#timeline{display:flex;height:35px;position:relative;gap:2px}#timeline i{position:absolute;top:-4px;height:43px;border-left:2px solid white;pointer-events:none}button{font:inherit;color:inherit;border:0;cursor:pointer;background:none;text-align:left;padding:0}#timeline button{background:#304960}#timeline button:nth-child(n+9){background:#99523c}#timeline button.active{background:#feaa64}#shots{display:grid;grid-template-columns:repeat(7,1fr);gap:10px 8px;margin:20px 0}#shots button{position:relative}img{width:100%;display:block;aspect-ratio:9/16;object-fit:cover;opacity:.72}button:hover img,.active img{opacity:1;outline:2px solid #ffa965}b{position:absolute;top:2px;left:2px;color:white;text-shadow:0 1px 3px #000;font:11px monospace;background:#0009;padding:2px 4px}footer{padding-top:16px;border-top:1px solid #363b41;color:#a8b2c2;letter-spacing:0}a{color:#faac79;text-underline-offset:4px}p{color:#b9c4d0;margin:0 0 24px}@media(max-width:720px){main{display:block;padding:18px}video{position:static;max-height:65vh;margin-bottom:20px}h1{font-size:40px}section{flex-wrap:wrap}#shots{grid-template-columns:repeat(4,1fr)}}
+nav{display:flex;flex-flow:row wrap;gap:7px;margin:0 0 14px}nav button{padding:7px 10px;border:1px solid #465568;border-radius:6px;color:#eadfcf;font-size:13px}nav button:hover,nav button[aria-pressed=true]{border-color:#ffa866;color:#ffa866}nav b{position:static;background:transparent}nav output{align-self:center;margin-left:auto}
+</style><main><video controls playsinline preload="metadata" poster="poster.jpg" src="Match-Point-Football.mp4"></video><article>
+<header><small>R14-football &nbsp; / &nbsp; GOLDEN HOUR ANIME</small><small>24 FPS &nbsp; · &nbsp; 9:16</small></header>
+<h1>Match Point</h1>
+<p>Leo thinks his thunderous futsal strike sealed the match, until the crossbar turns the rally upside down and Baby Milo steps in with the final assist.</p>
+<section><h2 id="title"></h2><output></output></section>
+<nav aria-label="Playback controls">
+<button id="prev" aria-label="Previous frame">-1 frame</button>
+<button id="next" aria-label="Next frame">+1 frame</button>
+<button id="loop" aria-pressed="false">Loop shot</button>
+<button id="rate" aria-pressed="false">Half speed</button>
+<output id="frame"></output>
+</nav>
+<div id="timeline"></div><div id="shots"></div>
+<footer>14 SHOTS &nbsp; / &nbsp; 528 FRAMES &nbsp; / &nbsp; 22.00s<br>Animation · RIFE 4.26, waifu2x, IS-Net &amp; Canvas<br>Score &amp; Foley · Original SciPy Stereo Mix (-14 LUFS)<br><br><a href="Match-Point-Football.mp4">Open film</a> &nbsp; <a href="shots.jpg">Contact sheet</a> &nbsp; <a href="exposures.csv">Shot timings</a></footer></article></main>
+<script>
+const cuts=[[0, "volley", "Air volley kick"], [1.125, "arena", "Wide court save"], [4.0, "stance", "Eyes locked on"], [6.083333, "windup", "Plant and load"], [7.333333, "impact", "Manga strike flash"], [7.458333, "follow", "Blazing follow-through"], [8.208333, "shock", "Too fast to track"], [9.0, "smug", "Match point grin"], [10.0, "crossbar", "Teetering on the bar"], [11.458333, "freeze", "Wait a second"], [12.25, "dive", "Desperate rebound dive"], [13.666667, "defeat", "Flat on the court"], [15.625, "giggle", "Stifled laugh"], [17.625, "baby", "Baby's final assist"]],DUR=22.0,TOTAL=528,video=document.querySelector('video'),bar=document.querySelector('#timeline'),shots=document.querySelector('#shots')
+let loopIndex=-1
+const current=()=>Math.max(0,cuts.findLastIndex(row=>row[0]<=video.currentTime))
+function seek(i){if(loopIndex>=0)loopIndex=i;video.currentTime=cuts[i][0];sync()}
+const button=id=>document.querySelector('#'+id)
+function setLoop(on){loopIndex=on?current():-1;button('loop').setAttribute('aria-pressed',String(on))}
+button('loop').onclick=()=>setLoop(loopIndex<0)
+button('rate').onclick=()=>{
+ video.playbackRate=video.playbackRate===1?.5:1
+ button('rate').setAttribute('aria-pressed',String(video.playbackRate===.5))
+}
+function step(n){
+ video.pause();setLoop(false)
+ video.currentTime=Math.max(0,Math.min(TOTAL-1,Math.floor(video.currentTime*24+.0001)+n))/24
+ sync()
+}
+button('prev').onclick=()=>step(-1)
+button('next').onclick=()=>step(1)
+function tick(){
+ if(video.paused)return
+ if(loopIndex>=0 && video.currentTime>=(cuts[loopIndex+1]?.[0]??DUR)-.003)seek(loopIndex)
+ sync()
+ requestAnimationFrame(tick)
+}
+video.onplay=()=>requestAnimationFrame(tick)
+video.onended=()=>{if(loopIndex>=0){seek(loopIndex);video.play()}}
+cuts.forEach(([t,id,name],i)=>{
+ for(const parent of [bar,shots]){
+ const b=document.createElement('button');b.title=name;b.setAttribute('aria-label',name)
+ if(parent===bar)b.style.flex=(cuts[i+1]?.[0]??DUR)-t
+ else b.innerHTML='<img alt="" src="thumbs/'+i+'.jpg"><b>'+String(i+1).padStart(2,'0')+'</b>'
+ b.onclick=()=>seek(i);parent.append(b)
+ }})
+const mark=document.createElement('i');bar.append(mark)
+function sync(){
+ const t=video.currentTime,k=Math.max(0,cuts.findLastIndex(row=>row[0]<=t))
+ document.querySelector('#title').textContent=cuts[k][2]
+ document.querySelector('output').textContent=t.toFixed(2)+' / '+DUR.toFixed(2)
+ button('frame').textContent='FRAME '+String(Math.min(TOTAL,1+Math.floor(t*24+.0001))).padStart(4,'0')
+ mark.style.left=t/DUR*100+'%'
+ for(const group of [bar,shots])Array.from(group.children).forEach((b,j)=>b.classList.toggle('active',k===j))
+}
+video.ontimeupdate=sync;video.onseeked=sync;sync()
+</script></html>

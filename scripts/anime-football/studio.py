@@ -17,12 +17,16 @@ def build() -> None:
     thumbs = BASE / "thumbs"
     thumbs.mkdir(exist_ok=True)
 
+    proof_files = sorted(
+        (p for p in (BASE / "proof").glob("*.jpg") if p.stem.replace(".", "", 1).isdigit()),
+        key=lambda p: float(p.stem),
+    )
     with (BASE / "exposures.csv").open("w", newline="") as file:
         w = csv.writer(file)
         w.writerow(["Shot", "Key", "Title", "First frame (1 based)", "Last frame"])
         for i, ((t0, key, label), t_mid) in enumerate(zip(CUTS, times)):
             t1 = CUTS[i + 1][0] if i + 1 < len(CUTS) else DUR
-            src = BASE / "proof" / f"{t_mid:.3f}.jpg"
+            src = min(proof_files, key=lambda p: abs(float(p.stem) - t_mid))
             w.writerow([i + 1, key, label, round(t0 * FPS) + 1, round(t1 * FPS)])
             im = Image.open(src)
             im.resize((243, 432), Image.Resampling.LANCZOS).save(thumbs / f"{i}.jpg", quality=92)

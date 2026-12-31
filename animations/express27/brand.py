@@ -1,0 +1,20 @@
+from PIL import Image,ImageDraw,ImageFont
+from pathlib import Path
+logo=Image.open('../../clients/web-wizard/brand/tm_logo.png').convert('RGBA')
+logo=logo.crop(logo.getbbox())
+def mark(w):return logo.resize((w,round(w*logo.height/logo.width)),Image.Resampling.LANCZOS)
+badge=Image.new('RGBA',(324,102))
+d=ImageDraw.Draw(badge)
+d.rounded_rectangle((0,0,323,101),18,(10,20,37,203),outline=(247,202,123,110),width=2)
+badge.alpha_composite(mark(280),(22,16))
+badge.save('badge.png')
+card=Image.new('RGBA',(1920,1080),(6,13,30,168))
+d=ImageDraw.Draw(card)
+def write(pos,s,font,sz,col):
+ d.text((960,pos),s,fill=col,anchor='mm',font=ImageFont.truetype('/System/Library/Fonts/'+font+'.ttc',sz))
+write(261,'H A P P Y   N E W   Y E A R','Avenir Next',64,'#fff3da')
+write(460,'2027','Supplemental/Baskerville',372,'#ffda93')
+for x in [639,988]:d.line((x,654,x+293,654),'#edba6b',3)
+d.polygon([(960,642),(972,654),(960,666),(948,654)],'#ffe6a2')
+card.alpha_composite(mark(620),(650,720))
+card.save('card.png')

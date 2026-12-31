@@ -159,13 +159,17 @@ def main():
     cover_frame = min(total_f, int(round(timeline[0]["start"] * fps + 48)))
 
     chunk_i = 0
+    last_bgr = None
     for f in range(1, total_f + 1):
         p = raw_dir / f"{f:04d}.jpg"
-        bgr = cv2.imread(str(p))
+        if not p.exists():
+            # Frame rendered on twos: reuse odd frame cleanly
+            odd = raw_dir / f"{max(1, f - 1):04d}.jpg"
+            p = odd
+        bgr = cv2.imread(str(p)) if p.exists() else last_bgr
         if bgr is None:
-            # Fallback to previous existing frame if slight rounding tail
-            prev = raw_dir / f"{max(1, f - 1):04d}.jpg"
-            bgr = cv2.imread(str(prev))
+            raise RuntimeError(f"Missing frame {f} and no prior frame")
+        last_bgr = bgr
         rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
         if rgb.shape[1] != 1080 or rgb.shape[0] != 1920:
             rgb = cv2.resize(rgb, (1080, 1920), interpolation=cv2.INTER_CUBIC)
