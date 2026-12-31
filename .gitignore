@@ -75,7 +75,7 @@ scripts/**/telegram/
 animations/**/*.mp4
 scripts/**/*.mp4
 scripts/**/*.gif
-scripts/**/studio/*.jpg
+scripts/**/studio/*-[0-9][0-9].jpg
 scripts/**/proof/*.jpg
 animations/**/proof/*.jpg
 animations/**/proof/*.png
