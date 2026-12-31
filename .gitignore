@@ -87,3 +87,6 @@ scripts/**/test/*.jpg
 # Required inputs checked by the scene route registry
 !/scripts/anime-action/studio/atmosphere.raw
 !/scripts/anime-football/studio/atmosphere.raw
+
+# Local browser capture
+/animations/last-train/male/ui.jpg
