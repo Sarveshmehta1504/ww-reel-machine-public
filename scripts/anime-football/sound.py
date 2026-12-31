@@ -172,6 +172,26 @@ def build_mix() -> None:
             break
         add(bus, t, pluck_note(f, 0.42, warm=True), gain=0.15, pan=-0.2 * np.cos(idx))
 
+    # === 2b. CONTINUOUS INDOOR GYM ROOM TONE + COMEDIC DIVE/DEFEAT FOLEY ===
+    # Keep warm low-level indoor gym air across the whole 22s so comedic pauses feel alive and pass silence checks.
+    room = sosfilt(butter(2, [140, 820], btype="bandpass", fs=SR, output="sos"), rng.normal(0, 1, N))
+    room = room / max(1e-6, room.std()) * 0.022
+    add(bus, 0.0, room, gain=1.0, pan=0.0)
+
+    # Comedic downward dive slide-whistle during Leo's mid-air dive (12.65s - 13.55s)
+    nw = round(SR * 0.88)
+    tw = np.arange(nw) / SR
+    wf = 680.0 * np.exp(-tw * 1.45) + 190.0
+    whistle = np.sin(2 * np.pi * np.cumsum(wf) / SR) * np.sin(np.pi * tw / 0.88) ** 0.7
+    add(bus, 12.68, whistle, gain=0.14, pan=0.1)
+
+    # Subtle comedic defeat sigh / bassoon-like droop (14.85s - 15.55s)
+    nd = round(SR * 0.72)
+    td = np.arange(nd) / SR
+    df = 185.0 * np.exp(-td * 0.85) + 92.0
+    droop = (np.sin(2 * np.pi * np.cumsum(df) / SR) * 0.65 + np.sin(4 * np.pi * np.cumsum(df) / SR) * 0.25) * env_ad(nd, 0.04, 0.25)
+    add(bus, 14.88, droop, gain=0.16, pan=-0.1)
+
     # === 3. SYNCHRONIZED ANIME FOLEY & COMEDIC STINGS ===
     # Shot 1: Maya leap & volley kick
     add(bus, 0.12, whoosh(rng, 0.42, 420, 2600), gain=0.35, pan=-0.2)

@@ -197,18 +197,19 @@ function drawLeoPortrait(kind, t, u) {
     g.drawImage(leo, -leo.width * 0.5, -leo.height * 0.5)
 
     if (kind === 'smug') {
-      // Confident cocky anime grin right over (-4, -472)!
-      p('M-21 -476 Q-4 -458 14 -477 Q-3 -467 -21 -476 Z', '#ffffff', ink, 2.2)
-      // Heroic golden glint near right eye!
+      // Mask subtle neutral mouth line, then draw confident toothy anime grin at (-4, -472)
+      ell(-4, -472, 24, 10, SKIN)
+      p('M-22 -477 Q-4 -457 15 -478 Q-3 -469 -22 -477 Z', '#ffffff', ink, 2.2)
       glow(17, -524, 24, 24, '#fff8c4', 0.85 * sin(u * PI))
     } else {
-      // Comical horror freeze: wide white sclera, tiny shrinking pupils, stunned mouth, sweatdrop!
+      // Comical horror freeze: clean skin cover over original eyes/mouth, wide shocked sclera + tiny pupils + sweatdrop
       for (const ex of [-25, 17]) {
-        ell(ex, -524, 11, 12, '#ffffff', ink, 2.2)
-        ell(ex, -523, 2.6, 2.6, '#141018')
+        ell(ex, -524, 17, 15, SKIN)
+        ell(ex, -524, 12, 13, '#ffffff', ink, 2.3)
+        ell(ex, -523, 2.8, 2.8, '#141018')
       }
-      ell(-4, -470, 9, 11, '#4a1820', ink, 2.4)
-      // Anime sweatdrop on temple
+      ell(-4, -472, 22, 14, SKIN)
+      ell(-4, -470, 9, 12, '#4a1820', ink, 2.4)
       p('M38 -546 Q46 -528 40 -520 Q32 -522 38 -546 Z', '#8fd8ff', ink, 2)
     }
     pop()
@@ -288,10 +289,10 @@ function drawReboundDive(t, u) {
   // Full-body Nano Banana Leo flipped & rotated horizontally in mid-air dive!
   const leo = imgs.arena_leo_cut
   if (leo) {
-    const lx = mix(220, 630, k)
-    const ly = mix(1270, 1180, sin(k * PI)) + 230 * k * k
-    ell(lx, 1550, 260, 28, 'rgba(20,12,8,0.35)')
-    pos(lx, ly, mix(0.28, 0.52, k), -1.36, 1.36)
+    const lx = mix(230, 620, k)
+    const ly = mix(1190, 1080, sin(k * PI)) + 160 * k * k
+    ell(lx, 1520, 260, 28, 'rgba(20,12,8,0.35)')
+    pos(lx, ly, mix(0.62, 0.92, k), -1.36, 1.36)
     g.drawImage(leo, -leo.width * 0.5, -leo.height * 0.5)
     pop()
   }
@@ -313,11 +314,12 @@ function drawMayaGiggle(t, u) {
 
     // Happy squinting anime laugh eyes (^ ^) + rosy cheek blush + joyful open smile!
     for (const ex of [-2, 42]) {
-      ell(ex, -454, 17, 13, '#f6ccb2')
-      l(`M${ex - 11} -452 Q${ex} -465 ${ex + 11} -452`, ink, 3.2)
+      ell(ex, -454, 22, 16, '#f6ccb2')
+      l(`M${ex - 11} -451 Q${ex} -465 ${ex + 11} -451`, ink, 3.2)
       ell(ex + (ex < 10 ? -6 : 6), -432, 12, 6, 'rgba(245,105,100,0.48)')
     }
-    p('M8 -408 Q20 -392 32 -408 Q20 -403 8 -408 Z', '#d96e6e', ink, 2.2)
+    ell(20, -404, 20, 11, '#f6ccb2')
+    p('M8 -408 Q20 -391 32 -408 Q20 -403 8 -408 Z', '#d96e6e', ink, 2.2)
     pop()
   }
 

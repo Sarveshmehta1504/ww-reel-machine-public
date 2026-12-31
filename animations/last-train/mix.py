@@ -15,7 +15,7 @@ for i in range(2):
  a[:2400]*=np.linspace(0,1,2400)[:,None];a[-7200:]*=np.linspace(1,0,7200)[:,None]
  mix[14*R*i:14*R*i+len(a)]+=a
 for i,start in enumerate([.25,4.48,8.02,11.7,13.97,19.45,23.35]):
- a=read(f'say{i}.mp3')
+ a=read('fit.mp3' if i==1 else f'say{i}.mp3')
  j=int(start*R);print(i,start,start+len(a)/R)
  mix[j:j+len(a)]+=a*.107/rms(a)
 mix[-24000:]*=np.linspace(1,0,24000)[:,None]
