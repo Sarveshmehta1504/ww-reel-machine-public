@@ -82,13 +82,18 @@ def tts_silent(text, path, cfg):
 
 
 def tts_elevenlabs_web(text, path, cfg):
-    """Deprecated alias: routes through voices.py (official API -> web fallback)."""
+    """Explicit web_account pins one profile. Otherwise use the legacy fallback chain."""
     import sys
     from .util import ROOT
     sys.path.insert(0, str(ROOT))
     import voices
     t = cfg.get("tts", {})
     lang = cfg.get("lang") or os.environ.get("REEL_LANG", "hi")
+    if t.get("web_account") is not None:
+        import eleven_web
+        return eleven_web.tts_elevenlabs_web(
+            text, path, voice_name=t.get("web_voice"), account=t["web_account"]
+        )
     voices.tts(
         text,
         path,

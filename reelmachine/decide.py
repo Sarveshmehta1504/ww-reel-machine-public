@@ -72,6 +72,10 @@ def classify_concept(concept: str, lang: str = "hi", goal: str = "leads") -> dic
 
 def _concept_fit(route_id: str, beat_role: str, cls: dict[str, Any]) -> float:
     fmt = cls["format"]
+    if route_id == "R15":
+        return .99 if fmt == "dialogue_comedy" else .28
+    if route_id == "R16":
+        return .99 if fmt == "product_showcase" else .28
     if fmt == "stat_explainer":
         if route_id == "R1":
             return 0.96
@@ -140,7 +144,7 @@ def score_route_for_beat(
             "loss_reason": f"unavailable ({route.get('reason', 'doctor failed')})",
         }
 
-    fit = _concept_fit(rid, beat_role, cls)
+    fit = 1.0 if route.get("reference_profile") else _concept_fit(rid, beat_role, cls)
     qual = float(route.get("quality_ceiling", 7)) / 10.0
     char = float(route.get("character_consistency", 5)) / 10.0 if cls["needs_recurring_characters"] else 0.75
     browser = 0.70 if route.get("browser_session_required") else 1.0
@@ -186,6 +190,8 @@ def decide(
     verified_sources: list[str] | None = None,
     out_dir: Path | None = None,
     routes_list: list[dict[str, Any]] | None = None,
+    client: str | None = None,
+    reference: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Run deterministic Director decision engine; returns decision dict and writes decision.json + decision.md."""
     w_cfg = load_weights()
@@ -195,6 +201,42 @@ def decide(
         routes_list = rt_mod.check_all_routes()["routes"]
 
     cls = classify_concept(concept, lang=lang, goal=goal)
+    summary = {}
+    signals = {}
+    if client:
+        if Path(client).name != client or client in (".", ".."):
+            raise ValueError("Invalid client slug")
+        summary = read_json(ROOT / "data" / client / "performance_summary.json", {}) or {}
+        signals = summary.get("route_signals", {}).get(cls["format"], {}).get(goal, {})
+    perf = {rid: row["score"] for rid, row in signals.items()}
+    tags = set(ref_dna or [])
+    routes_list = [r for r in routes_list if not r.get("requires_tag") or (r["requires_tag"] in tags and client in (None, "web-wizard") and lang.startswith("hi"))]
+    # Only routes with verified production capabilities can accept an exact brief.
+    # Legacy decisions without a reference keep their original route pool.
+    hooks = []
+    if reference is not None:
+        from .learning import duration_band
+        if not isinstance(reference, dict) or not all(isinstance(reference.get(k), str) and
+                reference[k].strip() for k in ("medium", "aspect")):
+            raise ValueError("Reference requires medium and aspect")
+        band = duration_band(reference.get("duration_sec"))
+        hooks = summary.get("hook_signals", {}).get(cls["format"], {}).get(band, [])
+        checked = []
+        for route in routes_list:
+            profile = route.get("reference_profile", {})
+            mismatch = [k for k in ("medium", "aspect") if profile.get(k) != reference[k]]
+            if cls["format"] not in profile.get("formats", []):
+                mismatch.append("format")
+            if profile.get("voice") != "elevenlabs":
+                mismatch.append("voice")
+            if mismatch and route.get("status") != "unavailable":
+                route = dict(route, status="unavailable", reason="unverified or incompatible " + ", ".join(mismatch))
+            checked.append(route)
+        routes_list = checked
+    else:
+        routes_list = [r for r in routes_list if not r.get("reference_profile")]
+    if not any(r.get("status") != "unavailable" for r in routes_list):
+        raise ValueError("No available production route")
     beat_roles = _FORMAT_BEATS[cls["format"]]
 
     chosen_beats = []
@@ -202,7 +244,7 @@ def decide(
     aggregate_scores: dict[str, list[float]] = {}
 
     for i, role in enumerate(beat_roles):
-        scored = [score_route_for_beat(r, role, cls, weights) for r in routes_list]
+        scored = [score_route_for_beat(r, role, cls, weights, perf) for r in routes_list]
         scored.sort(key=lambda x: x["score"], reverse=True)
         for s in scored:
             if s["available"]:
@@ -226,7 +268,7 @@ def decide(
             avg_board.append({"route_id": rid, "route_name": r["name"], "score": -1.0, "available": False, "fit": 0.0, "loss_reason": f"unavailable ({r.get('reason', 'doctor failed')})"})
         else:
             vals = aggregate_scores.get(rid) or [0.0]
-            avg_fit = sum(_concept_fit(rid, br, cls) for br in beat_roles) / len(beat_roles)
+            avg_fit = 1.0 if r.get("reference_profile") else sum(_concept_fit(rid, br, cls) for br in beat_roles) / len(beat_roles)
             avg_board.append({"route_id": rid, "route_name": r["name"], "score": round(sum(vals) / len(vals), 4), "available": True, "fit": round(avg_fit, 3), "loss_reason": ""})
     avg_board.sort(key=lambda x: x["score"], reverse=True)
 
@@ -269,11 +311,39 @@ def decide(
         "estimated_render_time_sec": est_sec,
         "browser_session_usage": {"eleven_web": True},
         "ref_dna": ref_dna or [],
+        "client": client,
+        "route_signals": signals,
+        "evaluated_routes": [{"route_id": r["route_id"], "score": r["score"], "available": r["available"]} for r in avg_board],
         "risks": risks,
         "confidence": round(min(0.95, 0.72 + (primary["score"] - max(0.0, runners_up[0]["score"])) * 1.5), 2) if runners_up else 0.85,
         "what_would_change_decision": "If the primary route doctor fails, beats fall back to the highest-scoring available route.",
     }
 
+    if primary["route_id"] in {"R15", "R16"}:
+        decision["voice_choice"] = voice_cfg = {
+            "primary_backend": "kokoro_onnx", "web_voice": "hm_omega",
+            "model_id": "kokoro-v1.0", "why": "Episode uses a local Hindi narrator"}
+        decision["browser_session_usage"] = {}
+        decision["estimated_render_time_sec"] = None
+    if reference is not None:
+        decision["reference"] = dict(reference)
+        decision["reference"]["target_frames_30fps"] = round(reference["duration_sec"] * 30)
+        decision["voice_choice"] = voice_cfg = {
+            "primary_backend": "elevenlabs", "web_voice": "Script cast",
+            "model_id": "eleven_v3", "edge_fallback": None,
+            "why": "Only ElevenLabs recordings may be used for this production."}
+        decision["estimated_render_time_sec"] = None
+        decision["browser_session_usage"] = {}
+        decision["excluded_routes"] = {r["id"]: r.get("reason", "unavailable")
+                                        for r in routes_list if r.get("status") == "unavailable"}
+        decision["hook_review"] = {
+            "duration_band": band, "selected": reference.get("hook_formula"),
+            "comparisons": hooks,
+            "next_test": hooks[0]["hook"] if hooks and
+                (hooks[0]["median_completion"], hooks[0]["median_hold"]) >
+                (hooks[1]["median_completion"], hooks[1]["median_hold"]) else None,
+        }
+        decision["what_would_change_decision"] = "If no compatible route is available, stop and report the mismatch."
     if out_dir is not None:
         out_dir.mkdir(parents=True, exist_ok=True)
         write_json(out_dir / "decision.json", decision)
@@ -282,10 +352,16 @@ def decide(
             f"- **Format**: `{cls['format']}` | **Goal**: `{goal}` | **Language**: `{lang}` | **Confidence**: `{decision['confidence']}`",
             f"- **Primary Route**: `{primary['route_id']} {primary['route_name']}` (score {primary['score']})",
             f"- **Voice**: `{voice_cfg.get('web_voice')}` (`{voice_cfg.get('model_id')}`, fallback `{voice_cfg.get('edge_voice')}`)",
-            f"- **Estimated Render**: ~{est_sec}s",
+            f"- **Estimated Render**: ~{est_sec}s" if decision["estimated_render_time_sec"] else "- **Render** depends on local CPU speed.",
             "",
             "## Beat Plan",
         ]
+        if reference is not None:
+            md[3] = "- **Voice** ElevenLabs v3 only. See the production cast for each role."
+            md[5:5] = [
+                f"- **Reference** {reference['medium']} · {reference['aspect']} · {reference['duration_sec']} s",
+                f"- **Opening to test** {decision['hook_review']['next_test'] or 'No measured winner yet'}",
+            ]
         for b in chosen_beats:
             md.append(f"- Beat {b['beat']} (`{b['role']}`): **{b['route_id']} {b['route_name']}** (score {b['score']})")
         md.append("\n## Runners-Up")

@@ -3,7 +3,7 @@
 
 Chain:
   1. ElevenLabs official REST API (ELEVEN_API_KEY, POST /v1/text-to-speech/{voice_id})
-  2. ElevenLabs Web UI fallback (eleven_web.py, with ELEVEN_EMAIL -> ELEVEN_EMAIL_2)
+  2. ElevenLabs Web UI (explicit web requests prefer a saved slot 3 before the API)
   3. Sarvam Bulbul (SARVAM_API_KEY)
   4. Microsoft Edge Neural TTS (edge-tts)
   5. macOS `say` (offline last resort)
@@ -278,8 +278,12 @@ def tts(
     load_dotenv()
     out_path = pathlib.Path(path)
     if backend == "elevenlabs_web":
-        print("DEPRECATION WARNING: 'elevenlabs_web' backend is deprecated; using official API first with web fallback.")
-        order = ["elevenlabs", "elevenlabs_web", "sarvam", "edge", "say"]
+        import eleven_web
+        if 3 in eleven_web.saved_accounts():
+            order = ["elevenlabs_web", "elevenlabs", "sarvam", "edge", "say"]
+        else:
+            print("DEPRECATION WARNING: 'elevenlabs_web' without a saved third profile uses official API first with web fallback.")
+            order = ["elevenlabs", "elevenlabs_web", "sarvam", "edge", "say"]
     elif backend in ("auto", "elevenlabs"):
         order = ["elevenlabs", "elevenlabs_web", "sarvam", "edge", "say"]
     elif backend in ("sarvam", "edge", "say"):
@@ -294,7 +298,8 @@ def tts(
                 _tts_elevenlabs_api(text, out_path, voice=voice, lang=lang, model=model, voice_settings=voice_settings, needed_chars=needed_chars)
                 return "elevenlabs"
             if cand == "elevenlabs_web":
-                if not ((ROOT / ".eleven_session.json").exists() or (ROOT / ".eleven_chrome_profile").exists() or os.environ.get("ELEVEN_EMAIL") or os.environ.get("ELEVEN_EMAIL_2")):
+                import eleven_web
+                if not eleven_web.saved_accounts() and backend == "auto":
                     continue
                 _tts_elevenlabs_web(text, out_path, voice=web_voice or voice)
                 return "elevenlabs_web"

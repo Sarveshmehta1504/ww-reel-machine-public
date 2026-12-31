@@ -37,3 +37,9 @@ Legend: **Tested** = actually run and checked | **Unit-tested** = pure logic tes
 5. Word-by-word captions in v3 are timed proportionally from the beat length, not from Whisper word timestamps (`timing.from_whisper` exists for the upgrade).
 6. ElevenLabs TTS everywhere (`reelmachine/tts.py`, `dark_history_system/voice.py`, `voice_engine.py`, `boris_system/tools.py`, `in_this_town_system/tools.py`) now routes through the human-like real-browser `eleven_web.py` (real Chrome via CDP, smooth mouse/typing, cooldowns, no automated login or direct API calls).
 7. Client (Gujarati) script generation uses the latest existing script as the template; its data fields are not schema-checked, so a bad generated beat fails at render time.
+
+## Repository sync and checkout checks
+
+- Built a read-only GitHub Actions workflow for push and pull requests. It checks tracked filenames and scans incoming commits using checksum-verified Gitleaks 8.30.1. Checks run after push. Use Gitleaks locally before pushing.
+- Tested the staged scan with the flags from `gitleaks git --help` using `gitleaks git --staged --redact`. Initialize pinned dependencies after checkout with `git submodule update --init`.
+- Keep the research database, sessions, local profiles, render caches and delivery archives outside Git. Keep client data, working media and operational notes out of the public mirror.

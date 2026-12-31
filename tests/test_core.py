@@ -189,8 +189,12 @@ class Approval(unittest.TestCase):
         body, ct = approve.multipart({"chat_id": "1"}, "video", p)
         self.assertIn(b'name="chat_id"', body); self.assertIn(b"VID", body); self.assertIn("boundary=", ct)
 
-    def test_keyboard_has_three_buttons(self):
-        kb = approve.keyboard("a|b|0")["inline_keyboard"]; self.assertEqual(sum(len(r) for r in kb), 3)
+    def test_keyboard_has_all_approval_actions(self):
+        kb = approve.keyboard("a|b|0")["inline_keyboard"]
+        self.assertCountEqual(
+            [b["callback_data"] for row in kb for b in row],
+            [f"{action}|a|b|0" for action in ("approve", "approve_trial", "redo", "topic")],
+        )
         self.assertTrue(all(len(b["callback_data"]) < 64 for r in kb for b in r))
 
 

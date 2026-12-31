@@ -32,8 +32,12 @@ class TestFlowPhase3And4(unittest.TestCase):
             sp = Path(tmp) / "pool.json"
             flow_pool.mark_cooldown("acc1", "rate_limit", seconds=600, path=sp)
             flow_pool.mark_cooldown("acc2", "out_of_credits", seconds=600, path=sp)
-            with self.assertRaises(flow_pool.FlowFallbackRequired):
-                flow_pool.pick_available_account(state_path=sp)
+            accounts = [{"id": "acc1"}, {"id": "acc2"}]
+            with mock.patch.object(flow_pool, "load_accounts", return_value=accounts), \
+                    mock.patch.object(flow_pool, "_probe_http") as probe:
+                with self.assertRaises(flow_pool.FlowFallbackRequired):
+                    flow_pool.pick_available_account(state_path=sp)
+                probe.assert_not_called()
 
     def test_render_flow_reel_fallback_when_unavailable(self):
         with tempfile.TemporaryDirectory() as tmp:

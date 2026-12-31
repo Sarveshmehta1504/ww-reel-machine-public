@@ -1,0 +1,7 @@
+cache/
+proof/
+node_modules/
+*.temp.mp4
+__pycache__/
+*.zip
+profiles/

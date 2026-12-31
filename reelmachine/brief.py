@@ -210,7 +210,7 @@ def build_workorder(
     settings = load_settings()
     cls = decide_mod.classify_concept(concept, lang=cfg.get("language", "hi-en"), goal=goal)
     if not route_id:
-        dec = decide_mod.decide(concept, lang=cfg.get("language", "hi-en"), goal=goal, ref_dna=ref_ids)
+        dec = decide_mod.decide(concept, lang=cfg.get("language", "hi-en"), goal=goal, ref_dna=ref_ids, client=client_slug)
         route_id = dec["primary_route"]["route_id"]
 
     research_summary = query_research_summary(concept, db_path=db_path)

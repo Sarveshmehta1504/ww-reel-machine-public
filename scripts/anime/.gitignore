@@ -1,0 +1,4 @@
+assets/*.dat
+*.temp.mp4
+*.zip
+__pycache__/

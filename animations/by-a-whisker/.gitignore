@@ -1,0 +1,13 @@
+node_modules/
+proof/
+__pycache__/
+*.mp4
+*.wav
+*-viewer.html
+*.dat
+frames/
+wide/
+wideshots/
+realtime/*.bin
+realtime/layout.json
+*.tmp.*

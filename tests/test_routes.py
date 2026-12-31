@@ -13,9 +13,9 @@ class TestRoutesCatalog(unittest.TestCase):
         items = routes.load_routes()
         ids = [r["id"] for r in items]
         names = [r["name"] for r in items]
-        self.assertEqual(ids, ["R1", "R2", "R3", "R4", "R5", "R7", "R8", "R9"])
+        self.assertEqual(ids, ["R1", "R2", "R3", "R4", "R5", "R7", "R8", "R9", "R10", "R15", "R16", "R12", "R17"])
         self.assertEqual(names[0], "code_motion")
-        self.assertEqual(names[-1], "screen_talk")
+        self.assertEqual(names[ids.index("R9")], "screen_talk")
 
     def test_missing_file_marks_unavailable(self):
         with tempfile.TemporaryDirectory() as tmp:

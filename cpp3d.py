@@ -22,11 +22,12 @@ CPP_REPO = ROOT / "cpp-3d-styles"
 
 
 def cmd_doctor(_args: argparse.Namespace) -> None:
+    from eleven_web import saved_accounts
     checks = {
         "cpp_3d_styles_repo": (CPP_REPO / "styles.py").is_file(),
         "steamed_episode_cpp": (ROOT / "runs" / "cpp3d_steamed" / "steamed_episode.cpp").is_file(),
         "eleven_web_py": (ROOT / "eleven_web.py").is_file(),
-        "eleven_session_1": (ROOT / ".eleven_session.json").is_file() or (ROOT / ".eleven_chrome_profile").is_dir(),
+        "eleven_web_session": bool(saved_accounts()),
         "clang++": bool(shutil.which("clang++")),
         "ffmpeg": bool(shutil.which("ffmpeg")),
         "ffprobe": bool(shutil.which("ffprobe")),
@@ -53,8 +54,9 @@ def cmd_render_steamed(args: argparse.Namespace) -> None:
         "python3",
         str(ROOT / "scripts" / "build_steamed_episode.py"),
         "--voice", args.voice,
-        "--account", str(args.account),
     ]
+    if args.account is not None:
+        cmd.extend(["--account", str(args.account)])
     if args.force_audio:
         cmd.append("--force-audio")
     r = subprocess.run(cmd, cwd=str(ROOT), check=False)
@@ -81,7 +83,7 @@ def main() -> None:
 
     sp_steamed = sub.add_parser("render-steamed")
     sp_steamed.add_argument("--voice", default="Ayush M", help="ElevenLabs Web voice name")
-    sp_steamed.add_argument("--account", type=int, choices=[1, 2], default=1, help="ElevenLabs Web account (1 or 2)")
+    sp_steamed.add_argument("--account", type=int, choices=[1, 2, 3], help="Pin the ElevenLabs Web account (default: automatic)")
     sp_steamed.add_argument("--force-audio", action="store_true", help="Regenerate ElevenLabs Web audio even if cached")
     sp_steamed.set_defaults(func=cmd_render_steamed)
 

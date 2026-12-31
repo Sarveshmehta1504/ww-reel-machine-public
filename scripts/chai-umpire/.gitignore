@@ -1,0 +1,12 @@
+*.dat
+*.blend1
+*.mp4
+*.zip
+*.wav
+*.mp3
+*.bin
+frames/
+proof/
+timing/
+retake/
+__pycache__/

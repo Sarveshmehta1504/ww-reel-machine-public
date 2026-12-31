@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Web Wizard • Samosa cover</title>
+<style>*{margin:0;padding:0}#poster{width:1080px;height:1920px;background:#be2637;overflow:hidden;position:relative}</style>
+<script src="gsap.min.js"></script><script src="p5.min.js"></script></head><body>
+<main id="poster" data-composition-id="poster" data-start="0" data-duration="3" data-width="1080" data-height="1920" data-track-index="0"></main>
+<script>
+window.__timelines = window.__timelines || {};
+const clock={frame:0};
+const tl=gsap.timeline({paused:true});
+tl.to(clock,{frame:90,duration:3,ease:"none",onUpdate:()=>window.renderPoster?.(Math.round(clock.frame))},0);
+window.__timelines.poster=tl;
+</script>
+<script src="stage.js"></script></body></html>

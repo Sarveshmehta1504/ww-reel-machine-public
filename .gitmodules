@@ -1,0 +1,18 @@
+[submodule "cpp-3d-styles"]
+	path = cpp-3d-styles
+	url = https://github.com/petergpt/cpp-3d-styles.git
+[submodule "tools/rust-blender-mcp"]
+	path = tools/rust-blender-mcp
+	url = https://github.com/EL4CTEO/rust-blender-mcp.git
+[submodule "animations/samosa/vendor/character"]
+	path = animations/samosa/vendor/character
+	url = https://github.com/krishnagoswami52/stickman-skill.git
+[submodule "animations/samosa/vendor/director"]
+	path = animations/samosa/vendor/director
+	url = https://github.com/doorlessai/stickman-video-director.git
+[submodule "animations/samosa/vendor/explainer"]
+	path = animations/samosa/vendor/explainer
+	url = https://github.com/i-amraj/free_stick_man_video_skill.git
+[submodule "animations/samosa/vendor/studio"]
+	path = animations/samosa/vendor/studio
+	url = https://github.com/atharv01h/Stickman-Studio.git

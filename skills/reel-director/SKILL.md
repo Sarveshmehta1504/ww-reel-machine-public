@@ -6,7 +6,7 @@ description: Orchestrate the full ww-reel-machine Director pipeline (learn, rout
 Run from `/path/to/ww-reel-machine`.
 
 ## Non-Negotiable Rules
-1. **Zero paid API keys**: Use `eleven_web.py` (Account 1 -> Account 2 -> Edge -> macOS `say`), `research/ig_saved.py` (`.ig_session.json`), `agent-reach`, and local `faster-whisper`.
+1. **Zero paid API keys**: Use `eleven_web.py` (Account 1 -> Account 2 -> Account 3 -> Edge -> macOS `say`), `research/ig_saved.py` (`.ig_session.json`), `agent-reach`, and local `faster-whisper`.
 2. **Instagram safety**: Calm human-paced delays (`2-5s`), incremental `research.db` checkpoints, stop immediately on login/2FA/CAPTCHA prompts. Never auto-post (`POSTING_ENABLED=false`).
 3. **Secrets**: Never print, log, commit, or zip `.env`, `.ig_session.json`, or `.eleven_session*.json`.
 

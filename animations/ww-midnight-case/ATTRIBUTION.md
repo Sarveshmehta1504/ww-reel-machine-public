@@ -1,0 +1,3 @@
+The film uses original project models, the Sculta stopwatch and badge from scripts/ww-2027-blender, the project’s fictional cast textures, a fictional adult character from scripts/one-more-v4/performance, and the owner’s approved Web Wizard mark for the end card. The dialogue and shots were made for this adaptation. No Instagram footage, voice recording or score is included.
+
+The fitted facial meshes use the triangle connectivity and a depth contribution from the MediaPipe canonical face model, modified for each character with cranial extensions and animation controls. MediaPipe is distributed under Apache License 2.0. See MediaPipe-LICENSE.txt and https://github.com/google-ai-edge/mediapipe/tree/master/mediapipe/modules/face_geometry/data

@@ -199,9 +199,10 @@ def synthesize(text, out_path, backend='auto', lang='gu'):
     """Auto-select best available realistic backend for the requested language."""
     spoken_text = normalize_tts_text(text, lang=lang)
     if backend == 'auto':
+        import eleven_web
         if os.environ.get('SARVAM_API_KEY', '').strip():
             backend = 'sarvam'
-        elif (ROOT / '.eleven_session.json').exists():
+        elif eleven_web.saved_accounts():
             backend = 'elevenlabs_web'
         elif os.environ.get('FISH_API_KEY', '').strip():
             backend = 'fish'

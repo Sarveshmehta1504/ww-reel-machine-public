@@ -1,0 +1,13 @@
+node_modules/
+proof/
+*.dat
+vendor/
+*.tmp
+.applesingle
+._*
+poster/
+Samosa.mp4
+Cover.jpg
+Shots.png
+checks.json
+*.zip

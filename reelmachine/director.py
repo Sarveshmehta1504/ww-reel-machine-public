@@ -154,9 +154,13 @@ def make_reel(
     work = ROOT / "runs" / "make" / f"{stamp}_{slug}"
     work.mkdir(parents=True, exist_ok=True)
 
-    decision = decide_mod.decide(concept, lang=lang, goal=goal, ref_dna=ref_dna, out_dir=work)
+    decision = decide_mod.decide(concept, lang=lang, goal=goal, ref_dna=ref_dna, out_dir=work, client=client)
     primary_rid = decision["primary_route"]["route_id"]
     primary_rname = decision["primary_route"]["route_name"]
+    if primary_rid in {"R15", "R16"}:
+        # These episodes have bespoke sets and an offline score. Never silently
+        # route a request to the unrelated generic daily renderer or post it.
+        return local_episode_bundle(work, decision)
     renderer_map = {"R1": "ww_v3", "R2": "toon", "R7": "flow"}
     renderer = renderer_map.get(primary_rid, "ww_v3")
     use_slot = slot if slot is not None else _next_slot(client, datetime.date.today().isoformat())
@@ -213,3 +217,22 @@ def make_reel(
         "route_id": primary_rid,
     }
     return out
+
+
+def local_episode_bundle(work, decision):
+    """Resolve an exact authored episode only after the finished file passes its gate."""
+    base = ROOT / 'animations' / 'cake-case'
+    rid = decision['primary_route']['route_id']
+    for ep, name in enumerate(('Missing-Cake', 'Seven-Letters', 'Just-One-Post'), 1):
+        spec = read_json(base / 'decisions' / str(ep) / 'reference.json', {}) or {}
+        if spec.get('adaptation') != decision['concept'] or rid != ('R16' if ep == 3 else 'R15'):
+            continue
+        video = base / f'{name}.mp4'
+        sheet = base / f'{name}-Shots.jpg'
+        report = read_json(base / f'{name}-QC.json', {}) or {}
+        if not (video.exists() and sheet.exists() and report.get('pass') and report.get('narration')):
+            raise ValueError(f'Rebuild and check episode {ep} per animations/cake-case/README.md')
+        return {'ok': True, 'work_dir': str(work), 'decision_json': str(work / 'decision.json'),
+                'video': str(video), 'contact_sheet': str(sheet), 'post_md': str(base / 'Posts.txt'),
+                'insta_p8_rule': None, 'gate_pass': True, 'route_id': rid, 'published': False}
+    raise ValueError('The selected episode tag requires its original concept. Author a new scene for a different story.')

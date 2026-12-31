@@ -1,0 +1,7 @@
+case_body = cyl(0.145, 0.056, 48) | rot(90, 0, 0) | bevel(all, 0.010, 3) | smooth(40)
+bezel = torus(0.140, 0.012, 48, rings=16) | rot(90, 0, 0) | move(0, -0.026, 0) | smooth(40)
+neck = cyl(0.018, 0.032, 20) | move(0, 0, 0.156) | smooth(35)
+crown = cyl(0.028, 0.018, 24) | move(0, 0, 0.175) | bevel(all, 0.004, 2) | smooth(35)
+loop = torus(0.032, 0.006, 28, rings=12) | move(0, 0, 0.205) | smooth(35)
+pusher = cyl(0.011, 0.026, 16) | rot(0, 42, 0) | move(0.105, 0, 0.115) | bevel(all, 0.003, 2)
+watch = case_body | add(bezel) | add(neck) | add(crown) | add(loop) | add(pusher) | smooth(38)

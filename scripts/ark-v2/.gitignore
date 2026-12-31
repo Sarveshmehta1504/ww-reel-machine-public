@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+proof/
+*.mp4
+*.zip
+ARK-Viewer.html
+*.blend1

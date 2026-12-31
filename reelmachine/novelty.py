@@ -11,7 +11,7 @@ from .util import ROOT, read_json
 
 
 def _tokens(text: str) -> set[str]:
-    return set(re.findall(r"[a-z0-9]{3,}", (text or "").lower()))
+    return set(re.findall(r"[a-z0-9]{3,}|[\u0a80-\u0aff]+", (text or "").lower()))
 
 
 def _jaccard(a: set[str], b: set[str]) -> float:

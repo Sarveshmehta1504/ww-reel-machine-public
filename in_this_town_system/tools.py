@@ -44,7 +44,8 @@ def doctor() -> dict[str, object]:
     nm = KIT_DIR / "node_modules"
     nm_ok = (nm / "puppeteer-core").exists() and (nm / "three").exists()
     edge_ok = _cmd_ok([sys.executable, "-m", "edge_tts", "--help"])
-    eleven_web_ok = (ROOT / "eleven_web.py").exists() and ((ROOT / ".eleven_session.json").exists() or (ROOT / ".eleven_chrome_profile").exists())
+    from eleven_web import saved_accounts
+    eleven_web_ok = bool(saved_accounts())
     return {
         "kit_present": (KIT_DIR / "scripts" / "make.mjs").exists(),
         "node_ok": node_ok,

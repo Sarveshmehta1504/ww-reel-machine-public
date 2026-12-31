@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "routes": [
+    {
+      "id": "R11",
+      "name": "illustrated_history",
+      "label": "Illustrated history in 3D",
+      "entrypoint": "python3 scripts/scene_routes.py R11 render",
+      "folder": "ark-v2",
+      "movie": "Churchill-ARK-v2.mp4",
+      "duration": 54.6,
+      "samples": [
+        2.45,
+        17.1,
+        35.58,
+        44.1,
+        50.0
+      ],
+      "best_for": [
+        "Mechanical history with ink characters, terrain and cutaways"
+      ],
+      "check": {
+        "type": "files_and_bins",
+        "required_bins": [
+          "node",
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_files": [
+          "scripts/ark-v2/film.js",
+          "scripts/ark-v2/armor.js",
+          "scripts/ark-v2/crew.js",
+          "scripts/ark-v2/maps/orchard.glb",
+          "scripts/ark-v2/mix.wav",
+          "scripts/ark-v2/node_modules/three/package.json"
+        ]
+      }
+    },
+    {
+      "id": "R12",
+      "name": "three_d_cutaway",
+      "label": "3D mechanical explainer",
+      "entrypoint": "python3 scripts/scene_routes.py R12 render",
+      "folder": "window-seat",
+      "movie": "Window-Seat.mp4",
+      "duration": 32,
+      "samples": [
+        1.08,
+        3.5,
+        8.8,
+        15.66,
+        25.51,
+        30.1
+      ],
+      "best_for": [
+        "Full 3D figures, macro shots, exploded views and animated flow"
+      ],
+      "check": {
+        "type": "files_and_bins",
+        "required_bins": [
+          "node",
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_files": [
+          "scripts/window-seat/film.js",
+          "scripts/window-seat/port.js",
+          "scripts/window-seat/jet.js",
+          "scripts/window-seat/passenger.js",
+          "scripts/window-seat/mix.wav",
+          "scripts/window-seat/node_modules/three/package.json"
+        ]
+      }
+    },
+    {
+      "id": "R13",
+      "name": "blender_cinema",
+      "engine": "blender_eevee",
+      "label": "Native Blender narrative short",
+      "entrypoint": "python3 scripts/scene_routes.py R13 render",
+      "folder": "chai-umpire",
+      "movie": "Third-Umpire.mp4",
+      "duration": 12.5,
+      "samples": [
+        0.25,
+        0.54,
+        2.75,
+        3.92,
+        5.64,
+        6.55,
+        7.8,
+        8.38,
+        10.7,
+        11.8
+      ],
+      "best_for": [
+        "Short character stories, physical comedy, sports, markets and practical lighting"
+      ],
+      "check": {
+        "type": "files_and_bins",
+        "required_bins": [
+          "blender",
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_modules": [
+          "cv2",
+          "PIL",
+          "numpy",
+          "scipy"
+        ],
+        "required_files": [
+          "scripts/chai-umpire/route.py",
+          "scripts/chai-umpire/assemble.py",
+          "scripts/chai-umpire/studio.py",
+          "scripts/chai-umpire/shoot.py",
+          "scripts/chai-umpire/deliver.py",
+          "scripts/chai-umpire/Third-Umpire.blend",
+          "scripts/chai-umpire/mix.wav"
+        ]
+      }
+    },
+    {
+      "id": "R12-desert",
+      "name": "three_d_desert_chase",
+      "label": "Saltwind • 3D off-road chase",
+      "entrypoint": "python3 scripts/scene_routes.py R12-desert render",
+      "parent": "animations",
+      "folder": "saltwind",
+      "movie": "saltwind.mp4",
+      "duration": 10,
+      "samples": [
+        0.2,
+        1.5,
+        3.4,
+        3.8,
+        5.5,
+        6.5,
+        8,
+        9.9
+      ],
+      "best_for": [
+        "Vehicle action, sunset dunes, ground tracking, tire spray and airborne dust"
+      ],
+      "check": {
+        "type": "files_and_bins",
+        "required_bins": [
+          "node",
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_modules": [
+          "cv2",
+          "numpy"
+        ],
+        "required_files": [
+          "animations/saltwind/film.js",
+          "animations/saltwind/truck.js",
+          "animations/saltwind/desert.js",
+          "animations/saltwind/wake.js",
+          "animations/saltwind/mix.wav",
+          "animations/saltwind/node_modules/three/package.json"
+        ]
+      }
+    },
+    {
+      "id": "R14",
+      "name": "anime",
+      "engine": "anime_cels",
+      "label": "Anime short • Sun Relay",
+      "entrypoint": "python3 scripts/scene_routes.py R14 render",
+      "folder": "anime",
+      "movie": "Sun-Relay.mp4",
+      "duration": 45,
+      "samples": [
+        1.125,
+        3.125,
+        4.75,
+        5.875,
+        7.875,
+        10.375,
+        12.5,
+        14.375,
+        15.5,
+        18.375,
+        21.625,
+        23.25,
+        25.875,
+        28.875,
+        31.5,
+        34.875,
+        38.5,
+        42.625
+      ],
+      "best_for": [
+        "Original anime action with timed cels, tracked camera, hand-painted scenery and sound effects"
+      ],
+      "check": {
+        "type": "files_and_bins",
+        "required_bins": [
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_modules": [
+          "cv2",
+          "PIL",
+          "numpy"
+        ],
+        "required_files": [
+          "scripts/anime/route.py",
+          "scripts/anime/film.py",
+          "scripts/anime/cuts.json",
+          "scripts/anime/mix.wav",
+          "scripts/anime/cels/bike0.png",
+          "scripts/anime/cels/start0.png"
+        ]
+      }
+    },
+    {
+      "id": "R13-one-more",
+      "name": "blender_one_more",
+      "engine": "blender_eevee",
+      "label": "One More • V3",
+      "entrypoint": "python3 scripts/scene_routes.py R13-one-more render",
+      "folder": "one-more",
+      "movie": "One-More.mp4",
+      "duration": 16,
+      "samples": [
+        0.42,
+        1.8,
+        2.84,
+        4.62,
+        5.84,
+        7.75,
+        8.9,
+        10.5,
+        11.14,
+        12.22,
+        13.4,
+        14.3,
+        15.66
+      ],
+      "best_for": [
+        "Character performance, portrait lighting and family microdrama"
+      ],
+      "check": {
+        "type": "files_and_bins",
+        "required_bins": [
+          "blender",
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_modules": [
+          "cv2",
+          "PIL",
+          "numpy",
+          "scipy"
+        ],
+        "required_files": [
+          "scripts/one-more/build.py",
+          "scripts/one-more/route.py",
+          "scripts/one-more/shoot.py",
+          "scripts/one-more/studio.py",
+          "scripts/one-more/cast.py",
+          "scripts/one-more/party.py",
+          "scripts/one-more/One-More.blend",
+          "scripts/one-more/mix.wav"
+        ]
+      }
+    },
+    {
+      "id": "R14-action",
+      "name": "anime_action",
+      "engine": "anime_cels",
+      "label": "Sun Relay • Action cut",
+      "entrypoint": "python3 scripts/scene_routes.py R14-action render",
+      "folder": "anime-action",
+      "movie": "Sun-Relay-Action.mp4",
+      "duration": 45,
+      "samples": [
+        1.125,
+        3.125,
+        4.75,
+        5.875,
+        7.25,
+        8.875,
+        10.5,
+        12.5,
+        14.25,
+        15.5,
+        16.625,
+        18.375,
+        20.125,
+        21.625,
+        23.25,
+        24.75,
+        25.875,
+        27.0,
+        28.875,
+        31.5,
+        34.125,
+        36.0,
+        38.5,
+        42.625
+      ],
+      "best_for": [
+        "Anime action with articulated characters, vehicle animation and interpolated cels"
+      ],
+      "check": {
+        "type": "files_and_bins",
+        "required_bins": [
+          "ffmpeg",
+          "ffprobe",
+          "node"
+        ],
+        "required_modules": [
+          "cv2",
+          "PIL",
+          "numpy"
+        ],
+        "required_files": [
+          "scripts/anime-action/route.py",
+          "scripts/anime-action/mix.wav",
+          "scripts/anime-action/film.cjs",
+          "scripts/anime-action/ink.cjs",
+          "scripts/anime-action/machine.cjs",
+          "scripts/anime-action/courier.cjs",
+          "scripts/anime-action/cuts.json",
+          "scripts/anime-action/studio/atmosphere.raw",
+          "scripts/anime-action/studio/beacon.png",
+          "scripts/anime-action/node_modules/@napi-rs/canvas/index.js"
+        ]
+      }
+    },
+    {
+      "id": "R13-one-more-v4",
+      "name": "blender_one_more_v4",
+      "engine": "blender_eevee",
+      "label": "One More • The Red Pencil • V4",
+      "entrypoint": "python3 scripts/scene_routes.py R13-one-more-v4 render",
+      "folder": "one-more-v4/performance",
+      "movie": "One-More-V4.mp4",
+      "duration": 50,
+      "samples": [
+        2.9,
+        8.3,
+        12.4,
+        21.7,
+        29.5,
+        39.9,
+        43.1,
+        48.6
+      ],
+      "best_for": [
+        "50-second Hindi family film in four native Blender scenes"
+      ],
+      "check": {
+        "type": "files_and_bins",
+        "required_bins": [
+          "blender",
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_modules": [
+          "cv2",
+          "PIL",
+          "numpy",
+          "scipy"
+        ],
+        "required_files": [
+          "scripts/one-more-v4/performance/route.py",
+          "scripts/one-more-v4/performance/edit.py",
+          "scripts/one-more-v4/performance/finish.py",
+          "scripts/one-more-v4/performance/verify.py",
+          "scripts/one-more-v4/performance/Hindi.wav",
+          "scripts/one-more-v4/performance/One-More-V4.blend",
+          "scripts/one-more-v4/performance/Albums.blend",
+          "scripts/one-more-v4/performance/Memory.blend",
+          "scripts/one-more-v4/performance/Wedding.blend",
+          "scripts/one-more-v4/performance/Wedding-pickups.blend"
+        ]
+      }
+    },
+    {
+      "id": "R15",
+      "name": "monsoon_gt",
+      "label": "Last Turn • Monsoon GP",
+      "engine": "blender_metal",
+      "entrypoint": "python3 scripts/scene_routes.py R15 render",
+      "folder": "monsoon",
+      "movie": "Last-Turn.mp4",
+      "duration": 48,
+      "samples": [
+        0.6,
+        3.4,
+        9.34,
+        15.1,
+        23.1,
+        35.46,
+        44,
+        46.3
+      ],
+      "best_for": [
+        "Original closed-course GT racing with Blender animation and Apple Metal finishing"
+      ],
+      "check": {
+        "type": "files_and_bins",
+        "required_bins": [
+          "blender",
+          "clang++",
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_modules": [
+          "numpy",
+          "cv2",
+          "PIL",
+          "scipy"
+        ],
+        "required_files": [
+          "scripts/monsoon/Last-Turn.blend",
+          "scripts/monsoon/run.py",
+          "scripts/monsoon/mesh.py",
+          "scripts/monsoon/route.py",
+          "scripts/monsoon/native.py",
+          "scripts/monsoon/race.metal",
+          "scripts/monsoon/runner.mm",
+          "scripts/monsoon/view.py",
+          "scripts/monsoon/Mix.wav",
+          "scripts/monsoon/International.wav",
+          "scripts/monsoon/finish.py",
+          "clients/web-wizard/brand/tm_logo.png"
+        ]
+      }
+    }
+  ]
+}

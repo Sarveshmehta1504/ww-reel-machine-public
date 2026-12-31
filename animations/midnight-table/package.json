@@ -1,0 +1,1 @@
+{"name":"midnight-table","private":true,"type":"module","dependencies":{"three":"0.180.0","@napi-rs/canvas":"0.1.100"},"scripts":{"build":"bash build.sh","cover":"node cover.mjs","check":"python3 check.py"}}

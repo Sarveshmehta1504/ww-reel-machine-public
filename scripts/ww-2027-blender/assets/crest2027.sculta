@@ -1,0 +1,1 @@
+numerals = text3d("2027", height=0.58, depth=0.14) | rot(90, 0, 0) | bevel(all, 0.008, 2) | smooth(35)

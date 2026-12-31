@@ -1,0 +1,7 @@
+set -e
+until test -f frames/0700.jpg;do
+ if grep -q 'Blender quit' render.log; then exit 1;fi
+ sleep 15
+done
+python3 finish.py > finish.log 2>&1
+python3 qc.py

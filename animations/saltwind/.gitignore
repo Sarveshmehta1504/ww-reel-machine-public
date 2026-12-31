@@ -1,0 +1,12 @@
+node_modules/
+proof/
+__pycache__/
+*.mp4
+*.wav
+*-viewer.html
+*.dat
+*.log
+*.zip
+.DS_Store
+proof-log.txt
+!music-10s-*.wav

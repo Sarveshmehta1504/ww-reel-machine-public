@@ -50,9 +50,8 @@ def doctor() -> dict[str, object]:
     chrome = find_chrome()
     kokoro_model = (CACHE_DIR / "kokoro-v1.0.onnx").is_file() and (CACHE_DIR / "kokoro-v1.0.onnx").stat().st_size > 1_000_000
     kokoro_voices = (CACHE_DIR / "voices-v1.0.bin").is_file() and (CACHE_DIR / "voices-v1.0.bin").stat().st_size > 1_000_000
-    eleven_web_ok = (ROOT / "eleven_web.py").exists() and (
-        (ROOT / ".eleven_session.json").exists() or (ROOT / ".eleven_chrome_profile").exists()
-    )
+    from eleven_web import saved_accounts
+    eleven_web_ok = bool(saved_accounts())
     return {
         "kit_present": (KIT_DIR / "SKILL.md").exists() and (KIT_DIR / "scripts" / "edit.py").exists(),
         "python": sys.executable,

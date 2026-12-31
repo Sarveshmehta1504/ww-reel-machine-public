@@ -1,0 +1,11 @@
+__pycache__/
+.DS_Store
+cache/
+frames/
+previous-*/
+proof/
+review/
+runner
+*.blend1
+*.part.mp4
+sound/*.dat

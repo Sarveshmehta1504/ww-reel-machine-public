@@ -26,8 +26,14 @@
           "render_v3.py",
           "reelmachine/renderers.py"
         ],
-        "required_bins": ["ffmpeg", "ffprobe"],
-        "required_modules": ["PIL", "numpy"]
+        "required_bins": [
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_modules": [
+          "PIL",
+          "numpy"
+        ]
       }
     },
     {
@@ -53,8 +59,13 @@
         "required_files": [
           "render_puppet.py"
         ],
-        "required_bins": ["ffmpeg"],
-        "required_modules": ["PIL", "numpy"]
+        "required_bins": [
+          "ffmpeg"
+        ],
+        "required_modules": [
+          "PIL",
+          "numpy"
+        ]
       }
     },
     {
@@ -78,7 +89,11 @@
       "last_qc_pass_rate": 0.9,
       "check": {
         "type": "cli_doctor",
-        "cmd": ["python3", "town.py", "doctor"]
+        "cmd": [
+          "python3",
+          "town.py",
+          "doctor"
+        ]
       }
     },
     {
@@ -102,7 +117,11 @@
       "last_qc_pass_rate": 0.95,
       "check": {
         "type": "cli_doctor",
-        "cmd": ["python3", "boris.py", "doctor"]
+        "cmd": [
+          "python3",
+          "boris.py",
+          "doctor"
+        ]
       }
     },
     {
@@ -126,7 +145,11 @@
       "last_qc_pass_rate": 0.95,
       "check": {
         "type": "cli_doctor",
-        "cmd": ["python3", "astra.py", "doctor"]
+        "cmd": [
+          "python3",
+          "astra.py",
+          "doctor"
+        ]
       }
     },
     {
@@ -149,7 +172,11 @@
       "last_qc_pass_rate": 0.9,
       "check": {
         "type": "cli_doctor",
-        "cmd": ["python3", "-m", "reelmachine.flow_pool"]
+        "cmd": [
+          "python3",
+          "-m",
+          "reelmachine.flow_pool"
+        ]
       }
     },
     {
@@ -175,8 +202,14 @@
         "required_files": [
           "reelmachine/quality.py"
         ],
-        "required_bins": ["ffmpeg", "ffprobe"],
-        "required_modules": ["PIL", "numpy"]
+        "required_bins": [
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_modules": [
+          "PIL",
+          "numpy"
+        ]
       }
     },
     {
@@ -200,7 +233,11 @@
       "last_qc_pass_rate": 0.95,
       "check": {
         "type": "cli_doctor",
-        "cmd": ["python3", "yt.py", "doctor"]
+        "cmd": [
+          "python3",
+          "yt.py",
+          "doctor"
+        ]
       }
     },
     {
@@ -224,7 +261,182 @@
       "last_qc_pass_rate": 1.0,
       "check": {
         "type": "cli_doctor",
-        "cmd": ["python3", "cpp3d.py", "doctor"]
+        "cmd": [
+          "python3",
+          "cpp3d.py",
+          "doctor"
+        ]
+      }
+    },
+    {
+      "id": "R15",
+      "name": "toy_bakery_3d",
+      "adapter": "local_episode",
+      "requires_tag": "cake-case-3d",
+      "label": "toy_bakery_3d",
+      "entrypoint": "animations/cake-case/README.md",
+      "quality_ceiling": 9,
+      "character_consistency": 10,
+      "browser_session_required": false,
+      "latency": "medium",
+      "check": {
+        "type": "files_and_bins",
+        "required_files": [
+          "animations/cake-case/stage.cpp",
+          "animations/cake-case/finish.py",
+          "animations/cake-case/beats.json",
+          "assets/tm_logo.png",
+          "animations/cake-case/mix.py",
+          "animations/cake-case/overlay.cpp",
+          "animations/cake-case/voice.py",
+          "animations/cake-case/bake.py"
+        ],
+        "required_bins": [
+          "ffmpeg",
+          "ffprobe",
+          "clang++"
+        ],
+        "required_modules": [
+          "numpy",
+          "PIL",
+          "cv2",
+          "scipy",
+          "kokoro_onnx"
+        ]
+      }
+    },
+    {
+      "id": "R16",
+      "name": "studio_photo_motion",
+      "adapter": "local_episode",
+      "requires_tag": "cake-case-studio",
+      "label": "studio_photo_motion",
+      "entrypoint": "animations/cake-case/README.md",
+      "quality_ceiling": 9,
+      "character_consistency": 10,
+      "browser_session_required": false,
+      "latency": "medium",
+      "check": {
+        "type": "files_and_bins",
+        "required_files": [
+          "animations/cake-case/studio.png",
+          "animations/cake-case/finish.py",
+          "animations/cake-case/beats.json",
+          "assets/tm_logo.png",
+          "animations/cake-case/mix.py",
+          "animations/cake-case/overlay.cpp",
+          "animations/cake-case/voice.py",
+          "animations/cake-case/details.png"
+        ],
+        "required_bins": [
+          "ffmpeg",
+          "ffprobe",
+          "clang++"
+        ],
+        "required_modules": [
+          "numpy",
+          "PIL",
+          "cv2",
+          "scipy",
+          "kokoro_onnx"
+        ]
+      }
+    },
+    {
+      "id": "R12",
+      "name": "three_d_cutaway",
+      "label": "three_d_cutaway",
+      "adapter": "local_episode",
+      "entrypoint": "animations/midnight-fitting/README.md",
+      "requires_tag": "midnight-fitting",
+      "reference_profile": {
+        "medium": "toy_3d",
+        "aspect": "9:16",
+        "formats": [
+          "dialogue_comedy",
+          "tutorial_walkthrough"
+        ],
+        "voice": "elevenlabs"
+      },
+      "quality_ceiling": 9,
+      "character_consistency": 10,
+      "latency": "medium",
+      "browser_session_required": false,
+      "check": {
+        "type": "files_and_bins",
+        "required_files": [
+          "animations/midnight-fitting/studio.js",
+          "animations/midnight-fitting/film.js",
+          "animations/midnight-fitting/branding.js",
+          "animations/midnight-fitting/brand/web-wizard.png",
+          "animations/midnight-fitting/story.txt",
+          "animations/midnight-fitting/render.mjs",
+          "animations/midnight-fitting/mix.py",
+          "animations/midnight-fitting/record.py",
+          "animations/midnight-fitting/bold.woff2",
+          "animations/midnight-fitting/sans.woff2",
+          "animations/midnight-fitting/node_modules/three/package.json",
+          "animations/midnight-fitting/node_modules/playwright-core/package.json",
+          "animations/midnight-fitting/node_modules/esbuild/package.json"
+        ],
+        "required_bins": [
+          "node",
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_modules": [
+          "scipy",
+          "numpy",
+          "requests"
+        ]
+      }
+    },
+    {
+      "id": "R17",
+      "name": "widescreen_agency",
+      "label": "widescreen_agency",
+      "adapter": "local_episode",
+      "entrypoint": "animations/midnight-fitting/README.md",
+      "requires_tag": "midnight-fitting",
+      "reference_profile": {
+        "medium": "photo_motion",
+        "aspect": "16:9",
+        "formats": [
+          "product_showcase"
+        ],
+        "voice": "elevenlabs"
+      },
+      "quality_ceiling": 9,
+      "character_consistency": 10,
+      "latency": "medium",
+      "browser_session_required": false,
+      "check": {
+        "type": "files_and_bins",
+        "required_files": [
+          "animations/midnight-fitting/cafe.png",
+          "animations/midnight-fitting/film.js",
+          "animations/midnight-fitting/branding.js",
+          "animations/midnight-fitting/brand/web-wizard.png",
+          "animations/midnight-fitting/story.txt",
+          "animations/midnight-fitting/render.mjs",
+          "animations/midnight-fitting/mix.py",
+          "animations/midnight-fitting/record.py",
+          "animations/midnight-fitting/bold.woff2",
+          "animations/midnight-fitting/sans.woff2",
+          "animations/midnight-fitting/node_modules/three/package.json",
+          "animations/midnight-fitting/node_modules/playwright-core/package.json",
+          "animations/midnight-fitting/node_modules/esbuild/package.json"
+        ],
+        "required_bins": [
+          "node",
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "required_modules": [
+          "scipy",
+          "numpy",
+          "requests"
+        ]
       }
     }
   ]

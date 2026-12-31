@@ -83,7 +83,8 @@ class VoicesTests(unittest.TestCase):
             with self.assertRaises(voices.QuotaError):
                 voices.check_eleven_quota(needed_chars=200)
 
-    def test_elevenlabs_web_prints_deprecation_warning(self):
+    @mock.patch("eleven_web.saved_accounts", return_value=[1, 2])
+    def test_elevenlabs_web_prints_deprecation_warning(self, saved):
         audio_bytes = b"ID3" + b"\x00" * 1200
         buf = io.StringIO()
         with mock.patch("voices.requests.post", return_value=FakeResp(200, content=audio_bytes)), redirect_stdout(buf):

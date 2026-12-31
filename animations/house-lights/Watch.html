@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>House Lights • Web Wizard</title>
+<style>
+@font-face{font-family:B;src:url(bold.woff2)}
+@font-face{font-family:D;src:url(sans.woff2)}
+*{box-sizing:border-box}body{margin:0;background:#080e19;color:#faf5ed;font:16px D,Arial,sans-serif}
+main{width:min(94%,1040px);margin:auto;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:6vw;min-height:100svh;padding:3vh 0}
+h1{font:clamp(62px,8vw,110px)/.92 B,Impact,sans-serif;margin:.27em 0 .23em;letter-spacing:-.015em}
+h1 span{color:#71ffda}
+p{color:#bbc7d8;font-size:clamp(14px,1.5vw,17px);line-height:1.45;max-width:450px}
+small{font-size:12px;letter-spacing:.15em;color:#71ffda}nav{margin:32px 0 26px}
+button{display:grid;grid-template-columns:54px 1fr auto;align-items:center;gap:16px;width:100%;border:0;border-bottom:1px solid #2a394c;background:transparent;text-align:left;padding:10px 10px 10px 0;color:#e1e7eb;cursor:pointer;font:inherit}
+button:hover,button[aria-pressed=true]{color:#71ffda;background:#122333}
+img{width:54px;height:72px;object-fit:cover}strong{display:block;font:28px/1.15 B,sans-serif;letter-spacing:.01em;text-transform:uppercase}
+button span{font-size:13px;color:#acbac7}em{font-style:normal;font-size:13px}a{color:#ffa653;text-decoration:none;font-size:14px}
+video{display:block;aspect-ratio:9/16;width:100%;max-height:93svh;background:#040915;object-fit:contain;margin:auto}
+@media(max-width:740px){main{display:flex;flex-direction:column;gap:18px;padding:12px 0 30px}section{width:100%}video{order:-1;width:auto;max-width:100%;max-height:66svh}h1{font-size:59px}nav{margin:12px 0}p{font-size:14px}}
+</style>
+<main>
+<section><small><img alt="Web Wizard" src="logo.png" style="width:175px;height:48px;object-fit:cover;vertical-align:middle"> &nbsp; / &nbsp; CUSTOM SOFTWARE</small>
+<h1>HOUSE <span>LIGHTS</span></h1>
+<p>Tara runs a concert lighting company. From a double booking to a last-minute entrance, every show tests a different rule in her software.</p>
+<nav>
+<button aria-pressed="true" data-src="House-Lights.mp4"><img src="Cover-3.jpg" alt=""><div><strong>Full story</strong><span>Continuous cut</span></div><em>1:50</em></button>
+<button aria-pressed="false" data-src="Part-1.mp4"><img src="Cover-1.jpg" alt=""><div><strong>01 &nbsp; Double booked</strong><span>Booking conflicts</span></div><em>0:38</em></button>
+<button aria-pressed="false" data-src="Part-2.mp4"><img src="Cover-2.jpg" alt=""><div><strong>02 &nbsp; The missing light</strong><span>Equipment returns</span></div><em>0:39</em></button>
+<button aria-pressed="false" data-src="Part-3.mp4"><img src="Cover-3.jpg" alt=""><div><strong>03 &nbsp; Gate three</strong><span>Live equipment transfers</span></div><em>0:40</em></button>
+</nav>
+<a href="Posts.txt">Instagram captions</a> &nbsp; / &nbsp; <a id="download" href="House-Lights.mp4" download>Save selected MP4</a>
+</section>
+<video controls playsinline preload="metadata" poster="Cover-3.jpg" src="House-Lights.mp4"></video>
+</main>
+<script>
+const player=document.querySelector("video"),buttons=[...document.querySelectorAll("button")];
+buttons.forEach(b=>b.onclick=()=>{
+buttons.forEach(a=>a.setAttribute('aria-pressed',String(b===a)));
+player.poster=b.querySelector('img').src;
+player.src=b.dataset.src;
+document.getElementById('download').href=b.dataset.src;
+player.play().catch(()=>{});
+if(window.innerWidth<=740)player.scrollIntoView({behavior:'smooth'});
+})
+</script></html>

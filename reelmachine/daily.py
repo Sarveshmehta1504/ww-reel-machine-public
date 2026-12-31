@@ -5,6 +5,7 @@ from .config import load_client, load_settings
 from . import planner, research, tts, renderers, quality, approve, generate, timing
 from .scriptcheck import validate_script
 from .state import Run
+from .story_history import require_fresh
 
 ORDER = ["preflight", "plan", "script", "voice", "render_gate", "approval"]
 
@@ -62,6 +63,7 @@ def run_one(slug, slot=0, tts_backend=None, script_path=None, topic=None, feedba
         errs, warn = validate_script(s, allowed, {**settings, "max_words": cfg["max_words"]}, last_first)
         errs += renderers.validate_schema(cfg["renderer"], s)
         if errs: raise RuntimeError("script rejected: " + "; ".join(errs))
+        require_fresh(slug, s, run.dir)
         if not planner.differs_from_last(s, prior): warn.append("same visual sequence as the previous reel")
         write_json(run.dir / "script.json", s)
         return {"notes": notes, "warnings": warn}

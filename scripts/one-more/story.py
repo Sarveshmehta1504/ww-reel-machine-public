@@ -1,0 +1,15 @@
+"""Start frame, review frame, reference second, shot title, direction, remaining difference."""
+beats=[
+(1,11,93,'Three hundred','The curved lens catches the courtyard lights. A shutter sound opens the film before we see who is behind the camera.','The reference has more complex internal reflections and refracted light.'),
+(27,44,25,'The missing face','The viewfinder settles on Mira. The empty space on the left is a clue to the photograph that will close the story.','The reference fills more of its wide frame with spectators, light and haze.'),
+(53,69,20,'Behind the lens','Move around the tripod until the camera hides most of Prakash’s face. His knuckles are now up against the body of the camera.','The hands and silver hair remain more stylized than the reference.'),
+(89,112,6,'The courtyard','Crane over the photographer toward the family. Warm garlands cross the cold blue paving and draw the eye toward the bride.','The reference establishes a much larger world beyond the immediate scene.'),
+(126,141,43,'My wedding','Mira pauses, looks away from the lens and finds her father. Catchlights and gold trim separate her from the lamps.','The simulated skin, hairline and eyelids are simpler in the close-up.'),
+(166,187,87,'Papa?','The hands release and his head comes up. The camera slides to reveal both eyes as the narration becomes a direct address.','There is less secondary movement in the face and clothing.'),
+(195,214,38,'Your turn','Her palm opens toward the free spot. A changing wrist angle and sliding jewelry highlights make the invitation visible on mute.','The reference isolates its raised hand against a more defocused background.'),
+(229,253,108,'The answer','He glances down, blinks, then allows a small smile. The strings rise as the voice falls silent.','The reaction is restrained. The cheek compression and beard need more natural deformation to match the reference.'),
+(262,268,29,'Self timer','An amber light and a quick countdown cue the move to the other side of the camera. The macro framing echoes the first shot.','The reference insert has deeper optical distortion and a larger contrast range.'),
+(278,294,59,'The cheer','The guests look inward. Applause, arms and petals move at different times while he crosses offscreen.','The gestures have different rhythms. The guests have fewer distinct facial features than the reference spectators.'),
+(303,322,34,'Come closer','Prakash steps into the spot left empty in the viewfinder. The two silhouettes turn toward one another before settling.','The reference uses a vehicle on each side of the frame. The tighter crop here makes the stiffness of his walk easier to notice.'),
+(336,344,97,'Just one more','Hold the two faces together. Mira and Prakash look at each other before the last word and then return to the lens.','The portrait composition trades the width of the reference for proximity.'),
+(366,377,123,'The print','The final shutter exposes a cream border around the portrait. The father has finally made it into a wedding photograph.','The reference closes on a distant landscape. This ending uses a framed two-shot instead.')]

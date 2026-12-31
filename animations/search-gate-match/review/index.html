@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shot review • Web Wizard</title>
+<style>
+*{box-sizing:border-box}body{background:#101513;color:#faf7ec;margin:0;font:15px/1.4 system-ui}main{width:min(1120px,94vw);margin:auto;padding:18px 0 35px}header,.bar,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{padding:0 0 16px;border-bottom:1px solid #33423b}h1{font-size:20px;letter-spacing:-.4px;margin:0}header b,small,a{color:#c3e8ac}small{font-weight:650;text-transform:uppercase;letter-spacing:1.3px;font-size:11px}a{text-decoration-thickness:1px;text-underline-offset:4px}nav{justify-content:flex-start;gap:7px;padding:16px 0}button{background:#1a241f;border:1px solid #415349;border-radius:8px;color:#e3ebdd;font:inherit;padding:9px 16px;cursor:pointer}button:hover{border-color:#cadba1}button[aria-pressed=true]{background:#d2f899;color:#102419;font-weight:630}section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:auto;width:min(100%,67vh)}section.wide{width:100%}figure{margin:0;min-width:0}video,canvas{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:#080908;border-radius:5px}.wide video,.wide canvas{aspect-ratio:16/9}figcaption{margin-bottom:7px;display:flex;justify-content:space-between;gap:5px;font-variant-numeric:tabular-nums}time{font:13px ui-monospace,monospace}h2{font-size:19px;font-weight:600;margin:0}.bar{margin:19px 0 12px}#samples{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px}#samples button{font-size:13px;padding:9px 2px;font-variant-numeric:tabular-nums}p{color:#b8c4bd;margin:13px 0;max-width:85ch}footer{margin-top:20px;border-top:1px solid #314439;padding-top:14px}#play{border-color:#bbdf9c}#active{color:#d2f899}@media(max-width:700px){body{font-size:13px}#samples{grid-template-columns:repeat(5,1fr)}section{gap:5px}figcaption{flex-direction:column}button{font-size:12px;padding:7px}h2{font-size:15px}header{padding-bottom:10px}small{letter-spacing:.4px}}
+</style>
+<main><header><h1>Web Wizard <b> / </b> Shot review</h1><a id="source" target="_blank" rel="noopener">Open reference on Instagram ↗</a></header>
+<nav></nav>
+<section><figure><figcaption><small>Reference sample</small><time id="ref"></time></figcaption><canvas></canvas></figure><figure><figcaption><small>Web Wizard edit</small><time id="cur"></time></figcaption><video playsinline preload="auto"></video></figure></section>
+<div class="bar"><h2><span id="active"></span> &nbsp; <span id="beat"></span></h2><div><button id="prev" aria-label="Previous sample">←</button> <button id="play">Play edit</button> <button id="next" aria-label="Next sample">→</button></div></div>
+<div id="samples"></div><p id="note"></p>
+<footer><span>Left shows the nearest of ten saved Instagram player frames. Right plays the full edit.</span><a id="master">Open MP4 ↗</a></footer>
+</main><script>
+const $=s=>document.querySelector(s),v=$('video'),c=$('canvas'),ctx=c.getContext('2d'),im=new Image()
+let data=[
+ ['Google ko chitthi','DhkAMzjj4MC',74.388041,'Complaint at the counter|Letter and pen|Raised hand|Rival showroom|Laptop close-up|Father and son|Search reaction|Split-screen clue|Audience question|Gate silhouette','The shop, furniture maker and son are original 3D models. The father writes to Google about a rival selling his sofa. The final gate shot cuts to the official wordmark.'],
+ ['Website ka chowkidar','Dhkk58QoUu5',122.733333,'Counter reveal|Yellow hoodie|Guard silhouette|Search Console|Rule typed on black|Guard and crawler|Crawling example|Back to the letter|File check|Robot and clipboard','The demonstration uses an illustrated search interface. The sign, robot and guard were modelled for this story. Only the last card carries the Web Wizard logo.'],
+ ['Ek last change','Dhj7XX0u6_0',40.873375,'Client call|Hair grab|Laptop insert|Wall of notes|Phone reaction|Desk in the clouds|Night shift|Agency team|Last request|Logo on black','The actor and locations differ. Five Google Flow takes follow the call from the sofa to the cloud desk and agency. The final card uses the supplied Web Wizard artwork.']]
+let ep=0,k=0,frac=[.004,.04,.12,.24,.38,.53,.67,.78,.89,.966],times=[]
+const clock=t=>Math.floor(t/60)+':'+(t%60).toFixed(2).padStart(5,'0')
+function draw(j){
+ k=j;let wide=ep===2,w=wide?250:125,h=wide?140:222
+ c.width=w;c.height=h
+ if(im.naturalWidth)ctx.drawImage(im,wide?j%5*w:j*w,wide?460+Math.floor(j/5)*140:ep*230,w,h,0,0,w,h)
+ $('#active').textContent=String(j+1).padStart(2,'0')+' / 10';$('#beat').textContent=data[ep][3].split('|')[j];$('#ref').textContent=clock(times[j])
+ document.querySelectorAll('#samples button').forEach((b,n)=>b.setAttribute('aria-pressed',n===j))
+}
+function jump(j){j=(j+10)%10;v.pause();draw(j);v.currentTime=times[j];$('#cur').textContent=clock(times[j])}
+function select(n){
+ ep=n;let [name,code,sec,list,note]=data[n];times=frac.map(t=>t*sec)
+ $('section').classList.toggle('wide',n===2);$('#source').href='https://www.instagram.com/p/'+code+'/';$('#note').textContent=note
+ v.pause();v.src=$('#master').href='../out/'+(ep+1)+'.mp4';v.onloadedmetadata=()=>jump(0)
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i===n))
+ $('#samples').replaceChildren()
+ times.forEach((t,i)=>{let b=document.createElement('button');b.textContent=clock(t);b.title=list.split('|')[i];b.onclick=()=>jump(i);$('#samples').append(b)})
+ draw(0)
+}
+v.ontimeupdate=()=>{let t=v.currentTime;$('#cur').textContent=clock(t);let closest=times.reduce((a,b,i)=>Math.abs(t-b)<Math.abs(t-times[a])?i:a,0);if(closest!==k)draw(closest)}
+$('#prev').onclick=()=>jump(k-1);$('#next').onclick=()=>jump(k+1);$('#play').onclick=()=>v.paused?v.play():v.pause()
+v.onplay=()=>{v.controls=true;$('#play').textContent='Pause'};v.onpause=()=>{v.controls=false;$('#play').textContent='Play edit'};v.onclick=()=>{if(!v.controls)v.play()}
+data.forEach(([name],i)=>{let b=document.createElement('button');b.textContent='0'+(i+1)+'   '+name;b.onclick=()=>select(i);$('nav').append(b)})
+im.onload=()=>draw(k);im.src='study.jpg';select(0)
+</script></html>

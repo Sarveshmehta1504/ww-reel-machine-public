@@ -1,0 +1,8 @@
+import json
+cues=[
+(.17,2.57,'4,000 customers gayab!'),(2.67,4.63,'Sharma ji thaane pahunche.'),(4.86,5.8,'Inspector sahab!'),(5.9,7.14,'12 bajne wale hain!'),(7.48,8.96,'Mera 50 hazaar ka order'),(8.96,9.92,'chori ho gaya!'),(10.17,11.04,'Aakhri baar'),(11.04,12,'kahaan dekha tha?'),(12.21,13.45,'Phone pe dikhata hoon.'),(13.74,14.96,'Load ho raha hai…'),
+(19.82,21.12,'Sir, aapke thaane ka'),(21.12,22.67,'Wi-Fi weak hai kya?'),(22.95,23.98,'Password dena!'),(24.18,25.37,'Har customer ko'),(25.37,26.23,'thaane ka Wi-Fi'),(26.23,27.23,'main doonga?'),(27.58,28.27,'Papa!'),(28.37,29.9,'25 MB ki video'),(29.9,31.66,'aur bina chatbot ki website?'),(31.99,33.02,'Mobile pe khulne mein'),(33.02,34.3,'12 second lag rahe hain!'),(34.55,35.66,'Arre, maine toh'),(35.66,36.5,'20 hazaar diye the'),(36.5,37.6,'video lagwaane ke!'),
+(37.91,39.23,'2027 mein'),(39.25,40.72,'chaar alag vendor nahi,'),(40.76,41.76,'Web Wizard ka'),(41.76,43.32,'ek smart system lagaiye.'),(43.53,44.64,'Fast website,'),(44.65,45.6,'AI chatbot'),(45.63,46.92,'aur live tracking.'),(46.97,48.1,'Sab ek jagah!'),(48.6,49.75,'Baat toh sahi hai. Chalo!'),(49.94,50.68,'Teen…'),(50.78,51.33,'Do…'),(51.53,52.02,'Ek!'),(52.45,53.48,'Arre waah!'),(53.57,54.91,'Order confirmed!'),(55.18,56.44,'Case band!'),(56.91,58,'Iss naye saal,'),(58.05,59.33,'sirf mehnat nahi,'),(59.62,61.28,'system se grow karo!'),(61.49,63.21,'Web Wizard ki taraf se,'),(63.26,65.67,'Happy New Year 2027!')]
+def stamp(t):return '00:%02d:%02d,%03d'%(t//60,t%60,round(t*1000)%1000)
+open('First-Order.srt','w').write(''.join(f'{j+1}\n{stamp(a)} --> {stamp(b)}\n{c}\n\n' for j,(a,b,c) in enumerate(cues)))
+json.dump(cues,open('caps.json','w'))

@@ -1,0 +1,25 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Web Wizard - Happy New Year 2027</title>
+<style>
+  body { margin: 0; background: #03071b; color: #eef4ff; font-family: -apple-system, BlinkMacSystemFont, sans-serif; display: grid; place-items: center; min-height: 100vh; padding: 24px; box-sizing: border-box; }
+  main { display: flex; flex-direction: column; align-items: center; gap: 16px; max-width: 460px; width: 100%; }
+  video { width: min(380px, 90vw); aspect-ratio: 9/16; border-radius: 16px; background: #000; box-shadow: 0 24px 60px rgba(0,0,0,0.65); }
+  .shots { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  button { background: #14224f; color: #d8e7ff; border: 1px solid #2b4494; border-radius: 999px; padding: 8px 14px; font-size: 13px; cursor: pointer; }
+  button:hover { background: #1d3170; }
+</style>
+<main>
+  <video id="v" src="wizard-midnight-2027.mp4" poster="cover.jpg" controls playsinline></video>
+  <div class="shots">
+    <button onclick="jump(0.5)">11:58 PM Doubt</button>
+    <button onclick="jump(4.7)">Ananya's Call</button>
+    <button onclick="jump(10.4)">3-2-1 Countdown</button>
+    <button onclick="jump(14.0)">Go Live 2027</button>
+    <button onclick="jump(23.0)">Web Wizard Card</button>
+  </div>
+</main>
+<script>
+  const v = document.getElementById('v');
+  function jump(t) { v.currentTime = t; v.play(); }
+</script>

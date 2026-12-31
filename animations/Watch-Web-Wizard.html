@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Web Wizard • New Year 2027 &amp; House Lights</title>
+<style>
+@font-face{font-family:DM;src:url(midnight-2027/sans.woff2)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 66% 57%,#272342,transparent 74%),#090916;color:#fff6e3;font:16px DM,Arial,sans-serif}
+main{width:min(93%,1070px);margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6vw;min-height:100svh;padding:22px 0}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header img{width:204px;height:58px;object-fit:cover}span{color:#c4c0d5;font-size:14px}
+h1{font:italic clamp(38px,5.2vw,66px)/1.04 Baskerville,Georgia,serif;margin:.7em 0 .35em}
+a{color:#ffe1a2;font-size:14px;text-underline-offset:5px;display:inline-block;margin:0 13px 9px 0}
+nav{margin-top:20px}
+button{background:transparent;display:grid;grid-template-columns:54px 1fr max-content;align-items:center;gap:17px;width:100%;cursor:pointer;text-align:left;color:#eee6eb;font:inherit;border:none;border-top:1px solid #ffffff20;padding:11px}
+button img{width:54px;height:67px;object-fit:cover}
+button[aria-pressed=true],button:hover{color:#ffda99;background:#ffe8bb0e}
+button[aria-pressed=true]{box-shadow:inset 3px 0 #ffda99}
+strong{display:block;font-size:18px;margin-bottom:4px}b{font-size:14px}
+video{display:block;height:92svh;max-width:100%;aspect-ratio:9/16;object-fit:contain;margin:auto;background:#050515}
+@media(max-width:730px){main{display:flex;flex-direction:column;gap:8px;padding:14px 0}section{width:100%}video{height:63svh;order:-1}header img{width:147px;height:40px}h1{margin:.2em 0 .36em}button{gap:11px}strong{font-size:16px}button span{font-size:12px}nav{margin-top:7px}}
+</style>
+<main><section>
+<header><img alt="Web Wizard" src="midnight-2027/logo.png"><span>4 reels &amp; 1 film</span></header>
+<h1>A Letter at Midnight</h1>
+<a download id="save" href="midnight-2027/Happy-New-Year-2027.mp4">Save video</a>
+<a id="art" href="midnight-2027/Cover-2027.jpg">Cover</a>
+<a id="copy" href="midnight-2027/Caption.txt">Instagram caption</a>
+<nav></nav>
+</section>
+<video controls playsinline preload="metadata" poster="midnight-2027/Cover-2027.jpg" src="midnight-2027/Happy-New-Year-2027.mp4"></video></main>
+<script>
+const titles=[['A Letter at Midnight','New Year greeting','0:32','Happy-New-Year-2027','2027'],['Double Booked','House Lights • Part 1','0:38','Part-1',1],['The Missing Light','House Lights • Part 2','0:39','Part-2',2],['Gate Three','House Lights • Part 3','0:40','Part-3',3],['House Lights','Full film','1:50','House-Lights',3]]
+const el=q=>document.querySelector(q),v=el('video')
+titles.forEach(([title,sub,dur,file,cover],i)=>{
+let base=i?'house-lights/':'midnight-2027/',poster=base+'Cover-'+cover+'.jpg',btn=document.createElement('button')
+btn.innerHTML='<img alt="" src="'+poster+'"><div><strong>'+title+'</strong><span>'+sub+'</span></div><b>'+dur+'</b>'
+btn.setAttribute('aria-pressed',i===0)
+btn.onclick=()=>{
+document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===btn))
+el('h1').textContent=title;el('#art').href=poster
+el('#copy').href=base+(i?'Posts.txt':'Caption.txt')
+v.poster=poster;v.src=el('#save').href=base+file+'.mp4'
+v.play().catch(()=>{})
+if(innerWidth<=730)v.scrollIntoView({behavior:'smooth'})
+}
+el('nav').append(btn)
+})
+</script></html>

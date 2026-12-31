@@ -26,7 +26,7 @@ Multi-account Instagram Reels, YouTube Long-Form/Shorts, and 3D/Cartoon video pr
 
 ### In Process / Partial
 - **Series Bible (Task 2 in [STATE.md](STATE.md)):** Next step is proposing three series ("Kaka ni Dukaan", "Brand Dubyo Kem?", "60 Second Website") from `research/report.md` and `research/research.db` for owner selection.
-- **ElevenLabs Web Account 2 (`eleven_web.py`):** Account 1 works; Account 2 (`.eleven_session_2.json`) timed out waiting for manual Chrome sign-in.
+- **ElevenLabs Web** supports three dedicated browser profiles. Check each login with `python3 eleven_web.py check --account N`.
 - **Account Performance Ingest (`research/perf_ingest.py`):** Ready, awaiting Meta Business Suite CSV/JSON export dropped into `research/inbox/`.
 - **Render Polish:** `render_v3.py` lower-middle spacing, transparent end-card logo cleanup, and Whisper word-level caption timing (`timing.from_whisper`).
 
@@ -60,7 +60,7 @@ ww-reel-machine/
 ├── boris.py                     # Boris 3D + Sculta CLI
 ├── town.py                      # In This Town 3D Cartoon CLI
 ├── voices.py                    # Unified TTS router (ElevenLabs API -> eleven_web.py -> Sarvam -> Edge -> macOS say)
-├── eleven_web.py                # Human-like real-Chrome CDP ElevenLabs Web UI TTS (Account 1 -> Account 2 fallback)
+├── eleven_web.py                # Human-like real-Chrome CDP ElevenLabs Web UI TTS (accounts 1, 2, 3)
 ├── voice_engine.py              # Voice synthesis engine wrapper
 ├── machine.py / client_reel.py  # Legacy & client reel orchestrators
 ├── ig_research.py / research.py # Legacy Instagram research helpers
@@ -159,8 +159,10 @@ python3 reel.py listen
 - `python3 research/report.py` - Generate `research/report.md`
 
 ### 3. Voice Engine (`voices.py` & `eleven_web.py`)
-- Fallback chain: ElevenLabs API (`ELEVEN_API_KEY`) -> `eleven_web.py` (Account 1 -> Account 2 via real Chrome CDP) -> Sarvam -> Edge TTS (`hi-IN-MadhurNeural`) -> macOS `say`.
-- `python3 eleven_web.py check`
+- Fallback chain: ElevenLabs API (`ELEVEN_API_KEY`) -> `eleven_web.py` (accounts 1, 2, 3 via real Chrome CDP) -> Sarvam -> Edge TTS (`hi-IN-MadhurNeural`) -> macOS `say`.
+- Use `python3 eleven_web.py login --account 3` to sign in manually in the dedicated browser. Verify the editor with `python3 eleven_web.py check --account 3`.
+- `python3 eleven_web.py speak "Sample" sample.mp3 --account 3` uses only that account. With no flag, the shared web backend prefers slot 3 after its first saved login, then tries slots 1 and 2 if available. Before sign-in it keeps the existing order. Sign-in is manual even when `ELEVEN_EMAIL_3` is configured.
+- To select account 3 for a client, set `tts.web_account` to the number `3` in its client JSON and use `--tts elevenlabs_web`. A pinned slot fails if unavailable and does not silently switch providers.
 
 ### 4. YouTube Long-Form & Shorts (`yt.py`)
 ```bash
@@ -232,7 +234,9 @@ python3 -m unittest discover -s tests
 
 ## Security & Zero-Leak Rules
 
-- Secrets live strictly in `.env`, `insta-p8/.env.local`, `.ig_session.json`, `.eleven_session.json`, `.eleven_session_2.json`, and local SSH keys stored outside the repository (`chmod 600` on `.env`, session files, and private keys).
+- Secrets live strictly in `.env`, `insta-p8/.env.local`, `.ig_session.json`, `.eleven_session.json`, `.eleven_session_2.json`, `.eleven_session_3.json`, and local SSH keys stored outside the repository (`chmod 600` on `.env`, session files, and private keys).
 - Never commit, zip, or log `.env`, session files, Chrome profiles, or SSH keys/IPs.
 - Large `.zip` archives live locally in `zips/` (`zips/*.zip` is gitignored); only extracted, runnable code is committed to GitHub.
 - `POSTING_ENABLED` remains `false` by default; every reel requires owner approval in Telegram.
+
+The public checkout includes source code and pinned dependencies. Client artwork, account data, rendered media, and production audio are omitted. Run `git submodule update --init` after cloning to populate the optional external tools.

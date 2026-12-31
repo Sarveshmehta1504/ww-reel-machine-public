@@ -1,0 +1,22 @@
+# seconds, Hindi, English
+lines=[
+(.12,2.46,'मेरी शादी में मैंने फ़ोटोग्राफ़र से कहा,','At my wedding, I told the photographer,'),
+(2.56,4.68,'बस! अब एक भी फ़ोटो नहीं।','“Stop. No more photos.”'),
+(5.21,7.54,'आठ साल की थी मैं।','I was eight.'),
+(7.78,10.39,'पहली बार रेस जीती थी।','I’d just won my first race.'),
+(10.84,13.53,'पापा, मेरे साथ एक फ़ोटो खिंचवाओ ना।','“Papa, can we take one together?”'),
+(13.91,15.95,'वो हँसे। बोले,','He laughed and said,'),
+(16.08,18.26,'तो खींचेगा कौन, पगली?','“Who’d take it, silly?”'),
+(18.62,20.53,'अगली बार।','“Next time.”'),
+(20.99,22.59,'उस रात, मैंने लाल पेंसिल से,','That night, with a red pencil,'),
+(22.67,25.49,'पापा को ख़ुद ही बना लिया।','I drew Papa in myself.'),
+(26.06,28.42,'तीन सौ शादियाँ खींचीं पापा ने।','Papa photographed 300 weddings.'),
+(28.56,31.12,'और आज, मेरी बारी आई, तो फिर वही।','Now it was my turn. Same old story.'),
+(31.75,33.09,'पापा?','“Papa?”'),
+(33.28,35.16,'आज आप इधर।','“Your turn. Over here.”'),
+(35.57,37.17,'इस बार, जवाब तैयार था।','This time, I had an answer.'),
+(37.26,38.41,'टाइमर!','“The timer!”'),
+(40.06,42.16,'और फिर, पापा ने कहा,','Then Papa said,'),
+(42.59,44.3,'बस... एक और।','“Just… one more.”'),
+(45.04,46.58,'अब उस तस्वीर में,','In this picture,'),
+(46.79,49.59,'लाल पेंसिल की ज़रूरत नहीं पड़ी।','I didn’t need the red pencil.')]

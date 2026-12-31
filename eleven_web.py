@@ -8,11 +8,12 @@ contexts that trigger ElevenLabs bot/unusual-activity blocks.
 
   python3 eleven_web.py login            sign in ONCE by hand in a real Chrome/Brave window
   python3 eleven_web.py check            verify the saved login + show the selected voice
-  python3 eleven_web.py speak "text" out.mp3 [--voice Vikram]
+  python3 eleven_web.py speak "text" out.mp3 [--voice Vikram] [--account 3]
+  Use --account 1, 2 or 3 on login/check/speak to select a dedicated profile.
 
 Credentials (.eleven_session.json, .eleven_chrome_profile/) are logins: never zip, share or commit them.
 """
-import argparse, atexit, hashlib, json, os, pathlib, platform, random, shutil, socket, subprocess, sys, threading, time, urllib.error, urllib.request
+import argparse, atexit, hashlib, json, os, pathlib, platform, random, shutil, socket, subprocess, sys, tempfile, threading, time, urllib.error, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent
 
@@ -40,10 +41,10 @@ TTS_URL = 'https://elevenlabs.io/app/speech-synthesis/text-to-speech'
 SIGNIN_URL = 'https://elevenlabs.io/app/sign-in?redirect=%2Fapp%2Fspeech-synthesis%2Ftext-to-speech'
 EDITOR = 'textarea:visible, [contenteditable="true"]:visible, [role="textbox"]:visible'
 VOICE_BTN = [
-    '[data-testid*="voice" i]',
-    'button[aria-label*="voice" i]',
-    'button:has-text("Select a voice")',
-    'button:has-text("Voice")',
+    'button[data-testid="tts-voice-selector"]:visible',
+    '[role="textbox"] button[aria-haspopup="dialog"]:visible',
+    'button[aria-label="Select voice" i]:visible',
+    'button:has-text("Select a voice"):visible',
 ]
 CHALLENGE_WORDS = (
     'captcha', 'verify you are human', 'verifying you are human',
@@ -115,9 +116,9 @@ def signed_in_state(page):
     """-> (bool, reason). Signed in = on an /app page (not sign-in) AND the text editor is visible."""
     url = page.url
     if url_is_signed_out(url):
-        return False, f'on a sign-in page: {url}'
+        return False, 'on a sign-in page'
     if 'elevenlabs.io/app' not in url:
-        return False, f'not on the ElevenLabs app: {url}'
+        return False, 'not on the ElevenLabs app'
     try:
         page.locator(EDITOR).first.wait_for(state='visible', timeout=15000)
         vis = True
@@ -126,7 +127,7 @@ def signed_in_state(page):
     return (
         (True, 'text editor visible')
         if vis
-        else (False, f'on {url} but the text editor is not visible (page still loading, or a popup/paywall is covering it)')
+        else (False, 'the text editor is not visible (page still loading, or a popup/paywall is covering it)')
     )
 
 
@@ -181,44 +182,71 @@ def _human_type(page, loc, text):
             _human_pause(0.12, 0.30)
 
 
+ACCOUNTS = (1, 2, 3)
+
+
 def _account_paths(account: int = 1):
-    if account == 2:
-        return (
-            ROOT / '.eleven_session_2.json',
-            ROOT / '.eleven_chrome_profile_2',
-            ROOT / '.eleven_profile_hash_2',
-            os.environ.get('ELEVEN_EMAIL_2', '').strip(),
-            os.environ.get('ELEVEN_PASSWORD_2', ''),
-        )
+    if type(account) is not int or account not in ACCOUNTS:
+        raise ValueError("ElevenLabs Web account must be 1, 2 or 3")
+    suffix = '' if account == 1 else f'_{account}'
     return (
-        SESSION_FILE,
-        PROFILE_DIR,
-        ROOT / '.eleven_profile_hash',
-        os.environ.get('ELEVEN_EMAIL', '').strip(),
-        os.environ.get('ELEVEN_PASSWORD', ''),
+        ROOT / f'.eleven_session{suffix}.json',
+        ROOT / f'.eleven_chrome_profile{suffix}',
+        ROOT / f'.eleven_profile_hash{suffix}',
+        os.environ.get('ELEVEN_EMAIL' + suffix, '').strip(),
+        os.environ.get('ELEVEN_PASSWORD' + suffix, ''),
     )
 
 
+def saved_accounts():
+    """List saved session files locally. Use check to verify live access."""
+    return [n for n in ACCOUNTS if _account_paths(n)[0].is_file()]
+
+
 def account_slots():
-    slots = [1]
-    if os.environ.get('ELEVEN_EMAIL_2', '').strip():
-        slots.append(2)
+    """List configured accounts in numerical order for diagnostics."""
+    saved = saved_accounts()
+    return [n for n in ACCOUNTS if n == 1 or n in saved or _account_paths(n)[3]]
+
+
+def synthesis_order():
+    """Prefer slot 3 only after manual sign-in. Keep the other profiles as fallback."""
+    slots = account_slots()
+    if 3 in saved_accounts():
+        return [3] + [n for n in slots if n != 3]
     return slots
 
 
 def _sync_profile_account(account: int = 1):
-    """If ELEVEN_EMAIL(_2) in .env changed, clear stale cached cookies/profile so we use the right account."""
+    """Never reuse or delete a profile when the configured account changes."""
     sess_file, prof_dir, hp, email, _ = _account_paths(account)
     if not email:
         return
     h = hashlib.sha256(email.lower().encode('utf-8')).hexdigest()[:16]
     old = hp.read_text().strip() if hp.exists() else ''
     if old != h:
-        if sess_file.exists():
-            sess_file.unlink()
-        if prof_dir.exists():
-            shutil.rmtree(prof_dir, ignore_errors=True)
-        hp.write_text(h)
+        if sess_file.exists() or prof_dir.exists():
+            raise RuntimeError(f'Account {account} has a different or unknown profile. '
+                               'Keep its original email setting or use a separate account slot.')
+        with tempfile.NamedTemporaryFile(dir=hp.parent, mode='w', delete=False) as f:
+            tmp = pathlib.Path(f.name)
+            f.write(h)
+        try:
+            tmp.replace(hp)
+        finally:
+            tmp.unlink(missing_ok=True)
+
+
+def _save_session(ctx, target):
+    """Replace the session only after a successful private write."""
+    with tempfile.NamedTemporaryFile(dir=target.parent, prefix=target.name + '.', delete=False) as f:
+        tmp = pathlib.Path(f.name)
+    try:
+        ctx.storage_state(path=str(tmp))
+        os.chmod(tmp, 0o600)
+        tmp.replace(target)
+    finally:
+        tmp.unlink(missing_ok=True)
 
 
 def _launch_real_chrome(start_url, profile_dir=None):
@@ -226,7 +254,7 @@ def _launch_real_chrome(start_url, profile_dir=None):
     if not exe:
         raise RuntimeError('No Chrome/Brave/Edge found. Install Google Chrome, or set ELEVEN_CHROME_PATH.')
     prof = profile_dir or PROFILE_DIR
-    prof.mkdir(exist_ok=True)
+    prof.mkdir(mode=0o700, exist_ok=True)
     port = free_port()
     proc = subprocess.Popen(
         [
@@ -291,21 +319,26 @@ def eleven_login(timeout=900, account: int = 1):
                     pg.wait_for_timeout(3500)
                     ok, why = signed_in_state(pg)
                     if ok:
-                        sess_file.write_text('{}')
-                        ctx.storage_state(path=str(sess_file))
-                        os.chmod(sess_file, 0o600)
+                        _save_session(ctx, sess_file)
                         pg.close()
                         browser.close()
                         print(f'\n[Account {account}] SIGNED IN. Session saved: {sess_file.name} + profile {prof_dir.name}/')
                         return True
                     print(f'  not signed in yet: {why}')
-                    snap = debug_snapshot(pg, 'login_check')
                     pg.close()
                     if pressed.is_set():
-                        print('  (you pressed ENTER, so I checked: the reason is above' + (f'; screenshot: {snap}' if snap else '') + '). Finish signing in, then press ENTER again.')
+                        print('  Finish signing in, then press ENTER again.')
                         pressed.clear()
                         threading.Thread(target=_wait, daemon=True).start()
-                time.sleep(2)
+                # Playwright only dispatches navigation events during API calls.
+                # Sleeping here leaves the cached sign-in URL stale after login.
+                if not browser.is_connected() or not ctx.pages:
+                    raise RuntimeError('Login window closed before the editor was verified.')
+                try:
+                    ctx.pages[0].wait_for_timeout(2000)
+                except Exception:
+                    if not browser.is_connected() or not ctx.pages:
+                        raise
         raise RuntimeError('Timed out waiting for ElevenLabs login. Re-run login and press ENTER once the Text to Speech editor is visible.')
     finally:
         try:
@@ -326,7 +359,7 @@ class ElevenSession:
         from playwright.sync_api import sync_playwright
         self.account = account
         self.sess_file, self.prof_dir, _, _, _ = _account_paths(account)
-        if not self.prof_dir.exists() and not self.sess_file.exists():
+        if not self.sess_file.is_file():
             raise RuntimeError(f'Account {account} not logged in yet. Run:  python3 eleven_web.py login --account {account}')
         _sync_profile_account(account)
         if headless:
@@ -346,6 +379,7 @@ class ElevenSession:
         self.page.on('response', self._on_resp)
         self.voice_label = None
         self.ready_voice = None
+        self.editor_verified = False
 
     def _on_resp(self, resp):
         try:
@@ -390,11 +424,11 @@ class ElevenSession:
             pg.wait_for_timeout(random.randint(3200, 4800))
         self._check_blocked_or_popups()
         ok, why = signed_in_state(pg)
+        self.editor_verified = ok
         if not ok:
-            snap = debug_snapshot(pg, 'not_signed_in')
             raise RuntimeError(
-                f'ElevenLabs is NOT signed in for this profile ({why}). Run: python3 eleven_web.py login'
-                + (f'  [screenshot: {snap}]' if snap else '')
+                f'ElevenLabs is NOT signed in for this profile ({why}). '
+                f'Run: python3 eleven_web.py login --account {self.account}'
             )
 
     def current_voice_label(self):
@@ -487,9 +521,14 @@ class ElevenSession:
         _human_pause(0.2, 0.45)
         pg.keyboard.press('Backspace')
         _human_pause(0.4, 0.9)
-        _human_type(pg, box, text)
+        if len(text) >= 300:
+            pg.keyboard.insert_text(text)
+        else:
+            _human_type(pg, box, text)
         _human_pause(1.1, 2.2)
         gen_btn = pg.locator('button:has-text("Generate speech"), button:has-text("Generate")').first
+        # Discard callbacks triggered by selecting a voice or playing the previous take.
+        self.audio.clear()
         _human_move_and_click(pg, gen_btn)
         deadline = time.time() + 60
         while time.time() < deadline and not self.audio:
@@ -515,8 +554,8 @@ class ElevenSession:
 
     def close(self):
         try:
-            self.ctx.storage_state(path=str(self.sess_file))
-            os.chmod(self.sess_file, 0o600)
+            if self.editor_verified:
+                _save_session(self.ctx, self.sess_file)
         except Exception:
             pass
         try:
@@ -548,7 +587,7 @@ def get_session(headless=None, account: int = 1):
     if _SESSION is None:
         _SESSION = ElevenSession(headless, account=account)
         _SESSION_ACCOUNT = account
-        atexit.register(_SESSION.close)
+        atexit.register(close_session)
     return _SESSION
 
 
@@ -559,23 +598,24 @@ def close_session():
         _SESSION = None
 
 
-def tts_elevenlabs_web(text, out_path, voice_name=None):
-    """Human-like real-browser ElevenLabs Web UI TTS with Account 1 -> Account 2 fallback."""
+def tts_elevenlabs_web(text, out_path, voice_name=None, *, account=None):
+    """Pin a single account when requested, otherwise try configured slots in order."""
     v = voice_name or os.environ.get('ELEVEN_WEB_VOICE', 'Vikram')
     last_err = None
-    for acc in account_slots():
+    for acc in (synthesis_order() if account is None else (account,)):
         try:
             return get_session(account=acc).speak(text, out_path, v)
         except Exception as e:
-            print(f'[eleven_web] Account {acc} failed: {e}')
+            print(f'[eleven_web] Account {acc} failed ({type(e).__name__})')
             close_session()
             last_err = e
     raise last_err or RuntimeError('ElevenLabs web TTS failed for all configured accounts')
 
 
 def check(headed=True, account: int = 1):
-    s = ElevenSession(headless=False, account=account)
+    s = None
     try:
+        s = ElevenSession(headless=False, account=account)
         s.open_editor()
         label, _ = s.current_voice_label()
         print(f'[Account {account}] SIGNED IN. Selected voice label: {label or "(could not read)"}')
@@ -584,7 +624,8 @@ def check(headed=True, account: int = 1):
         print(f'[Account {account}] NOT READY:', e)
         return 1
     finally:
-        s.close()
+        if s is not None:
+            s.close()
 
 
 if __name__ == '__main__':
@@ -593,16 +634,16 @@ if __name__ == '__main__':
     ap.add_argument('text', nargs='?')
     ap.add_argument('out', nargs='?', default='test_eleven.mp3')
     ap.add_argument('--voice')
-    ap.add_argument('--account', type=int, default=1, choices=[1, 2])
+    ap.add_argument('--account', type=int, choices=ACCOUNTS, help='Login/check default to account 1. Speak prefers signed-in slot 3, then falls back unless pinned.')
     ap.add_argument('--headed', action='store_true')
     ap.add_argument('--manual', action='store_true', help='ignored (always manual real-browser login)')
     a = ap.parse_args()
     if a.cmd == 'login':
-        eleven_login(account=a.account)
+        eleven_login(account=a.account or 1)
     elif a.cmd == 'check':
-        sys.exit(check(True, account=a.account))
+        sys.exit(check(True, account=a.account or 1))
     else:
         if not a.text:
             sys.exit('Usage: python3 eleven_web.py speak "text" out.mp3 [--voice Vikram]')
-        tts_elevenlabs_web(a.text, a.out, a.voice or os.environ.get('ELEVEN_WEB_VOICE', 'Vikram'))
+        tts_elevenlabs_web(a.text, a.out, a.voice, account=a.account)
         print('Saved:', a.out)

@@ -116,9 +116,11 @@ def _render_cpp_648() -> Path:
     return cpp_mp4
 
 
-def _build_audio(voice: str = "Ayush M", account: int = 1, force_audio: bool = False) -> tuple[Path, list[dict[str, Any]]]:
+def _build_audio(voice: str = "Ayush M", account: int | None = None, force_audio: bool = False) -> tuple[Path, list[dict[str, Any]]]:
     """Generate per-scene voiceover using ElevenLabs Web (eleven_web.py) ONLY."""
     adir = WORK / "audio"
+    if account is not None:
+        adir /= f"account_{account}"
     adir.mkdir(parents=True, exist_ok=True)
     sr = 48000
     total_samples = int(27.0 * sr)
@@ -135,8 +137,9 @@ def _build_audio(voice: str = "Ayush M", account: int = 1, force_audio: bool = F
                     "python3", str(ROOT / "eleven_web.py"),
                     "speak", sc["vo"], str(mp3_p),
                     "--voice", voice,
-                    "--account", str(account),
                 ]
+                if account is not None:
+                    cmd.extend(["--account", str(account)])
                 r = subprocess.run(cmd, cwd=str(ROOT), check=False)
                 if r.returncode != 0 or not mp3_p.exists():
                     raise RuntimeError(f"eleven_web.py failed for scene {idx} (rc={r.returncode}). Check login via `python3 eleven_web.py check`.")
@@ -283,7 +286,7 @@ def _draw_overlay(t: float, timings: list[dict[str, Any]]) -> Image.Image:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--voice", default="Ayush M")
-    ap.add_argument("--account", type=int, choices=[1, 2], default=1)
+    ap.add_argument("--account", type=int, choices=[1, 2, 3])
     ap.add_argument("--force-audio", action="store_true")
     args = ap.parse_args()
 

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Churchill ARK · Scene comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101313;color:#f5efdf;font:15px/1.4 system-ui}main{width:min(1240px,97vw);margin:2.3vh auto}header,.controls,.stage,.detail{display:flex;justify-content:space-between;align-items:center;gap:16px}
+h1{font:normal clamp(24px,3vw,39px)/1.1 Georgia;letter-spacing:-.035em;margin:0}a{color:#eaba70}header{border-bottom:1px solid #39403e;padding-bottom:13px}.stage{justify-content:center;margin:10px 0 18px;gap:14px}figure{margin:0;width:min(32%,32vh)}video{display:block;width:100%;aspect-ratio:9/16;background:#212525;border-radius:3px}figcaption,small,time{font:12px ui-monospace,monospace;letter-spacing:.04em}figcaption{margin:7px 0;color:#c7cbc7;text-align:center}figure:last-child figcaption,small{color:#ffd084}
+button,select{font:inherit;cursor:pointer;border:1px solid #4c534e;background:#202625;color:#eee9da;border-radius:5px;padding:8px 12px}button:hover{background:#39403e}button.active,#play{background:#edbb6d;color:#15170f;border-color:transparent}#play{min-width:86px}input{flex:1;min-width:90px;accent-color:#f3be72}time{white-space:nowrap}.detail{align-items:flex-start;border-top:1px solid #39403e;padding-top:14px;margin-top:17px}nav{width:55%;display:flex;gap:6px;flex-wrap:wrap}nav button{font-size:13px;padding:6px 10px}article{width:42%;min-height:94px}h2{font:normal 25px Georgia;margin:0}p{margin:.4em 0;color:#cdd1cc}#loading{font-size:13px;color:#ebbc84}
+@media(max-width:740px){.stage{gap:4px}figcaption{font-size:10px}header a{font-size:12px}.detail{flex-direction:column-reverse}article,nav{width:100%}.controls{flex-wrap:wrap;gap:6px}button,select{font-size:12px;padding:7px}#play{min-width:55px}}
+</style>
+<main>
+<header><h1>Churchill ARK <span style="color:#a7afa6">/ Scene comparison</span></h1><a href="https://www.instagram.com/reel/DgkVmguOWkH/" target="_blank" rel="noopener">Instagram reference ↗</a></header>
+<section class="stage">
+<figure><figcaption>01 &nbsp; Reference</figcaption><video playsinline muted preload="auto" src="../../references/dgk-study/ref.mp4"></video></figure>
+<figure><figcaption>02 &nbsp; First render</figcaption><video playsinline muted preload="auto" src="../ark/Churchill-ARK-Reel.mp4"></video></figure>
+<figure><figcaption>03 &nbsp; Revised render</figcaption><video playsinline preload="auto" src="Churchill-ARK-v2.mp4"></video></figure>
+</section>
+<div class="controls"><button id="play">Play</button><button id="back" aria-label="Previous frame">−1</button><button id="next" aria-label="Next frame">+1</button><input type="range" aria-label="Frame" min="0" max="1637" step="1" value="0"><time></time>
+<select id="rate" aria-label="Playback rate"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select>
+<select id="audio" aria-label="Audio source"><option value="2">Revised audio</option><option value="0">Reference audio</option><option value="3">Muted</option></select></div>
+<div id="loading"></div>
+<div class="detail"><nav></nav><article><small id="timing"></small><h2></h2><p></p></article></div></main>
+<script>
+const notes=[
+ [0,'The plunge','The reference holds the driver and tall ramps against a broad horizon. The new camera starts farther back and rises as the tank pitches into rippled water. Our approach is more side-on.'],
+ [5.5,'The column','The reference moves from the observers to a long road. Our transition now lifts the tank shot away to reveal a column six vehicles deep, with moving dust. The narration introduces the convoy first.'],
+ [10.5,'The ditch','A steeper descent and close foreground cut show the depth of the gap. The new trench has rough banks and reflected light. The original reference spends more time at the gun position.'],
+ [14.5,'The workshop','The reference uses a warm village courtyard. The revised version lights the plaster and deck from the side, brings the crew closer, and adds wear and fittings. The crew uses original illustrated designs.'],
+ [21,'Night shift','The longer overhead view now moves from the full span to a lit hatch. Blue fill separates the crew from the pool of amber light, echoing the reference’s dusk shift.'],
+ [24.5,'The approach','The lower chase camera shows the ARK passing the next vehicle. Dust, track movement, and a closing aperture lead into the reaction shot. The approach starts later than in the reference.'],
+ [30,'The onlookers','The first version lined up the observers. The revision staggers their distance, gaze, gestures and reaction timing. They remain illustrated figures in a 3D environment.'],
+ [34,'The release','The hand follows the modeled release lever. A wider angle shows the two hinged ends, cables, dust impacts and slight rebound. Look for the landings at 36.9 and 38.1 seconds.'],
+ [39,'The crossing','The camera moves from a front three-quarter view to the tracks at deck height. The revision shows worn paint and surface details at the moment of contact.'],
+ [42.5,'Inside the ARK','The reference shows a wide cross section. The revision pulls back to show the machinery and moving tracks while keeping the tea splash and face readable.'],
+ [46.5,'The payoff','A higher diagonal angle reveals the crossing. The sepia insert is an original render, followed by a wider moving view. It is a visual reconstruction, not an archival photograph.'],
+ [51.5,'The title','The reference ends with a promotional call to action. Our ending uses an original title, a wider view of the three soldiers and separate gestures.']
+]
+const $=q=>document.querySelector(q),videos=Array.from(document.querySelectorAll('video')),lead=videos[2],range=$('input')
+let active=-1,loop=0
+function update(t){
+ let i=notes.findLastIndex(n=>n[0]<=t)
+ range.value=Math.round(t*30);$('time').textContent=t.toFixed(2)+' / 54.60'
+ if(i===active)return
+ active=i
+ $('h2').textContent=notes[i][1];$('p').textContent=notes[i][2]
+ $('#timing').textContent=notes[i][0].toFixed(1)+' – '+(notes[i+1]?.[0]??54.6).toFixed(1)+' s'
+ Array.from($('nav').children).forEach((el,j)=>el.classList.toggle('active',i===j))
+}
+function pause(){videos.forEach(v=>v.pause());$('#play').textContent='Play';cancelAnimationFrame(loop)}
+function jump(t){pause();t=Math.max(0,Math.min(1637/30,t));videos.forEach(v=>v.currentTime=t);update(t)}
+notes.forEach(([t,n])=>{let el=document.createElement('button');el.textContent=n;el.onclick=()=>jump(t);$('nav').append(el)})
+function tick(){
+ let t=lead.currentTime;update(t)
+ if(lead.ended){pause();return}
+ for(const v of videos.slice(0,2))if(!v.seeking&&Math.abs(v.currentTime-t)>.105)v.currentTime=t
+ loop=requestAnimationFrame(tick)
+}
+$('#play').onclick=async()=>{
+ if(!lead.paused){pause();jump(lead.currentTime);return}
+ if(lead.ended)jump(0)
+ try{await Promise.all(videos.map(v=>v.play()));$('#play').textContent='Pause';tick()}
+ catch(e){pause();$('#loading').textContent='Keep this file in scripts/ark-v2 and open it in Chrome with the local videos available.'}
+}
+range.oninput=()=>jump(+range.value/30)
+$('#next').onclick=()=>jump((+range.value+1)/30)
+$('#back').onclick=()=>jump((+range.value-1)/30)
+$('#rate').onchange=e=>videos.forEach(v=>v.playbackRate=+e.target.value)
+$('#audio').onchange=e=>videos.forEach((v,i)=>v.muted=i!==+e.target.value)
+document.onkeydown=e=>{if(e.target===document.body&&e.code==='Space'){e.preventDefault();$('#play').click()}}
+update(0)
+</script></html>

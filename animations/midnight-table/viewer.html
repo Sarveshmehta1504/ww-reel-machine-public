@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Midnight Table • Web Wizard</title>
+<style>body{background:#100e28;color:#fff8e6;display:flex;justify-content:center;align-items:center;gap:4vw;flex-wrap:wrap;font:18px system-ui;margin:4vh auto}video{height:min(90vh,165vw);border-radius:24px}button{cursor:pointer;color:inherit;font:inherit;background:transparent;padding:12px 0;display:block;border:none}strong{color:#64ffcb;display:inline-block;width:5em;text-align:left}h1{color:#ffce62;letter-spacing:-2px}</style>
+<video controls playsinline poster="WebWizard-Cover.jpg" src="WebWizard-2027.mp4"></video>
+<main>WEB WIZARD &nbsp; / &nbsp; NEW YEAR 2027<h1>Midnight Table</h1><script>
+const v=document.querySelector('video')
+for(let [t,s] of [[0,'Papa, aaj bhi phone?'],[2.25,'A table for twelve'],[4.65,'The countdown dilemma'],[7.2,'WhatsApp reservations'],[11.4,'Booking confirmed'],[13.55,'Together'],[16,'Happy New Year'],[20,'DM AUTO']]){
+let b=document.createElement('button');b.innerHTML='<strong>'+t+'s</strong>'+s;b.onclick=()=>{v.currentTime=t;v.play()};document.querySelector('main').append(b)}
+</script></main></html>

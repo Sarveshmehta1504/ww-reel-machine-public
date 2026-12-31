@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('../one-more/verify.py').read_text().replace("from grade import lines\nfrom story import beats","from lines import lines\nfrom edit import cuts\nfrom finish import names\nbeats=[(t,t+n//2) for t,n,*_ in cuts()]").replace("1920,384","1920,1200").replace("385","1201").replace("-16)","-50)").replace("==16","==50").replace('frames_decoded=384','frames_decoded=1200').replace("15.95","49.95").replace("16.05","50.05").replace("for _,_,t in lines","for _,_,__,t in lines").replace("k=='One-More'","k==names[0]").replace("for k in ['One-More','One-More-Clean','One-More-International']","for k in names").replace("print(file,info","print(file,info")
+Path('verify.py').write_text(p)

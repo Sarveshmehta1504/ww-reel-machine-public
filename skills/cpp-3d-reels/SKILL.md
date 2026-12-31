@@ -11,8 +11,8 @@ python3 cpp3d.py doctor
 Verifies `cpp-3d-styles/`, `clang++`, `ffmpeg`, `ffprobe`, `PIL`, `numpy`, and `eleven_web.py` session files.
 
 ## 2. Voice Policy (ElevenLabs Web ONLY)
-This route uses `eleven_web.py` (`--voice "Ayush M" --account 1` or `--account 2`) **only**. Never fall back to `edge-tts` or `say` on Route `R10`.
-- Verify login: `python3 eleven_web.py check` (or `--account 2`).
+This route uses `eleven_web.py` (`--voice "Ayush M" --account 1`, `--account 2` or `--account 3`) **only**. Never fall back to `edge-tts` or `say` on Route `R10`.
+- Verify login: `python3 eleven_web.py check` (or `--account 2` / `--account 3`).
 - If not signed in, run `python3 eleven_web.py login` once manually in Chrome.
 
 ## 3. Find a Visual Style

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One More • Director’s screening room</title>
+<style>
+:root{color-scheme:dark;--gold:#efc681;--dim:#9bb0b8;--hair:#2e4248;--paper:#fff3dc}
+*{box-sizing:border-box}body{background:#091216;margin:0;font:15px/1.49 -apple-system,BlinkMacSystemFont,sans-serif;color:var(--paper)}
+main{max-width:1680px;margin:auto;padding:1.8vh 3vw 2vh}
+header,.row,.controls,nav,.mini{display:flex;gap:14px;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid var(--hair);padding-bottom:1.55vh}
+h1,h2{font:normal 43px/.99 Baskerville,Georgia,serif;letter-spacing:-.035em;margin:.5vh 0}
+h2{font-size:clamp(24px,2.5vw,42px)}
+small,figcaption,.over,.no{font:bold 11px/1.3 -apple-system,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)}
+small,.no{color:var(--gold)}a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
+button,select{border:1px solid var(--hair);background:#112127;padding:.57em .98em;font:inherit;font-size:14px;color:#fff8ec;border-radius:30px;cursor:pointer;white-space:nowrap}
+button:hover,button:focus-visible,select:focus{border-color:var(--gold)}button:disabled{opacity:.35;cursor:default}
+button[aria-pressed=true],#loop{background:var(--gold);border-color:var(--gold);color:#1e211e;font-weight:650}
+nav{gap:8px;justify-content:flex-start;overflow:auto;padding:1.7vh 0 1.3vh}
+nav button{padding:.51em .68em;border-radius:6px;font-variant-numeric:tabular-nums}
+main section{display:grid;grid-template-columns:1.43fr 1fr .98fr;align-items:center;gap:2vw;max-width:min(100%,146vh);margin:0 auto}
+figure{margin:0;min-width:0}figcaption{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px}
+video{width:100%;display:block;background:#020407;border-radius:6px;aspect-ratio:16/9;object-fit:contain}
+#film{aspect-ratio:9/16;max-height:64vh}p{color:#e3e5df;margin:.85em 0;max-width:49ch}#gap{color:#b2c2ca;font-size:.97em}
+aside{min-width:0}aside hr{border:0;border-top:1px solid var(--hair);margin:2.4vh 0}.row{margin-top:1.9vh;flex-wrap:wrap}
+.no{margin-bottom:13px}.mini{gap:6px;justify-content:start}.mini button{padding:.35em .79em}
+.controls{margin:2.1vh 0 0;padding:1.7vh 0;border-top:1px solid var(--hair)}input{flex:1;min-width:3em;accent-color:var(--gold)}
+#count{font-variant-numeric:tabular-nums;font-size:13px;color:#dbe4e5}
+.help{font-size:13px;color:var(--dim)}
+#refnote{display:none}strong{font-weight:500}
+@media(max-width:920px){main section{grid-template-columns:1.26fr 1fr;gap:22px}aside{grid-column:span 2}aside p{max-width:100%}#film{max-height:47vh}.help{font-size:12px}header{flex-wrap:wrap}.controls{flex-wrap:wrap;gap:5px}h1{font-size:32px}.mini{flex-wrap:wrap}.controls input{order:3;flex-basis:100%}main section{align-items:start}}
+@media(max-width:570px){header .over,figcaption span{display:none}h1{font-size:29px}main{padding:14px 12px}nav{margin:4px 0 10px}nav button{padding:.55em .84em}button,select{font-size:12px}main section{gap:14px}figcaption{font-size:9px}section p{font-size:14px}a{font-size:12px}aside hr{margin:14px 0}header{gap:8px}.controls{justify-content:flex-start}#count{margin-left:auto}.mini button{padding:.35em .65em}}
+</style></head>
+<body><main>
+<header><div><small>EK AUR &nbsp; / &nbsp; V4</small><h1>One More</h1></div><div class="over">50 seconds &nbsp; • &nbsp; Shot review</div><div class="mini"><button id="all">Play full film</button><a href="Shot-sheet.jpg">Shot sheet ↗</a></div></header>
+<nav id="shots" aria-label="Choose shot"></nav>
+<section>
+<figure><figcaption>Gully Gran Prix <span id="sourceTime"></span></figcaption><video id="ref" muted controls playsinline preload="auto"></video><p id="refnote" class="help">The comparison needs the separate reference file in the Reel Machine workspace.</p><p class="help">Matched by staging, expression or light. Loop the pair to compare movement. The reference stays muted.</p><button id="pair">Loop pair</button> &nbsp; <a href="https://www.instagram.com/p/DhfuerFRobq/" target="_blank" rel="noopener">Original on Instagram ↗</a></figure>
+<figure><figcaption>One More <span id="shotTC"></span></figcaption><video id="film" playsinline preload="auto" src="One-More-V4.mp4"></video></figure>
+<aside><div id="number" class="no"></div><h2 id="title"></h2><p id="idea"></p><hr><div class="over">Comparison</div><p id="gap"></p><div class="row"><button id="prev">← Previous</button><button id="next">Next →</button></div></aside>
+</section>
+<div class="controls"><button id="loop">Loop shot</button><button id="back">−1f</button><button id="step">+1f</button><input id="pos" aria-label="Film frame" type="range" min="1" max="1200" value="1"><span id="count"></span><select aria-label="Playback speed" id="speed"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select></div>
+<div class="help">Use ← and → to change shots. Press space to play or pause. Click the film to watch from the selected frame.</div>
+</main>
+<script>
+const $=id=>document.getElementById(id),film=$('film'),ref=$('ref'),beats=/*BEATS*/,source=/*SOURCE*/;
+let selected=0,mode='pause',token=0,requested=0;
+const pad=n=>String(n).padStart(2,'0'), tc=t=>pad(Math.floor(t/60))+':'+pad(Math.floor(t%60));
+function missing(){$('pair').hidden=true;ref.style.display='none';$('refnote').style.display='block'}
+if(source){ref.src=source;ref.onerror=missing}else missing()
+function seek(v,t){if(v.readyState>=1){v.currentTime=t;return}v.addEventListener('loadedmetadata',()=>v.currentTime=t,{once:true})}
+function update(f){$('pos').value=f;$('count').textContent='F '+String(f).padStart(4,'0')+' / 1200'}
+function shot(i,scroll=true){
+ selected=i;let [a,f,t,n,d,g]=beats[i];ref.pause();if(source)seek(ref,t)
+ $('sourceTime').textContent=tc(t);$('title').textContent=n;$('idea').textContent=d;$('gap').textContent=g
+ $('number').textContent='Shot '+pad(i+1)+'   /   29';$('shotTC').textContent=((a-1)/24).toFixed(2)+' – '+(end()/24).toFixed(2)+' s'
+ $('prev').disabled=i===0;$('next').disabled=i===28
+ ;[...$('shots').children].forEach((v,j)=>v.setAttribute('aria-pressed',String(i===j)))
+ if(scroll)$('shots').children[i].scrollIntoView({block:'nearest',inline:'center'})
+}
+function end(){return selected===28?1200:beats[selected+1][0]-1}
+function startVideo(v){const id=token;v.play().catch(e=>{if(token===id&&e.name!=="AbortError")pause()})}
+function pause(){token++;film.pause();ref.pause();$('pair').textContent='Loop pair';mode='pause';$('loop').textContent='Loop shot';$('all').textContent='Play full film'}
+function locate(f){pause();f=Math.max(1,Math.min(f,1200));let i=beats.findLastIndex(b=>b[0]<=f);if(i!==selected)shot(i);seek(film,(f-.7)/24);update(f)}
+function choose(i){if(i<0||i>=beats.length)return;pause();shot(i);locate(beats[i][1])}
+function repeat(){
+ const [a,f,t]=beats[selected]
+ seek(film,(a-1)/24)
+ if(mode==='pair'){
+   seek(ref,Math.max(0,t-(f-a+.3)/24))
+   ref.muted=true;ref.playbackRate=film.playbackRate
+   startVideo(ref)
+ }
+}
+function play(kind){if(mode===kind){pause();return}pause();mode=kind;if(kind==='loop'||kind==='pair'){repeat();if(kind==='loop')$('loop').textContent='Pause shot';else $('pair').textContent='Pause pair'}else{if(kind==='all'){shot(0);seek(film,0)}$('all').textContent='Pause film'}startVideo(film)}
+function tick(){if(!film.paused){let f=Math.min(1200,Math.floor(film.currentTime*24)+1)
+ if((mode==='loop'||mode==='pair')&&f>end()){f=beats[selected][0];repeat()}
+ if(mode!=='loop'&&mode!=='pair'){let i=beats.findLastIndex(b=>b[0]<=f);if(i!==selected)shot(i,false)}
+ update(f)}requestAnimationFrame(tick)}
+beats.forEach((b,i)=>{let btn=document.createElement('button');btn.textContent=pad(i+1);btn.title=b[3];btn.onclick=()=>choose(i);$('shots').append(btn)})
+$('all').onclick=()=>mode==='all'||mode==='resume'?pause():play('all');$('pair').onclick=()=>play('pair');$('loop').onclick=()=>play('loop');$('prev').onclick=()=>choose(selected-1);$('next').onclick=()=>choose(selected+1);
+$('back').onclick=()=>locate(+$('pos').value-1);$('step').onclick=()=>locate(+$('pos').value+1);$('pos').oninput=e=>locate(+e.target.value)
+$('speed').onchange=e=>{film.playbackRate=Number(e.target.value);if(mode==='pair')ref.playbackRate=film.playbackRate}
+film.onclick=()=>film.paused?play('resume'):pause()
+film.onended=()=>{if(!film.ended)return;if(mode==='loop'||mode==='pair'){repeat();startVideo(film)}else{pause();update(1200)}}
+document.onkeydown=e=>{if(['INPUT','SELECT'].includes(e.target.tagName))return;if(e.code==='Space'){e.preventDefault();film.click()}if(e.key==='ArrowLeft')choose(selected-1);if(e.key==='ArrowRight')choose(selected+1)}
+choose(0);tick()
+</script></body></html>

@@ -1,0 +1,31 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Sun Relay · Production viewer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0e1116;color:#f9f0db;font:15px/1.45 system-ui}main{max-width:1150px;margin:auto;display:grid;grid-template-columns:minmax(275px,38%) 1fr;gap:4vw;padding:4vh 4vw}video{width:100%;max-height:92vh;aspect-ratio:9/16;object-fit:contain;background:black;box-shadow:0 20px 60px #0007;align-self:start;position:sticky;top:4vh}h1{font:italic 64px/1 Georgia;margin:13px 0 18px;letter-spacing:-3px}small,output,footer{font:12px/1.6 monospace;color:#fa975e;letter-spacing:1px}header,section{display:flex;justify-content:space-between;align-items:center;gap:10px}h2{font:24px Georgia;margin:18px 0}#timeline{display:flex;height:35px;position:relative;gap:2px}#timeline i{position:absolute;top:-4px;height:43px;border-left:2px solid white;pointer-events:none}button{font:inherit;color:inherit;border:0;cursor:pointer;background:none;text-align:left;padding:0}#timeline button{background:#304960}#timeline button:nth-child(n+14){background:#99523c}#timeline button.active{background:#feaa64}#shots{display:grid;grid-template-columns:repeat(6,1fr);gap:11px 8px;margin:20px 0}#shots button{position:relative}img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover;opacity:.7}button:hover img,.active img{opacity:1;outline:2px solid #ffa965}b{position:absolute;top:2px;left:2px;color:white;text-shadow:0 1px 3px #000;font:11px monospace;background:#0009;padding:2px 4px}footer{padding-top:16px;border-top:1px solid #363b41;color:#a8b2c2;letter-spacing:0}a{color:#faac79;text-underline-offset:4px}p{color:#b9c4d0;margin:0 0 24px}@media(max-width:720px){main{display:block;padding:18px}video{position:static;max-height:65vh;margin-bottom:20px}h1{font-size:45px}section{flex-wrap:wrap}}
+</style><main><video controls playsinline preload=metadata poster="thumbs/2.jpg" src="Sun-Relay.mp4"></video><article>
+<header><small>WEB WIZARD &nbsp; / &nbsp; R14</small><small>24 FPS &nbsp; · &nbsp; 9:16</small></header>
+<h1>Sun Relay</h1>
+<p>A courier carries the last piece of daylight across a broken sea bridge. One lamp can wake the entire coast.</p>
+<section><h2 id=title></h2><output></output></section>
+<div id=timeline></div><div id=shots></div>
+<footer>18 SHOTS &nbsp; / &nbsp; 1,080 FRAMES<br>Artwork · ImageGen &nbsp; / &nbsp; Score &amp; effects · Sound<br>Storyboarder · ComfyUI · RIFE · IS-Net · waifu2x<br><br><a href="Sun-Relay.mp4">Open film</a> &nbsp; <a href="shots.jpg">Contact sheet</a> &nbsp; <a href="exposures.csv">Shot timings</a> &nbsp; <a href="README.md">Studio notes</a></footer></article></main>
+<script>
+const cuts=[[0, "start0", "The last ember", 0.495, 0.445, 1.46, 1.03], [2.25, "road", "Cape Shio", 0.84, 0.46, 1.26, 1.6], [4, "start1", "Decision", 0.57, 0.446, 1.03, 1.42], [5.5, "start2", "Throttle", 0.46, 0.535, 1.14, 1.43], [6.25, "ride", "Ignition"], [9.5, "start3", "Hairpin", 0.505, 0.415, 1.02, 1.31], [11.25, "chase", "Against the wind"], [13.75, "bridge0", "The missing span", 0.527, 0.388, 1.045, 1.52], [15, "bridge1", "No way back", 0.615, 0.405, 1.12, 1.6], [16, "jump", "Over open water"], [20.75, "bridge2", "Skid", 0.535, 0.565, 1.37, 1.015], [22.5, "end0", "Precious cargo", 0.574, 0.38, 1.05, 1.31], [24, "run", "The gallery"], [27.75, "bridge3", "Set the sun", 0.567, 0.36, 1.03, 1.27], [30, "end1", "First ignition", 0.51, 0.47, 1.05, 1.82], [33, "end2", "Daybreak", 0.6, 0.26, 1.55, 1.02], [36.75, "end3", "Warmth", 0.47, 0.355, 1.21, 1.015], [40.25, "city", "The light comes home", 0.5, 0.45, 1.14, 1.015]],video=document.querySelector('video'),bar=document.querySelector('#timeline'),shots=document.querySelector('#shots')
+function seek(i){video.currentTime=cuts[i][0];sync()}
+cuts.forEach(([t,id,name],i)=>{
+ for(const parent of [bar,shots]){
+ const b=document.createElement('button');b.title=name;b.setAttribute('aria-label',name)
+ if(parent===bar)b.style.flex=(cuts[i+1]?.[0]??45)-t
+ else b.innerHTML='<img alt="" src="thumbs/'+i+'.jpg"><b>'+String(i+1).padStart(2,'0')+'</b>'
+ b.onclick=()=>seek(i);parent.append(b)
+ }})
+const mark=document.createElement('i');bar.append(mark)
+function sync(){
+ const t=video.currentTime,k=cuts.findLastIndex(row=>row[0]<=t)
+ document.querySelector('#title').textContent=cuts[k][2]
+ document.querySelector('output').textContent=t.toFixed(2)+' / 45.00'
+ mark.style.left=t/45*100+'%'
+ for(const group of [bar,shots])Array.from(group.children).forEach((b,j)=>b.classList.toggle('active',k===j))
+}
+video.ontimeupdate=sync;video.onseeked=sync;sync()
+</script></html>

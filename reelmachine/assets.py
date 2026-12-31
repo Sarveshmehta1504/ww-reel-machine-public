@@ -212,6 +212,17 @@ def build_asset_workorder(
         })
 
     logo_path = ROOT / "assets" / "tm_logo.png"
+    logo_variants = {}
+    if client == "web-wizard":
+        brand = ROOT / "clients" / "web-wizard" / "brand"
+        supplied = brand / "tm_logo.png"
+        if supplied.is_file():
+            logo_path = supplied
+            logo_variants = {key: str(brand / filename) for key, filename in [
+                ("white_on_dark", "tm_logo.png"),
+                ("black_on_light", "tm_logo_black.png"),
+                ("opaque_reference", "tm_logo.jpg"),
+            ] if (brand / filename).is_file()}
     ui_cards = ["phone_screen", "chat_bubble", "counter", "bar_chart", "comment_card"]
     workorder = {
         "version": 1,
@@ -230,6 +241,8 @@ def build_asset_workorder(
         "ui_card_specs": ui_cards,
         "items": items,
     }
+    if logo_variants:
+        workorder["official_logo_variants"] = logo_variants
     write_json(run_dir / "WORKORDER_ASSETS.json", workorder)
 
     md_lines = [

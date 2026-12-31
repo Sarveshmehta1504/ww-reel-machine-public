@@ -67,3 +67,104 @@ def review_week(db_path=None):
         "note": "insufficient account_performance data (n<5); using ReelDNA structural priors" if perf_n < 5 else "using live account_performance",
         "decisions": decisions,
     }
+
+
+def _published(posts):
+    latest = {}
+    for p in posts:
+        if p.get("post_id"):
+            latest[str(p["post_id"])] = p
+    return (p for p in latest.values() if p.get("status") == "published")
+
+
+def duration_band(seconds):
+    import math
+    if type(seconds) not in (int, float) or not math.isfinite(seconds) or seconds <= 0:
+        raise ValueError("Expected positive reference duration in seconds")
+    return "under_30" if seconds < 30 else "30_to_59" if seconds < 60 else "60_to_89" if seconds < 90 else "90_plus"
+
+
+def hook_signals(posts, min_posts=3):
+    """Compare measured funnels, not raw views or imported reference examples.
+
+    One observation per published post. All three counts must use the same
+    audience basis. Use medians to reduce the effect of a single viral outlier.
+    """
+    import math
+    groups = collections.defaultdict(lambda: collections.defaultdict(list))
+    for p in _published(posts):
+        fmt, hook = p.get("format"), p.get("hook_formula")
+        if not all(isinstance(x, str) and x.strip() for x in (fmt, hook)):
+            continue
+        age, starts, held, ends = (p.get(k) for k in ("age_hours", "starts", "held_3s", "completions"))
+        if type(age) not in (int, float) or not math.isfinite(age) or age < 48:
+            continue
+        if not all(type(x) is int for x in (starts, held, ends)):
+            continue
+        if not (starts > 0 and 0 <= ends <= held <= starts):
+            continue
+        try:
+            band = duration_band(p.get("duration_sec"))
+        except ValueError:
+            continue
+        if p["duration_sec"] < 3:
+            continue
+        groups[(fmt, band)][hook].append((held / starts, ends / starts))
+    result = {}
+    for (fmt, band), hooks in groups.items():
+        rows = []
+        for hook, rates in hooks.items():
+            if len(rates) < min_posts:
+                continue
+            hold, completion = (statistics.median(x) for x in zip(*rates))
+            rows.append(dict(hook=hook, n=len(rates), median_hold=round(hold, 5),
+                             median_completion=round(completion, 5)))
+        if len(rows) >= 2:
+            rows.sort(key=lambda r: (-r["median_completion"], -r["median_hold"], r["hook"]))
+            result.setdefault(fmt, {})[band] = rows
+    return result
+
+
+def route_signals(posts, min_posts=3):
+    """Estimate relative response per view from repeated, comparable published posts.
+
+    Input is a client snapshot, last observation per post wins. Never pool formats
+    or goals. Neutral until at least two routes have enough observations.
+    """
+    import math
+    groups = collections.defaultdict(lambda: collections.defaultdict(list))
+    for p in _published(posts):
+        route = p.get('route_id')
+        fmt = p.get('format')
+        if not isinstance(route, str) or not route or not isinstance(fmt, str) or not fmt:
+            continue
+        def number(key):
+            v = p.get(key)
+            if isinstance(v, bool) or not isinstance(v, (int, float)) or not math.isfinite(v) or v < 0:
+                raise ValueError(key)
+            return v
+        try:
+            views = number('views')
+            if not views or number('age_hours') < 48:
+                continue
+        except ValueError:
+            continue
+        for goal, metrics in [('leads', ('dms',)), ('authority', ('shares', 'saves')), ('views', ('views',))]:
+            try:
+                value = sum(number(k) for k in metrics)
+            except ValueError:
+                continue
+            groups[(fmt, goal)][route].append(value if goal == 'views' else value / views)
+    result = {}
+    for (fmt, goal), routes in groups.items():
+        rates = {r: statistics.median(vals) for r, vals in routes.items() if len(vals) >= min_posts}
+        if len(rates) < 2:
+            continue
+        baseline = statistics.median(rates.values())
+        bucket = result.setdefault(fmt, {}).setdefault(goal, {})
+        for r, rate in rates.items():
+            n = len(routes[r])
+            delta = (rate - baseline) / (rate + baseline) if rate + baseline else 0
+            bucket[r] = {'n': n, 'median': round(rate, 7),
+                         'score': round(.5 + .5 * delta * n / (n + 5), 5)}
+    return result

@@ -53,15 +53,18 @@ def frozen(mp4, min_sec=2.0):
     return [float(x) for x in re.findall(r"freeze_start:\s*([\d.]+)", s)]
 
 
-def run_gate(mp4, settings, cfg, script=None, placeholder_voice=False):
+def run_gate(mp4, settings, cfg, script=None, placeholder_voice=False, *, frame_sampler=None, freeze_times=None):
+    """Allow a full-file decoder to supply gray samples and FFmpeg freeze times."""
+    sample = frame_sampler or _gray
     mp4 = str(mp4); C = {}
     info = probe(mp4); dur = info["duration"]
     C["playable"] = {"ok": info["width"] > 0 and info["height"] > 0 and dur >= 3.0, "detail": f"{info['width']}x{info['height']} {dur:.2f}s"}
-    C["resolution"] = {"ok": (info["width"], info["height"]) == (1080, 1920), "detail": f"{info['width']}x{info['height']}"}
+    expected_size = (1920, 1080) if cfg.get("target_aspect") == "16:9" else (1080, 1920)
+    C["resolution"] = {"ok": (info["width"], info["height"]) == expected_size, "detail": f"{info['width']}x{info['height']}"}
     C["fps"] = {"ok": info["fps"] >= 24, "detail": info["fps"]}
     lo, hi = max(3.0, cfg.get("min_duration_sec", settings["min_duration_sec"])), cfg.get("max_duration_sec", settings["max_duration_sec"])
     C["duration"] = {"ok": lo <= dur <= hi, "detail": f"{dur:.1f}s (allowed {lo:g}-{hi:g}s)"}
-    f0 = _gray(mp4, 0.2)
+    f0 = sample(mp4, 0.2)
     C["first_frame"] = {"ok": float(f0.std()) >= 6.0, "detail": f"frame@0.2s std={f0.std():.1f}"}
     C["has_audio"] = {"ok": info["has_audio"], "detail": ""}
     mean, peak = audio_stats(mp4) if info["has_audio"] else (None, None)
@@ -70,18 +73,21 @@ def run_gate(mp4, settings, cfg, script=None, placeholder_voice=False):
     end_card = cfg.get("end_card_sec", settings["end_card_sec"])
     gaps = silence_gaps(silences(mp4, dur), dur, settings["max_silence_gap_sec"], end_card) if info["has_audio"] else []
     C["silence_gaps"] = {"ok": not gaps, "detail": f"{len(gaps)} gap(s) over {settings['max_silence_gap_sec']}s: {gaps}" if gaps else "none"}
-    n = max(2, int(dur // 2)); blank = [k * 2 + 0.8 for k in range(n) if _gray(mp4, k * 2 + 0.8).std() < 6]
+    n = max(2, int(dur // 2)); blank = [k * 2 + 0.8 for k in range(n) if sample(mp4, k * 2 + 0.8).std() < 6]
     C["blank_frames"] = {"ok": not blank, "detail": f"{len(blank)} blank sample(s) at {blank}" if blank else "none"}
-    fr = [t for t in frozen(mp4) if t < dur - end_card]
+    fr = [t for t in (frozen(mp4) if freeze_times is None else freeze_times) if t < dur - end_card]
     C["frozen_frames"] = {"ok": not fr, "detail": f"frozen from {fr}" if fr else "none"}
-    h = _gray(mp4, 1.8)
+    h = sample(mp4, 1.8)
     C["hook_visible_2s"] = {"ok": float(h.std()) > 12, "detail": f"frame@1.8s contrast {h.std():.1f} (proxy: visible content, not text OCR)"}
-    e = _gray(mp4, dur - 1.2)
+    e = sample(mp4, dur - 1.2)
     C["end_card"] = {"ok": bool(e.max() > 200 and e.std() > 10), "detail": "bright logo/contact content in final frames (proxy check)"}
     C["safe_area"] = {"ok": None, "detail": "not measurable: legacy renderers draw their own captions. Verify visually in the approval preview."}
     if script is not None:
         iss = text_hygiene(onscreen_text(script))
         C["text_hygiene"] = {"ok": not iss, "detail": "; ".join(iss) if iss else "heuristic check clean (not a full spellcheck)"}
+    if script and script.get("distinct_shots"):
+        from .shot_guard import check
+        C["distinct_shots"] = check(script, mp4)
     failed = [k for k, v in C.items() if v["ok"] is False]
     return {"checks": C, "failed": failed, "pass": not failed, "placeholder_voice": placeholder_voice,
             "approved_ready": (not failed) and not placeholder_voice, "duration_sec": round(dur, 2)}
@@ -97,10 +103,11 @@ def explain(report):
     return "; ".join(f"{k}: {report['checks'][k]['detail']}" for k in report["failed"]) or "all checks passed"
 
 
-def visual_rubric(mp4, duration):
+def visual_rubric(mp4, duration, *, frame_sampler=None):
     """Score visual rubric at 1 tile/2s: motion variety, hook strength, and safe-zone contrast."""
     n = max(3, int(max(duration, 4.0) // 2))
-    frames = [_gray(mp4, k * 2.0 + 0.5) for k in range(n)]
+    sample = frame_sampler or _gray
+    frames = [sample(mp4, k * 2.0 + 0.5) for k in range(n)]
     failing = []
     static_runs = 0
     for i in range(1, len(frames)):

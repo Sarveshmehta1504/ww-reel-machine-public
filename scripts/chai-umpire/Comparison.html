@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Third Umpire • Screening room</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090f14;color:#e8e9e6;font:15px/1.48 -apple-system,BlinkMacSystemFont,sans-serif}
+main{max-width:1600px;padding:2.3vh 3.5vw;margin:auto}header,nav,.actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+header{justify-content:space-between}h1{font-size:clamp(23px,2.3vw,38px);letter-spacing:-.045em;margin:0}h1 small{font-weight:400;color:#91a4af;font-size:.63em;letter-spacing:0}
+a{color:#eac281}button{font:inherit;font-size:14px;color:#edf3f5;background:#17232d;padding:.48em .97em;border-radius:2em;border:1px solid #33414a;cursor:pointer}button:hover{border-color:#fff}button[aria-pressed=true],#play{background:#ebbc74;color:#111a21;border-color:transparent;font-weight:600}
+.screen{display:grid;grid-template-columns:1.78fr 1fr 1fr;align-items:center;gap:1.45vw;margin:2vh auto;width:min(100%,131vh)}
+figure{margin:0;min-width:0}video{background:#010304;display:block;width:100%;aspect-ratio:9/16;object-fit:contain;border-radius:6px}
+#ref{aspect-ratio:16/9}figcaption, .tag{display:flex;justify-content:space-between;color:#a1b0b7;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+b{color:#edc78c}p{margin:1em 0;color:#c6d0d4;max-width:59ch}.actions{border-top:1px solid #2b3842;padding:1.6vh 0} input{accent-color:#e5ad65;flex:1}output{min-width:6ch;font-variant-numeric:tabular-nums}
+@media(max-width:760px){main{padding:15px}.screen{grid-template-columns:1fr 1fr;gap:15px 8px}.screen figure:first-child{grid-column:span 2}#ref{max-height:27vh}p{font-size:13px}.tag,figcaption{font-size:10px}button{font-size:12px}nav{gap:5px}header{gap:12px}video{max-height:42vh}}
+</style>
+<main>
+<header><h1>Third Umpire <small> / Shot comparison</small></h1><nav id="choices"></nav></header>
+<div class="screen">
+<figure><figcaption>Gully Gran Prix <span id="tc"></span></figcaption><video id="ref" preload="auto" muted playsinline controls src="../../references/r12/DhfuerFRobq.mp4"></video>
+<p id="note"></p>
+<a href="https://www.instagram.com/p/DhfuerFRobq/">View the original on Instagram ↗</a></figure>
+<figure><figcaption>First cut <span>01</span></figcaption><video id="old" preload="auto" muted playsinline src="First-cut/Third-Umpire.mp4"></video></figure>
+<figure><figcaption><b>Revised cut</b><b>02</b></figcaption><video id="film" preload="auto" playsinline src="Third-Umpire.mp4"></video></figure>
+</div>
+<div class="actions"><button id="play">Play both cuts</button><button id="prev" aria-label="Previous frame">−1f</button><input id="scrub" type="range" min="1" max="300" step="1" value="138" aria-label="Frame"><button id="next" aria-label="Next frame">+1f</button><output id="frame"></output></div>
+<div class="tag">Reference frames are paired by subject. The two cricket cuts play in sync.</div>
+</main>
+<script>
+const $=id=>document.getElementById(id), ref=$('ref'), old=$('old'), film=$('film'), slider=$('scrub')
+const beats=[
+['Material',93,4,'Look for a bright rim, a dark edge and small highlights that move across the surface. The ball now has darker leather, a worn foil stamp and waxed stitching.'],
+['Street',6,71,'The street has a crowd, handbills, light from the storefronts and a broken reflection on wet pavement. The portrait framing keeps the ball in the foreground.'],
+['Stall',25,93,'Compare the layers of people and props, practical lights and the way the shop sign stands out against the blue street.'],
+['Portrait',24,138,'Compare the light on the temples, the eye sockets and the silhouette. The revised tea seller has a continuous face sculpt, a woven headwrap and moving brows.'],
+['Impact',94,206,'Watch the metal rim and droplets on contact. The strainer dips and the leather ball settles into its mesh.'],
+['Decision',88,258,'The right hand needs a clean background. Compare the silhouette against the lights, the sleeve folds and the contrast between face and shelves.']]
+let selected=-1
+function go(v,t){if(v.readyState<1){v.addEventListener('loadedmetadata',()=>v.currentTime=t,{once:true})}else v.currentTime=t}
+function stop(){old.pause();film.pause();$('play').textContent='Play both cuts'}
+function frame(f){slider.value=f;$('frame').textContent=String(f).padStart(3,'0')+' / 300'}
+function seek(n){stop();let f=Math.max(1,Math.min(n,300));frame(f);for(const v of [old,film])go(v,(f-.7)/24)}
+function choose(i){selected=i;let [name,t,f,note]=beats[i];ref.pause();go(ref,t);$('tc').textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0');$('note').textContent=note;seek(f);[...$('choices').children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)))}
+beats.forEach(([label],i)=>{let b=document.createElement('button');b.textContent=label;b.onclick=()=>choose(i);$('choices').append(b)})
+$('prev').onclick=()=>seek(+slider.value-1);$('next').onclick=()=>seek(+slider.value+1);slider.oninput=()=>seek(+slider.value)
+$('play').onclick=async()=>{if(!film.paused)return stop();if(film.ended||+slider.value>=300)seek(1);await Promise.all([old.play(),film.play()]);$('play').textContent='Pause'}
+film.onended=()=>{stop();frame(300)}
+function sync(){if(!film.paused){frame(Math.min(300,Math.floor(film.currentTime*24)+1));if(Math.abs(old.currentTime-film.currentTime)>.06)old.currentTime=film.currentTime}requestAnimationFrame(sync)}
+choose(3);sync()
+</script></html>

@@ -1,0 +1,6 @@
+node_modules/
+proof/
+__pycache__/
+*.mp4
+*.wav
+*-viewer.html

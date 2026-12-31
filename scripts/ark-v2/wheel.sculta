@@ -1,0 +1,3 @@
+# Pierced, dished steel road-wheel face in normalized radius units, Z = axle.
+plate = revolve([(0,-0.12),(0.89,-0.12),(0.94,-0.08),(0.94,0.09),(0.90,0.14),(0.78,0.14),(0.74,0.04),(0.38,0.04),(0.32,0.15),(0,0.15)],segs=24)
+  | cut(cyl(0.142,0.6,segs=10), at=[(0.561*cos(i*pi/3),0.561*sin(i*pi/3),0) for i in range(6)])

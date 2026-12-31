@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Web Wizard Reel Machine v3 - one CLI for every client.  python reel.py --help"""
+from pathlib import Path
 import argparse, json, os, shutil, sys, importlib
 from reelmachine.util import ROOT, load_env, log, read_json, write_json, redact
 from reelmachine.config import load_client, list_clients, load_settings
@@ -24,8 +25,11 @@ def doctor(a):
     rows.append(("OK" if shutil.which("pango-view") else "WARN", "pango-view " + ("found" if shutil.which("pango-view") else "missing: Gujarati-client renderer may fail to draw text")))
     inter = os.path.expanduser("~/Library/Fonts/Inter-Bold.otf") if platform.system() == "Darwin" else "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
     rows.append(("OK" if os.path.exists(inter) else "FAIL", f"Inter font for web-wizard renderer: {inter}"))
-    es = ROOT / ".eleven_session.json"
-    rows.append(("OK" if es.exists() else "WARN", ("ElevenLabs web session saved" if es.exists() else "no ElevenLabs web login yet -> python3 eleven_web.py login (only needed for --tts elevenlabs_web)")))
+    from eleven_web import account_slots, saved_accounts
+    saved = saved_accounts()
+    for slot in account_slots():
+        status = "session saved" if slot in saved else f"no session saved -> python3 eleven_web.py login --account {slot}"
+        rows.append(("OK" if slot in saved else "WARN", f"ElevenLabs web account {slot}: {status}"))
     try: importlib.import_module("playwright"); rows.append(("OK", "python module playwright"))
     except Exception: rows.append(("WARN", "python module playwright missing -> pip install playwright (only for elevenlabs_web)"))
     sess = ROOT / ".ig_session.json"
@@ -150,8 +154,11 @@ def cmd_teardown(a):
 def cmd_learn_perf(a):
     from reelmachine import learning
     posts = json.load(open(a.file, encoding="utf-8"))
-    print(json.dumps(learning.summarize_performance(posts), ensure_ascii=False, indent=1))
-    write_json(ROOT / "data" / a.client / "performance_summary.json", learning.summarize_performance(posts))
+    summary = learning.summarize_performance(posts)
+    summary["route_signals"] = learning.route_signals(posts)
+    summary["hook_signals"] = learning.hook_signals(posts)
+    print(json.dumps(summary, ensure_ascii=False, indent=1))
+    write_json(ROOT / "data" / a.client / "performance_summary.json", summary)
 
 
 def cmd_voices(a):
@@ -358,10 +365,13 @@ def main():
     rt.set_defaults(fn=_cmd_routes)
     dc = sp.add_parser("decide", help="Phase C Director decision engine -> decision.json + decision.md")
     dc.add_argument("--concept", required=True)
+    dc.add_argument("--client", default="web-wizard")
+    dc.add_argument("--reference", type=Path, help="Reference JSON with medium, aspect, duration_sec and optional hook_formula")
+    dc.add_argument("--ref-tag", action="append", default=[])
     dc.add_argument("--lang", default="hi")
     dc.add_argument("--goal", default="leads", choices=["views", "leads", "authority"])
     dc.add_argument("--out", default=str(ROOT / "runs" / "decisions" / "latest"))
-    dc.set_defaults(fn=lambda a: (print(json.dumps(__import__("reelmachine.decide", fromlist=["x"]).decide(a.concept, lang=a.lang, goal=a.goal, out_dir=__import__("pathlib").Path(a.out)), indent=2)) or 0))
+    dc.set_defaults(fn=lambda a: (print(json.dumps(__import__("reelmachine.decide", fromlist=["x"]).decide(a.concept, client=a.client, reference=json.loads(a.reference.read_text()) if a.reference else None, ref_dna=a.ref_tag, lang=a.lang, goal=a.goal, out_dir=__import__("pathlib").Path(a.out)), indent=2)) or 0))
     sp.add_parser("review-week", help="Phase E weekly continue/iterate/kill review from research.db").set_defaults(
         fn=lambda a: (print(json.dumps(__import__("reelmachine.learning", fromlist=["x"]).review_week(), indent=2)) or 0))
     ac_new = sp.add_parser("add-client", help="Phase F scaffold a new client channel + onboarding checklist")
