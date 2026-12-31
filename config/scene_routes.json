@@ -432,6 +432,60 @@
           "clients/web-wizard/brand/tm_logo.png"
         ]
       }
+    },
+    {
+      "id": "R14-football",
+      "name": "anime_football",
+      "engine": "anime_cels",
+      "label": "Match Point • Football anime",
+      "entrypoint": "python3 scripts/scene_routes.py R14-football render",
+      "folder": "anime-football",
+      "movie": "Match-Point-Football.mp4",
+      "duration": 22,
+      "samples": [
+        0.56,
+        2.56,
+        5.04,
+        6.7,
+        7.375,
+        7.83,
+        8.6,
+        9.5,
+        10.7,
+        11.85,
+        12.95,
+        14.65,
+        16.6,
+        19.8
+      ],
+      "best_for": [
+        "Golden-hour sports comedy anime with RIFE-interpolated cels, B&W manga impact frames and synced foley"
+      ],
+      "check": {
+        "type": "files_and_bins",
+        "required_bins": [
+          "ffmpeg",
+          "ffprobe",
+          "node"
+        ],
+        "required_modules": [
+          "cv2",
+          "PIL",
+          "numpy",
+          "scipy"
+        ],
+        "required_files": [
+          "scripts/anime-football/route.py",
+          "scripts/anime-football/film.cjs",
+          "scripts/anime-football/ink.cjs",
+          "scripts/anime-football/leo.cjs",
+          "scripts/anime-football/cuts.json",
+          "scripts/anime-football/mix.wav",
+          "scripts/anime-football/studio/atmosphere.raw",
+          "scripts/anime-football/studio/arena_wide.jpg",
+          "scripts/anime-football/node_modules/@napi-rs/canvas/index.js"
+        ]
+      }
     }
   ]
 }

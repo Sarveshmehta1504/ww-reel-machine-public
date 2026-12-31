@@ -81,3 +81,9 @@ animations/**/proof/*.jpg
 animations/**/proof/*.png
 scripts/**/review/*.jpg
 scripts/**/test/*.jpg
+
+# Local generation job identifiers
+/animations/last-train/ids.json
+# Required inputs checked by the scene route registry
+!/scripts/anime-action/studio/atmosphere.raw
+!/scripts/anime-football/studio/atmosphere.raw

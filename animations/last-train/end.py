@@ -1,0 +1,11 @@
+from PIL import Image, ImageDraw, ImageFont
+logo=Image.open('../../clients/web-wizard/brand/tm_logo_black.png').convert('RGBA')
+logo=logo.crop(logo.getbbox())
+im=Image.new('RGBA',(1920,1080))
+d=ImageDraw.Draw(im)
+d.text((960,296),'H A P P Y   N E W   Y E A R',fill='#422329',anchor='mm',font=ImageFont.truetype('/System/Library/Fonts/Avenir Next.ttc',59))
+d.text((960,491),'2027',fill='#8f3a20',anchor='mm',font=ImageFont.truetype('/System/Library/Fonts/Supplemental/Baskerville.ttc',332))
+for x in [701,982]:d.line((x,665,x+237,665),'#ae6925',3)
+d.polygon([(960,655),(970,665),(960,675),(950,665)],'#ae6925')
+im.alpha_composite(logo.resize((596,round(logo.height*596/logo.width)),Image.Resampling.LANCZOS),(662,726))
+im.save('title.png')
