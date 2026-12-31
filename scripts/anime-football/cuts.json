@@ -1,0 +1,16 @@
+[
+  [0, "volley", "Air volley kick"],
+  [1.125, "arena", "Wide court save"],
+  [4.0, "stance", "Eyes locked on"],
+  [6.083333, "windup", "Plant and load"],
+  [7.333333, "impact", "Manga strike flash"],
+  [7.458333, "follow", "Blazing follow-through"],
+  [8.208333, "shock", "Too fast to track"],
+  [9.0, "smug", "Match point grin"],
+  [10.0, "crossbar", "Teetering on the bar"],
+  [11.458333, "freeze", "Wait a second"],
+  [12.25, "dive", "Desperate rebound dive"],
+  [13.666667, "defeat", "Flat on the court"],
+  [15.625, "giggle", "Stifled laugh"],
+  [17.625, "baby", "Baby's final assist"]
+]
